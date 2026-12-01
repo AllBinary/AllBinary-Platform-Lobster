@@ -1,0 +1,25 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeEvent extends Object
+var ShakeEvent__sinit: int = 0
+def ShakeEvent__clinit() -> int:
+	if (ShakeEvent__sinit != 0):
+		return 0
+	ShakeEvent__sinit = 1
+	Object__clinit()
+	return 0
+def ShakeEvent__initFields(this: int) -> int:
+	return 0
+def ShakeEvent__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	ShakeEvent__initFields(this)
+	return 0
+def ShakeEvent__new_0() -> int:
+	ShakeEvent__clinit()
+	var this: int = jnew(jcid_ShakeEvent, jsize_ShakeEvent)
+	ShakeEvent__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

@@ -1,0 +1,10 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jinterface CompleteMotionGestureListenerInterface
+// jabstract CompleteMotionGestureListenerInterface onMotionGestureCompleted_1
+var CompleteMotionGestureListenerInterface__sinit: int = 0
+def CompleteMotionGestureListenerInterface__clinit() -> int:
+	if (CompleteMotionGestureListenerInterface__sinit != 0):
+		return 0
+	CompleteMotionGestureListenerInterface__sinit = 1
+	return 0
+

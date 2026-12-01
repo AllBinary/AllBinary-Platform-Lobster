@@ -1,0 +1,34 @@
+// jpackage org.allbinary.business.user.role
+// jclass UserRoleData extends Object
+var UserRoleData__sinit: int = 0
+var UserRoleData__sv_NAME: int = 0
+def UserRoleData__sget_NAME() -> int:
+	UserRoleData__clinit()
+	return UserRoleData__sv_NAME
+def UserRoleData__sset_NAME(v: int) -> int:
+	UserRoleData__clinit()
+	UserRoleData__sv_NAME = v
+	return v
+def UserRoleData__clinit() -> int:
+	if (UserRoleData__sinit != 0):
+		return 0
+	UserRoleData__sinit = 1
+	Object__clinit()
+	UserRoleData__sv_NAME = jr_str("ROLE")
+	return 0
+def UserRoleData__initFields(this: int) -> int:
+	return 0
+def UserRoleData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	UserRoleData__initFields(this)
+	return 0
+def UserRoleData__new_0() -> int:
+	UserRoleData__clinit()
+	var this: int = jnew(jcid_UserRoleData, jsize_UserRoleData)
+	UserRoleData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

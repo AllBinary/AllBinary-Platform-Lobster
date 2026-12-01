@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.layer.identification
+// jinterface GroupItemArrayFactoryInterface
+// jabstract GroupItemArrayFactoryInterface getInstance_1
+var GroupItemArrayFactoryInterface__sinit: int = 0
+def GroupItemArrayFactoryInterface__clinit() -> int:
+	if (GroupItemArrayFactoryInterface__sinit != 0):
+		return 0
+	GroupItemArrayFactoryInterface__sinit = 1
+	return 0
+

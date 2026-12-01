@@ -1,0 +1,30 @@
+// jpackage org.allbinary.business.user.modules.admin.store.web.workflow.editor
+// jclass WorkflowEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
+var WorkflowEditorWebStoreAdminUserFactory__sinit: int = 0
+def WorkflowEditorWebStoreAdminUserFactory__clinit() -> int:
+	if (WorkflowEditorWebStoreAdminUserFactory__sinit != 0):
+		return 0
+	WorkflowEditorWebStoreAdminUserFactory__sinit = 1
+	Object__clinit()
+	return 0
+def WorkflowEditorWebStoreAdminUserFactory__initFields(this: int) -> int:
+	return 0
+def WorkflowEditorWebStoreAdminUserFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	WorkflowEditorWebStoreAdminUserFactory__initFields(this)
+	return 0
+def WorkflowEditorWebStoreAdminUserFactory__new_0() -> int:
+	WorkflowEditorWebStoreAdminUserFactory__clinit()
+	var this: int = jnew(jcid_WorkflowEditorWebStoreAdminUserFactory, jsize_WorkflowEditorWebStoreAdminUserFactory)
+	WorkflowEditorWebStoreAdminUserFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def WorkflowEditorWebStoreAdminUserFactory__m_getInstance_0(this: int) -> int:
+	return WorkflowEditorWebStoreAdminUser__new_0()
+def WorkflowEditorWebStoreAdminUserFactory__m_getInstance_1__pO(this: int, p_hashMap: int) -> int:
+	var l_hashMap: int = p_hashMap
+	return WorkflowEditorWebStoreAdminUser__new_1(l_hashMap)
+

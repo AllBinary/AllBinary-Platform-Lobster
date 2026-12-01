@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMLobster</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMLobster</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryLobsterM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryLobsterM</module>
+        <!--
+        <module>../../../../working_thirdpartylobster/security/BouncyCastleDESJavaLibraryLobsterM</module>
+        <module>../../../../working_thirdpartylobster/communication/XmlRpc/XmlRpcJavaLibraryLobsterM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryLobsterM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryLobsterM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryLobsterM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryLobsterM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryLobsterM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryLobsterM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryLobsterM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryLobsterM</module>
+
+        <module>../../DebugJavaLibraryLobsterM</module>             
+        <module>../../ResourceLibraryLobsterM</module>
+        <module>../../ResourceJ2MEJavaLibraryLobsterM</module>
+        <!--<module>../../AndroidResourceLibraryLobsterM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryLobsterM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryLobsterM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryLobsterM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryLobsterM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryLobsterM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryLobsterM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryLobsterM</module>
+
+        <module>../../games/GameInputLibraryLobsterM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryLobsterM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryLobsterM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryLobsterM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryLobsterM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryLobsterM</module>   
+        <module>../../games/GameConfigurationJavaLibraryLobsterM</module>
+
+        <module>../../games/GameIntermissionLibraryLobsterM</module>
+
+        <module>../../GroupLibraryLobsterM</module>
+
+        <module>../../input/NoSensorJavaLibraryLobsterM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryLobsterM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryLobsterM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryLobsterM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryLobsterM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryLobsterM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryLobsterM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryLobsterM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryLobsterM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryLobsterM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryLobsterM</module>
+        <module>../../input/MotionGestureJavaLibraryLobsterM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryLobsterM</module>
+
+        <module>../../games/GameInputPersistanceLibraryLobsterM</module>
+        <module>../../games/GameInputNoPersistanceLibraryLobsterM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryLobsterM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryLobsterM</module>
+        <module>../../input/NoGyroSensorJavaLibraryLobsterM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryLobsterM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryLobsterM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryLobsterM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryLobsterM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryLobsterM</module>
+        <module>../../media/sound/SoundJ2MELibraryLobsterM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryLobsterM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryLobsterM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryLobsterM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryLobsterM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryLobsterM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryLobsterM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryLobsterM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryLobsterM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryLobsterM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryLobsterM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryLobsterM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryLobsterM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryLobsterM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryLobsterM</module>
+        <module>../../games/GameResourceJavaLibraryLobsterM</module>
+        <module>../../games/GameSoundsJavaLibraryLobsterM</module>
+
+        <module>../../input/TouchInputLibraryLobsterP</module>
+
+        <module>../../media/MediaDataLobsterM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryLobsterM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryLobsterM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryLobsterM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryLobsterM</module>
+
+        <module>../../FullScreenNoneJavaLibraryLobsterM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryLobsterM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryLobsterM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryLobsterM</module>
+
+        <module>../../lib/TrigJ2MELibraryLobsterM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryLobsterM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryLobsterM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryLobsterM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryLobsterM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryLobsterM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryLobsterM</module>
+
+        <module>../GameNotificationJavaLibraryLobsterM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryLobsterM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryLobsterM</module>
+        <module>../SWTJavaLibraryLobsterM</module>
+        <module>../GameJ2MELibraryLobsterM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOLobsterM</module>
+        -->
+    
+    </modules>
+
+</project>
+

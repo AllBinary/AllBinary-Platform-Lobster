@@ -1,0 +1,36 @@
+// jpackage javax.microedition.lcdui
+// jclass PostLoadPlatformImage extends PlatformImage
+var PostLoadPlatformImage__sinit: int = 0
+var PostLoadPlatformImage__sv_instance: int = 0
+def PostLoadPlatformImage__sget_instance() -> int:
+	PostLoadPlatformImage__clinit()
+	return PostLoadPlatformImage__sv_instance
+def PostLoadPlatformImage__sset_instance(v: int) -> int:
+	PostLoadPlatformImage__clinit()
+	PostLoadPlatformImage__sv_instance = v
+	return v
+def PostLoadPlatformImage__clinit() -> int:
+	if (PostLoadPlatformImage__sinit != 0):
+		return 0
+	PostLoadPlatformImage__sinit = 1
+	PlatformImage__clinit()
+	PostLoadPlatformImage__sv_instance = PostLoadPlatformImage__new_0()
+	return 0
+def PostLoadPlatformImage__initFields(this: int) -> int:
+	return 0
+def PostLoadPlatformImage__init_0(this: int) -> int:
+	PlatformImage__init_0(this)
+	if (jexc != 0):
+		return 0
+	return PostLoadPlatformImage__initFields(this)
+def PostLoadPlatformImage__new_0() -> int:
+	PostLoadPlatformImage__clinit()
+	var this: int = jnew(jcid_PostLoadPlatformImage, jsize_PostLoadPlatformImage)
+	PostLoadPlatformImage__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def PostLoadPlatformImage__s_getInstance_0() -> int:
+	PostLoadPlatformImage__clinit()
+	return PostLoadPlatformImage__sget_instance()
+

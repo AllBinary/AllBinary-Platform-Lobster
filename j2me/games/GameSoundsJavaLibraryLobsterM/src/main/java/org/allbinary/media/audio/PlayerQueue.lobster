@@ -1,0 +1,106 @@
+// jpackage org.allbinary.media.audio
+// jclass PlayerQueue extends Object
+// jfield PlayerQueue commonStrings list max
+var PlayerQueue__sinit: int = 0
+var PlayerQueue__sv_TOTAL: int = 0
+def PlayerQueue__sget_TOTAL() -> int:
+	PlayerQueue__clinit()
+	return PlayerQueue__sv_TOTAL
+def PlayerQueue__sset_TOTAL(v: int) -> int:
+	PlayerQueue__clinit()
+	PlayerQueue__sv_TOTAL = v
+	return v
+def PlayerQueue__clinit() -> int:
+	if (PlayerQueue__sinit != 0):
+		return 0
+	PlayerQueue__sinit = 1
+	Object__clinit()
+	PlayerQueue__sv_TOTAL = jr_str("Sounds In Queue: ")
+	return 0
+def PlayerQueue__initFields(this: int) -> int:
+	PlayerQueue__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	PlayerQueue__uset_list(this, BasicArrayListD__new_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def PlayerQueue__init_1(this: int, p_max: int) -> int:
+	var l_max: int = p_max
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	PlayerQueue__initFields(this)
+	PlayerQueue__uset_max(this, l_max)
+	return 0
+def PlayerQueue__new_1(p_max: int) -> int:
+	PlayerQueue__clinit()
+	var this: int = jnew(jcid_PlayerQueue, jsize_PlayerQueue)
+	PlayerQueue__init_1(this, p_max)
+	if (jexc != 0):
+		return 0
+	return this
+def PlayerQueue__m_add_1__pO(this: int, p_sound: int) -> int:
+	var l_sound: int = p_sound
+	while true:
+		if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))):
+			jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+			if (jexc != 0):
+				break
+		break
+	if ((jexc != 0) and (jr_catch(jcid_Exception))):
+		var l_e: int = jexc
+		jexc = 0
+		PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this)))
+		if (jexc != 0):
+			return 0
+	if (jexc != 0):
+		return 0
+	return 0
+def PlayerQueue__m_process_0(this: int) -> int:
+	var l_sound: int = NoSound__s_getInstance_0()
+	if (jexc != 0):
+		return 0
+	while true:
+		var l_played: int = 0
+		if (jm_size_0(PlayerQueue__uget_list(this)) > 0):
+			l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0)
+			if (jexc != 0):
+				break
+			if (l_sound != 0):
+				jm_start_0(jm_getPlayerP_0(l_sound))
+				if (jexc != 0):
+					break
+			while (jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)):
+				jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0)
+				if (jexc != 0):
+					break
+			if (jexc != 0):
+				break
+			l_played = 1
+		return l_played
+	if ((jexc != 0) and (jr_catch(jcid_Exception))):
+		var l_e: int = jexc
+		jexc = 0
+		var l_resource: int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+		if (jexc != 0):
+			return 0
+		if (l_sound != 0):
+			l_resource = jm_getResource_0(l_sound)
+			if (jexc != 0):
+				return 0
+		PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)))
+		if (jexc != 0):
+			return 0
+		return 0
+	if (jexc != 0):
+		return 0
+	return 0
+def PlayerQueue__m_clear_0(this: int) -> int:
+	jm_clear_0(PlayerQueue__uget_list(this))
+	if (jexc != 0):
+		return 0
+	return 0
+def PlayerQueue__m_toString_0(this: int) -> int:
+	return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), PlayerQueue__sget_TOTAL()), jm_size_0(PlayerQueue__uget_list(this))))
+

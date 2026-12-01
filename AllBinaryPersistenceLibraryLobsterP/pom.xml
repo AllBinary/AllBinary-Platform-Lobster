@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPLobster</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPLobster</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryLobsterM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryLobsterM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryLobsterM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryLobsterM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryLobsterM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryLobsterM</module>-->
+        <module>../j2me/PCResourceLibraryLobsterM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryLobsterM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryLobsterM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryLobsterM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryLobsterM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryLobsterM</module>
+        -->
+    </modules>
+
+</project>
+

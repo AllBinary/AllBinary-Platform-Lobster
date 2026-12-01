@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.health
+// jinterface HealthInterfaceCompositeInterface
+// jabstract HealthInterfaceCompositeInterface getHealthInterface_0
+var HealthInterfaceCompositeInterface__sinit: int = 0
+def HealthInterfaceCompositeInterface__clinit() -> int:
+	if (HealthInterfaceCompositeInterface__sinit != 0):
+		return 0
+	HealthInterfaceCompositeInterface__sinit = 1
+	return 0
+

@@ -1,0 +1,43 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImageExclusionUtil extends Object
+// jfield OpenGLESImageExclusionUtil list
+var OpenGLESImageExclusionUtil__sinit: int = 0
+var OpenGLESImageExclusionUtil__sv_instance: int = 0
+def OpenGLESImageExclusionUtil__sget_instance() -> int:
+	OpenGLESImageExclusionUtil__clinit()
+	return OpenGLESImageExclusionUtil__sv_instance
+def OpenGLESImageExclusionUtil__sset_instance(v: int) -> int:
+	OpenGLESImageExclusionUtil__clinit()
+	OpenGLESImageExclusionUtil__sv_instance = v
+	return v
+def OpenGLESImageExclusionUtil__clinit() -> int:
+	if (OpenGLESImageExclusionUtil__sinit != 0):
+		return 0
+	OpenGLESImageExclusionUtil__sinit = 1
+	Object__clinit()
+	OpenGLESImageExclusionUtil__sv_instance = OpenGLESImageExclusionUtil__new_0()
+	return 0
+def OpenGLESImageExclusionUtil__initFields(this: int) -> int:
+	OpenGLESImageExclusionUtil__uset_list(this, BasicArrayListD__new_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def OpenGLESImageExclusionUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return OpenGLESImageExclusionUtil__initFields(this)
+def OpenGLESImageExclusionUtil__new_0() -> int:
+	OpenGLESImageExclusionUtil__clinit()
+	var this: int = jnew(jcid_OpenGLESImageExclusionUtil, jsize_OpenGLESImageExclusionUtil)
+	OpenGLESImageExclusionUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def OpenGLESImageExclusionUtil__s_getInstance_0() -> int:
+	OpenGLESImageExclusionUtil__clinit()
+	return OpenGLESImageExclusionUtil__sget_instance()
+def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: int, p_image: int) -> int:
+	var l_image: int = p_image
+	return 0
+

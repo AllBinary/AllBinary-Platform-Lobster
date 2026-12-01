@@ -1,0 +1,26 @@
+// jpackage org.allbinary.platform.graphics
+// jclass PlatformBitmapBase extends Object
+var PlatformBitmapBase__sinit: int = 0
+def PlatformBitmapBase__clinit() -> int:
+	if (PlatformBitmapBase__sinit != 0):
+		return 0
+	PlatformBitmapBase__sinit = 1
+	Object__clinit()
+	return 0
+def PlatformBitmapBase__initFields(this: int) -> int:
+	return 0
+def PlatformBitmapBase__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return PlatformBitmapBase__initFields(this)
+def PlatformBitmapBase__new_0() -> int:
+	PlatformBitmapBase__clinit()
+	var this: int = jnew(jcid_PlatformBitmapBase, jsize_PlatformBitmapBase)
+	PlatformBitmapBase__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def PlatformBitmapBase__m_getImage_0(this: int) -> int:
+	return NullImage__sget_NULL_IMAGE()
+

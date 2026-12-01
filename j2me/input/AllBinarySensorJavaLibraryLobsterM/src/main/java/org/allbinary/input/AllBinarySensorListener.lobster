@@ -1,0 +1,10 @@
+// jpackage org.allbinary.input
+// jinterface AllBinarySensorListener
+// jabstract AllBinarySensorListener onSensorChange_0
+var AllBinarySensorListener__sinit: int = 0
+def AllBinarySensorListener__clinit() -> int:
+	if (AllBinarySensorListener__sinit != 0):
+		return 0
+	AllBinarySensorListener__sinit = 1
+	return 0
+

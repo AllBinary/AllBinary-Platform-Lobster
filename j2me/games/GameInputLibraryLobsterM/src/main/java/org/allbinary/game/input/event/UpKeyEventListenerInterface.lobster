@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.input.event
+// jinterface UpKeyEventListenerInterface extends EventListenerInterface
+// jabstract UpKeyEventListenerInterface onUpKeyEvent_1
+var UpKeyEventListenerInterface__sinit: int = 0
+def UpKeyEventListenerInterface__clinit() -> int:
+	if (UpKeyEventListenerInterface__sinit != 0):
+		return 0
+	UpKeyEventListenerInterface__sinit = 1
+	return 0
+

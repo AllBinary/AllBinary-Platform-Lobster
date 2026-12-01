@@ -1,0 +1,43 @@
+// jpackage org.allbinary.game.canvas
+// jclass ABToGBUtil extends Object
+// jfield ABToGBUtil abCanvas allBinaryGameLayerManager
+var ABToGBUtil__sinit: int = 0
+var ABToGBUtil__sv_instance: int = 0
+def ABToGBUtil__sget_instance() -> int:
+	ABToGBUtil__clinit()
+	return ABToGBUtil__sv_instance
+def ABToGBUtil__sset_instance(v: int) -> int:
+	ABToGBUtil__clinit()
+	ABToGBUtil__sv_instance = v
+	return v
+def ABToGBUtil__clinit() -> int:
+	if (ABToGBUtil__sinit != 0):
+		return 0
+	ABToGBUtil__sinit = 1
+	Object__clinit()
+	ABToGBUtil__sv_instance = ABToGBUtil__new_0()
+	return 0
+def ABToGBUtil__initFields(this: int) -> int:
+	ABToGBUtil__uset_abCanvas(this, NullCanvas__sget_NULL_CANVAS())
+	if (jexc != 0):
+		return 0
+	ABToGBUtil__uset_allBinaryGameLayerManager(this, AllBinaryGameLayerManager__s_getNullInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def ABToGBUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ABToGBUtil__initFields(this)
+def ABToGBUtil__new_0() -> int:
+	ABToGBUtil__clinit()
+	var this: int = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil)
+	ABToGBUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ABToGBUtil__s_getInstance_0() -> int:
+	ABToGBUtil__clinit()
+	return ABToGBUtil__sget_instance()
+

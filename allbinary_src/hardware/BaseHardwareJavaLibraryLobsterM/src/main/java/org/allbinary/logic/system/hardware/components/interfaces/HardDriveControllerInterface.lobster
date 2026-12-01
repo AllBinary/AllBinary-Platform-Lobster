@@ -1,0 +1,9 @@
+// jpackage org.allbinary.logic.system.hardware.components.interfaces
+// jinterface HardDriveControllerInterface
+var HardDriveControllerInterface__sinit: int = 0
+def HardDriveControllerInterface__clinit() -> int:
+	if (HardDriveControllerInterface__sinit != 0):
+		return 0
+	HardDriveControllerInterface__sinit = 1
+	return 0
+

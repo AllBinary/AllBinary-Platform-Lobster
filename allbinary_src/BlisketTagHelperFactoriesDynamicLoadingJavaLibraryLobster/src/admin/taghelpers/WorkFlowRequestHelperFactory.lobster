@@ -1,0 +1,47 @@
+// jpackage admin.taghelpers
+// jclass WorkFlowRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var WorkFlowRequestHelperFactory__sinit: int = 0
+var WorkFlowRequestHelperFactory__sv_CLASSNAME: int = 0
+def WorkFlowRequestHelperFactory__sget_CLASSNAME() -> int:
+	WorkFlowRequestHelperFactory__clinit()
+	return WorkFlowRequestHelperFactory__sv_CLASSNAME
+def WorkFlowRequestHelperFactory__sset_CLASSNAME(v: int) -> int:
+	WorkFlowRequestHelperFactory__clinit()
+	WorkFlowRequestHelperFactory__sv_CLASSNAME = v
+	return v
+var WorkFlowRequestHelperFactory__sv_FACTORYNAME: int = 0
+def WorkFlowRequestHelperFactory__sget_FACTORYNAME() -> int:
+	WorkFlowRequestHelperFactory__clinit()
+	return WorkFlowRequestHelperFactory__sv_FACTORYNAME
+def WorkFlowRequestHelperFactory__sset_FACTORYNAME(v: int) -> int:
+	WorkFlowRequestHelperFactory__clinit()
+	WorkFlowRequestHelperFactory__sv_FACTORYNAME = v
+	return v
+def WorkFlowRequestHelperFactory__clinit() -> int:
+	if (WorkFlowRequestHelperFactory__sinit != 0):
+		return 0
+	WorkFlowRequestHelperFactory__sinit = 1
+	Object__clinit()
+	WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.WorkFlowHelper")
+	WorkFlowRequestHelperFactory__sv_FACTORYNAME = jr_str("WorkFlowHelperFactory")
+	return 0
+def WorkFlowRequestHelperFactory__initFields(this: int) -> int:
+	return 0
+def WorkFlowRequestHelperFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	WorkFlowRequestHelperFactory__initFields(this)
+	return 0
+def WorkFlowRequestHelperFactory__new_0() -> int:
+	WorkFlowRequestHelperFactory__clinit()
+	var this: int = jnew(jcid_WorkFlowRequestHelperFactory, jsize_WorkFlowRequestHelperFactory)
+	WorkFlowRequestHelperFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def WorkFlowRequestHelperFactory__m_getInstance_2__pOO(this: int, p_hashMap: int, p_pageContext: int) -> int:
+	var l_hashMap: int = p_hashMap
+	var l_pageContext: int = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(WorkFlowRequestHelperFactory__uget_FACTORYNAME(this), WorkFlowRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+

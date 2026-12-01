@@ -1,0 +1,9 @@
+// jpackage org.allbinary.animation
+// jinterface BasicAnimationInterfaceFactoryInterface
+var BasicAnimationInterfaceFactoryInterface__sinit: int = 0
+def BasicAnimationInterfaceFactoryInterface__clinit() -> int:
+	if (BasicAnimationInterfaceFactoryInterface__sinit != 0):
+		return 0
+	BasicAnimationInterfaceFactoryInterface__sinit = 1
+	return 0
+

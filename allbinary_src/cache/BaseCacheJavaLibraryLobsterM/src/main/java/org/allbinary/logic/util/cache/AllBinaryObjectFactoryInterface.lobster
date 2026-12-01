@@ -1,0 +1,10 @@
+// jpackage org.allbinary.logic.util.cache
+// jinterface AllBinaryObjectFactoryInterface
+// jabstract AllBinaryObjectFactoryInterface getInstance_0
+var AllBinaryObjectFactoryInterface__sinit: int = 0
+def AllBinaryObjectFactoryInterface__clinit() -> int:
+	if (AllBinaryObjectFactoryInterface__sinit != 0):
+		return 0
+	AllBinaryObjectFactoryInterface__sinit = 1
+	return 0
+

@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.ag.life
+// jinterface LifeVisitorInterface
+// jabstract LifeVisitorInterface visit_1
+var LifeVisitorInterface__sinit: int = 0
+def LifeVisitorInterface__clinit() -> int:
+	if (LifeVisitorInterface__sinit != 0):
+		return 0
+	LifeVisitorInterface__sinit = 1
+	return 0
+

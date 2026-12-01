@@ -1,0 +1,10 @@
+// jpackage org.allbinary.layer
+// jinterface AllBinaryLayerFactoryInterface
+// jabstract AllBinaryLayerFactoryInterface getInstance_0
+var AllBinaryLayerFactoryInterface__sinit: int = 0
+def AllBinaryLayerFactoryInterface__clinit() -> int:
+	if (AllBinaryLayerFactoryInterface__sinit != 0):
+		return 0
+	AllBinaryLayerFactoryInterface__sinit = 1
+	return 0
+

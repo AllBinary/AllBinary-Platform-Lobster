@@ -1,0 +1,28 @@
+// jpackage admin.taghelpers
+// jclass TagHelper extends Object implements TagHelperInterface
+// jfield TagHelper commonStrings
+var TagHelper__sinit: int = 0
+def TagHelper__clinit() -> int:
+	if (TagHelper__sinit != 0):
+		return 0
+	TagHelper__sinit = 1
+	Object__clinit()
+	return 0
+def TagHelper__initFields(this: int) -> int:
+	TagHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def TagHelper__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return TagHelper__initFields(this)
+def TagHelper__new_0() -> int:
+	TagHelper__clinit()
+	var this: int = jnew(jcid_TagHelper, jsize_TagHelper)
+	TagHelper__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

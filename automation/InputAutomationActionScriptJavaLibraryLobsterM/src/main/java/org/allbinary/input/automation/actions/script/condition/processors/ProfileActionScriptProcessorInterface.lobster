@@ -1,0 +1,9 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors
+// jinterface ProfileActionScriptProcessorInterface extends CustomTreeNodeInterface DomNodeInterface MutableTreeNode ProfileActionScriptItemInterface
+var ProfileActionScriptProcessorInterface__sinit: int = 0
+def ProfileActionScriptProcessorInterface__clinit() -> int:
+	if (ProfileActionScriptProcessorInterface__sinit != 0):
+		return 0
+	ProfileActionScriptProcessorInterface__sinit = 1
+	return 0
+

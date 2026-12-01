@@ -1,0 +1,10 @@
+// jpackage org.allbinary.gui.dialog
+// jinterface CloseJDialogListenerInterface
+// jabstract CloseJDialogListenerInterface onClose_0
+var CloseJDialogListenerInterface__sinit: int = 0
+def CloseJDialogListenerInterface__clinit() -> int:
+	if (CloseJDialogListenerInterface__sinit != 0):
+		return 0
+	CloseJDialogListenerInterface__sinit = 1
+	return 0
+

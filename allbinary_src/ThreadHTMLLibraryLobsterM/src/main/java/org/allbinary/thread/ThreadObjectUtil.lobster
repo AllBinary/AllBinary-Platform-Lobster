@@ -1,0 +1,56 @@
+// jpackage org.allbinary.thread
+// jclass ThreadObjectUtil extends Object
+// jfield ThreadObjectUtil NULL_PRIORITY_RUNNABLE
+var ThreadObjectUtil__sinit: int = 0
+var ThreadObjectUtil__sv_instance: int = 0
+def ThreadObjectUtil__sget_instance() -> int:
+	ThreadObjectUtil__clinit()
+	return ThreadObjectUtil__sv_instance
+def ThreadObjectUtil__sset_instance(v: int) -> int:
+	ThreadObjectUtil__clinit()
+	ThreadObjectUtil__sv_instance = v
+	return v
+def ThreadObjectUtil__clinit() -> int:
+	if (ThreadObjectUtil__sinit != 0):
+		return 0
+	ThreadObjectUtil__sinit = 1
+	Object__clinit()
+	ThreadObjectUtil__sv_instance = ThreadObjectUtil__new_0()
+	return 0
+def ThreadObjectUtil__initFields(this: int) -> int:
+	ThreadObjectUtil__uset_NULL_PRIORITY_RUNNABLE(this, NullPriorityRunnable__new_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def ThreadObjectUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ThreadObjectUtil__initFields(this)
+def ThreadObjectUtil__new_0() -> int:
+	ThreadObjectUtil__clinit()
+	var this: int = jnew(jcid_ThreadObjectUtil, jsize_ThreadObjectUtil)
+	ThreadObjectUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ThreadObjectUtil__s_getInstance_0() -> int:
+	ThreadObjectUtil__clinit()
+	return ThreadObjectUtil__sget_instance()
+def ThreadObjectUtil__m_notifyObject_1__pO(this: int, p_anyType: int) -> int:
+	var l_anyType: int = p_anyType
+	return 0
+def ThreadObjectUtil__m_waitObject_1__pO(this: int, p_anyType: int) -> int:
+	var l_anyType: int = p_anyType
+	return 0
+def ThreadObjectUtil__m_waitObjectFor_2__pOL(this: int, p_anyType: int, p_delay: int) -> int:
+	var l_anyType: int = p_anyType
+	var l_delay: int = p_delay
+	return 0
+def ThreadObjectUtil__m_processThread_1__pO(this: int, p_runnable: int) -> int:
+	var l_runnable: int = p_runnable
+	jm_run_0(l_runnable)
+	if (jexc != 0):
+		return 0
+	return 0
+

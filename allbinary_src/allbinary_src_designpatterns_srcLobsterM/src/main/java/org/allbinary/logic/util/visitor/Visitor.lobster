@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.util.visitor
+// jclass Visitor extends Object implements VisitorInterface
+// jfield Visitor nullUtil
+var Visitor__sinit: int = 0
+var Visitor__sv_instance: int = 0
+def Visitor__sget_instance() -> int:
+	Visitor__clinit()
+	return Visitor__sv_instance
+def Visitor__sset_instance(v: int) -> int:
+	Visitor__clinit()
+	Visitor__sv_instance = v
+	return v
+def Visitor__clinit() -> int:
+	if (Visitor__sinit != 0):
+		return 0
+	Visitor__sinit = 1
+	Object__clinit()
+	Visitor__sv_instance = Visitor__new_0()
+	return 0
+def Visitor__initFields(this: int) -> int:
+	Visitor__uset_nullUtil(this, NullUtil__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def Visitor__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return Visitor__initFields(this)
+def Visitor__new_0() -> int:
+	Visitor__clinit()
+	var this: int = jnew(jcid_Visitor, jsize_Visitor)
+	Visitor__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def Visitor__m_visit_1__pO(this: int, p_anyType: int) -> int:
+	var l_anyType: int = p_anyType
+	return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
+def Visitor__s_getInstance_0() -> int:
+	Visitor__clinit()
+	return Visitor__sget_instance()
+

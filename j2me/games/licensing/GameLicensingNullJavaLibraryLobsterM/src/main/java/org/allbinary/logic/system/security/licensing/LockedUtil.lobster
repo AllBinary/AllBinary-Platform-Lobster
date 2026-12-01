@@ -1,0 +1,41 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LockedUtil extends Object implements LockedUtilInterface
+var LockedUtil__sinit: int = 0
+var LockedUtil__sv_instance: int = 0
+def LockedUtil__sget_instance() -> int:
+	LockedUtil__clinit()
+	return LockedUtil__sv_instance
+def LockedUtil__sset_instance(v: int) -> int:
+	LockedUtil__clinit()
+	LockedUtil__sv_instance = v
+	return v
+def LockedUtil__clinit() -> int:
+	if (LockedUtil__sinit != 0):
+		return 0
+	LockedUtil__sinit = 1
+	Object__clinit()
+	LockedUtil__sv_instance = LockedUtil__new_0()
+	return 0
+def LockedUtil__initFields(this: int) -> int:
+	return 0
+def LockedUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return LockedUtil__initFields(this)
+def LockedUtil__new_0() -> int:
+	LockedUtil__clinit()
+	var this: int = jnew(jcid_LockedUtil, jsize_LockedUtil)
+	LockedUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def LockedUtil__s_getInstance_0() -> int:
+	LockedUtil__clinit()
+	return LockedUtil__sget_instance()
+def LockedUtil__m_isLocked_0(this: int) -> int:
+	return 1
+def LockedUtil__m_isLockedFeature_1__pO(this: int, p_lockableFeatrue: int) -> int:
+	var l_lockableFeatrue: int = p_lockableFeatrue
+	return 1
+

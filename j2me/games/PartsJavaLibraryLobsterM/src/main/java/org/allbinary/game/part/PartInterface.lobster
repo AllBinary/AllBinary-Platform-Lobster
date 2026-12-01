@@ -1,0 +1,9 @@
+// jpackage org.allbinary.game.part
+// jinterface PartInterface extends PaintableInterface AnimationInterfaceCompositeInterface
+var PartInterface__sinit: int = 0
+def PartInterface__clinit() -> int:
+	if (PartInterface__sinit != 0):
+		return 0
+	PartInterface__sinit = 1
+	return 0
+

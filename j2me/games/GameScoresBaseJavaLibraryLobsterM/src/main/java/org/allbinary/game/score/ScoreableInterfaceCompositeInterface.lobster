@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.score
+// jinterface ScoreableInterfaceCompositeInterface
+// jabstract ScoreableInterfaceCompositeInterface getScoreableInterface_0
+var ScoreableInterfaceCompositeInterface__sinit: int = 0
+def ScoreableInterfaceCompositeInterface__clinit() -> int:
+	if (ScoreableInterfaceCompositeInterface__sinit != 0):
+		return 0
+	ScoreableInterfaceCompositeInterface__sinit = 1
+	return 0
+

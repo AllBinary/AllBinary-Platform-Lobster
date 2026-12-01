@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.input
+// jinterface CompleteMotionGestureInputEventListenerInterface extends EventListenerInterface
+// jabstract CompleteMotionGestureInputEventListenerInterface onCompleteMotionGestureInputEvent_1
+var CompleteMotionGestureInputEventListenerInterface__sinit: int = 0
+def CompleteMotionGestureInputEventListenerInterface__clinit() -> int:
+	if (CompleteMotionGestureInputEventListenerInterface__sinit != 0):
+		return 0
+	CompleteMotionGestureInputEventListenerInterface__sinit = 1
+	return 0
+

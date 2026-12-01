@@ -1,0 +1,23 @@
+// jclass BooleanTest extends Object
+var BooleanTest__sinit: int = 0
+def BooleanTest__clinit() -> int:
+	if (BooleanTest__sinit != 0):
+		return 0
+	BooleanTest__sinit = 1
+	Object__clinit()
+	return 0
+def BooleanTest__initFields(this: int) -> int:
+	return 0
+def BooleanTest__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return BooleanTest__initFields(this)
+def BooleanTest__new_0() -> int:
+	BooleanTest__clinit()
+	var this: int = jnew(jcid_BooleanTest, jsize_BooleanTest)
+	BooleanTest__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

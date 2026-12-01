@@ -1,0 +1,41 @@
+// jpackage org.allbinary.android.view
+// jclass AllBinaryRenderer extends Object
+var AllBinaryRenderer__sinit: int = 0
+var AllBinaryRenderer__sv_instance: int = 0
+def AllBinaryRenderer__sget_instance() -> int:
+	AllBinaryRenderer__clinit()
+	return AllBinaryRenderer__sv_instance
+def AllBinaryRenderer__sset_instance(v: int) -> int:
+	AllBinaryRenderer__clinit()
+	AllBinaryRenderer__sv_instance = v
+	return v
+def AllBinaryRenderer__clinit() -> int:
+	if (AllBinaryRenderer__sinit != 0):
+		return 0
+	AllBinaryRenderer__sinit = 1
+	Object__clinit()
+	AllBinaryRenderer__sv_instance = AllBinaryRenderer__new_0()
+	return 0
+def AllBinaryRenderer__initFields(this: int) -> int:
+	return 0
+def AllBinaryRenderer__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return AllBinaryRenderer__initFields(this)
+def AllBinaryRenderer__new_0() -> int:
+	AllBinaryRenderer__clinit()
+	var this: int = jnew(jcid_AllBinaryRenderer, jsize_AllBinaryRenderer)
+	AllBinaryRenderer__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def AllBinaryRenderer__s_getInstance_0() -> int:
+	AllBinaryRenderer__clinit()
+	return AllBinaryRenderer__sget_instance()
+def AllBinaryRenderer__m_setRunnable_1__pO(this: int, p_runnable: int) -> int:
+	var l_runnable: int = p_runnable
+	return 0
+def AllBinaryRenderer__m_clearRunnable_0(this: int) -> int:
+	return 0
+

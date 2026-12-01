@@ -1,0 +1,9 @@
+// jpackage org.allbinary.graphics.form.item
+// jinterface ABCustomItemCommandListener
+var ABCustomItemCommandListener__sinit: int = 0
+def ABCustomItemCommandListener__clinit() -> int:
+	if (ABCustomItemCommandListener__sinit != 0):
+		return 0
+	ABCustomItemCommandListener__sinit = 1
+	return 0
+

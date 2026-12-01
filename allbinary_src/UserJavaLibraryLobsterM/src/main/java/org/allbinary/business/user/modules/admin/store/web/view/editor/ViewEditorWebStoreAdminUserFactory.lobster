@@ -1,0 +1,30 @@
+// jpackage org.allbinary.business.user.modules.admin.store.web.view.editor
+// jclass ViewEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
+var ViewEditorWebStoreAdminUserFactory__sinit: int = 0
+def ViewEditorWebStoreAdminUserFactory__clinit() -> int:
+	if (ViewEditorWebStoreAdminUserFactory__sinit != 0):
+		return 0
+	ViewEditorWebStoreAdminUserFactory__sinit = 1
+	Object__clinit()
+	return 0
+def ViewEditorWebStoreAdminUserFactory__initFields(this: int) -> int:
+	return 0
+def ViewEditorWebStoreAdminUserFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	ViewEditorWebStoreAdminUserFactory__initFields(this)
+	return 0
+def ViewEditorWebStoreAdminUserFactory__new_0() -> int:
+	ViewEditorWebStoreAdminUserFactory__clinit()
+	var this: int = jnew(jcid_ViewEditorWebStoreAdminUserFactory, jsize_ViewEditorWebStoreAdminUserFactory)
+	ViewEditorWebStoreAdminUserFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ViewEditorWebStoreAdminUserFactory__m_getInstance_0(this: int) -> int:
+	return ViewEditorWebStoreAdminUser__new_0()
+def ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO(this: int, p_hashMap: int) -> int:
+	var l_hashMap: int = p_hashMap
+	return ViewEditorWebStoreAdminUser__new_1(l_hashMap)
+

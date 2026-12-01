@@ -1,0 +1,10 @@
+// jpackage org.allbinary.view
+// jinterface ViewPositionFactoryInterface
+// jabstract ViewPositionFactoryInterface getInstance_0
+var ViewPositionFactoryInterface__sinit: int = 0
+def ViewPositionFactoryInterface__clinit() -> int:
+	if (ViewPositionFactoryInterface__sinit != 0):
+		return 0
+	ViewPositionFactoryInterface__sinit = 1
+	return 0
+

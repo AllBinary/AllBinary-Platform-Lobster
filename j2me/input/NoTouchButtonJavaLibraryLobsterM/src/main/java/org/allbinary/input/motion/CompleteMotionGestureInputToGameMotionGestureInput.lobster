@@ -1,0 +1,45 @@
+// jpackage org.allbinary.input.motion
+// jclass CompleteMotionGestureInputToGameMotionGestureInput extends Object
+// jfield CompleteMotionGestureInputToGameMotionGestureInput commonStrings
+var CompleteMotionGestureInputToGameMotionGestureInput__sinit: int = 0
+var CompleteMotionGestureInputToGameMotionGestureInput__sv_instance: int = 0
+def CompleteMotionGestureInputToGameMotionGestureInput__sget_instance() -> int:
+	CompleteMotionGestureInputToGameMotionGestureInput__clinit()
+	return CompleteMotionGestureInputToGameMotionGestureInput__sv_instance
+def CompleteMotionGestureInputToGameMotionGestureInput__sset_instance(v: int) -> int:
+	CompleteMotionGestureInputToGameMotionGestureInput__clinit()
+	CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = v
+	return v
+def CompleteMotionGestureInputToGameMotionGestureInput__clinit() -> int:
+	if (CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0):
+		return 0
+	CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1
+	Object__clinit()
+	CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = CompleteMotionGestureInputToGameMotionGestureInput__new_0()
+	return 0
+def CompleteMotionGestureInputToGameMotionGestureInput__initFields(this: int) -> int:
+	CompleteMotionGestureInputToGameMotionGestureInput__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def CompleteMotionGestureInputToGameMotionGestureInput__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return CompleteMotionGestureInputToGameMotionGestureInput__initFields(this)
+def CompleteMotionGestureInputToGameMotionGestureInput__new_0() -> int:
+	CompleteMotionGestureInputToGameMotionGestureInput__clinit()
+	var this: int = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput)
+	CompleteMotionGestureInputToGameMotionGestureInput__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() -> int:
+	CompleteMotionGestureInputToGameMotionGestureInput__clinit()
+	return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance()
+def CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: int) -> int:
+	PreLogUtil__s_put_3__hSOS(jr_str("No Touch Button = No Compound Motion Gestures"), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)))
+	if (jexc != 0):
+		return 0
+	return 0
+

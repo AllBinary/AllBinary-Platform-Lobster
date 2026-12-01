@@ -1,0 +1,34 @@
+// jpackage org.allbinary.logic.visual.transform.template.customizer
+// jclass TransformTemplateCustomizersData extends Object
+var TransformTemplateCustomizersData__sinit: int = 0
+var TransformTemplateCustomizersData__sv_NAME: int = 0
+def TransformTemplateCustomizersData__sget_NAME() -> int:
+	TransformTemplateCustomizersData__clinit()
+	return TransformTemplateCustomizersData__sv_NAME
+def TransformTemplateCustomizersData__sset_NAME(v: int) -> int:
+	TransformTemplateCustomizersData__clinit()
+	TransformTemplateCustomizersData__sv_NAME = v
+	return v
+def TransformTemplateCustomizersData__clinit() -> int:
+	if (TransformTemplateCustomizersData__sinit != 0):
+		return 0
+	TransformTemplateCustomizersData__sinit = 1
+	Object__clinit()
+	TransformTemplateCustomizersData__sv_NAME = jr_str("TEMPLATE_CUSTOMIZERS_NAME")
+	return 0
+def TransformTemplateCustomizersData__initFields(this: int) -> int:
+	return 0
+def TransformTemplateCustomizersData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	TransformTemplateCustomizersData__initFields(this)
+	return 0
+def TransformTemplateCustomizersData__new_0() -> int:
+	TransformTemplateCustomizersData__clinit()
+	var this: int = jnew(jcid_TransformTemplateCustomizersData, jsize_TransformTemplateCustomizersData)
+	TransformTemplateCustomizersData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

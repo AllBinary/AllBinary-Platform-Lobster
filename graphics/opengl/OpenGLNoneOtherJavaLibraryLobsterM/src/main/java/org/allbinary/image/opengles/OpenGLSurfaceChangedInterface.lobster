@@ -1,0 +1,10 @@
+// jpackage org.allbinary.image.opengles
+// jinterface OpenGLSurfaceChangedInterface
+// jabstract OpenGLSurfaceChangedInterface set_1
+var OpenGLSurfaceChangedInterface__sinit: int = 0
+def OpenGLSurfaceChangedInterface__clinit() -> int:
+	if (OpenGLSurfaceChangedInterface__sinit != 0):
+		return 0
+	OpenGLSurfaceChangedInterface__sinit = 1
+	return 0
+

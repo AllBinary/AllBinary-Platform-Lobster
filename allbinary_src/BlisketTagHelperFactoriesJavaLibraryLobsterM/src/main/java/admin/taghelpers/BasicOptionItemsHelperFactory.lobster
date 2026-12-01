@@ -1,0 +1,45 @@
+// jpackage admin.taghelpers
+// jclass BasicOptionItemsHelperFactory extends TagHelperFactory
+// jfield BasicOptionItemsHelperFactory logUtil
+var BasicOptionItemsHelperFactory__sinit: int = 0
+def BasicOptionItemsHelperFactory__clinit() -> int:
+	if (BasicOptionItemsHelperFactory__sinit != 0):
+		return 0
+	BasicOptionItemsHelperFactory__sinit = 1
+	TagHelperFactory__clinit()
+	return 0
+def BasicOptionItemsHelperFactory__initFields(this: int) -> int:
+	BasicOptionItemsHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def BasicOptionItemsHelperFactory__init_0(this: int) -> int:
+	TagHelperFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	BasicOptionItemsHelperFactory__initFields(this)
+	return 0
+def BasicOptionItemsHelperFactory__new_0() -> int:
+	BasicOptionItemsHelperFactory__clinit()
+	var this: int = jnew(jcid_BasicOptionItemsHelperFactory, jsize_BasicOptionItemsHelperFactory)
+	BasicOptionItemsHelperFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def BasicOptionItemsHelperFactory__m_getInstance_2__pOO(this: int, p_hashMap: int, p_pageContext: int) -> int:
+	var l_hashMap: int = p_hashMap
+	var l_pageContext: int = p_pageContext
+	while true:
+		return BasicOptionItemsHelper__new_2(l_hashMap, l_pageContext)
+	if ((jexc != 0) and (jr_catch(jcid_Exception))):
+		var l_e: int = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))):
+			jm_put_4__hSOSU(BasicOptionItemsHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(BasicOptionItemsHelperFactory__uget_commonStrings(this)), l_e)
+			if (jexc != 0):
+				return 0
+		return 0
+	if (jexc != 0):
+		return 0
+	return 0
+

@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.combat.destroy.event
+// jinterface DestroyedEventListenerInterface extends EventListenerInterface
+// jabstract DestroyedEventListenerInterface onDestroyed_1
+var DestroyedEventListenerInterface__sinit: int = 0
+def DestroyedEventListenerInterface__clinit() -> int:
+	if (DestroyedEventListenerInterface__sinit != 0):
+		return 0
+	DestroyedEventListenerInterface__sinit = 1
+	return 0
+

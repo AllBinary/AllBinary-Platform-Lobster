@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.part
+// jclass PartInterfaceUtil extends Object
+var PartInterfaceUtil__sinit: int = 0
+var PartInterfaceUtil__sv_SINGLETON: int = 0
+def PartInterfaceUtil__sget_SINGLETON() -> int:
+	PartInterfaceUtil__clinit()
+	return PartInterfaceUtil__sv_SINGLETON
+def PartInterfaceUtil__sset_SINGLETON(v: int) -> int:
+	PartInterfaceUtil__clinit()
+	PartInterfaceUtil__sv_SINGLETON = v
+	return v
+def PartInterfaceUtil__clinit() -> int:
+	if (PartInterfaceUtil__sinit != 0):
+		return 0
+	PartInterfaceUtil__sinit = 1
+	Object__clinit()
+	PartInterfaceUtil__sv_SINGLETON = jr_newArray(0)
+	return 0
+def PartInterfaceUtil__initFields(this: int) -> int:
+	return 0
+def PartInterfaceUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return PartInterfaceUtil__initFields(this)
+def PartInterfaceUtil__new_0() -> int:
+	PartInterfaceUtil__clinit()
+	var this: int = jnew(jcid_PartInterfaceUtil, jsize_PartInterfaceUtil)
+	PartInterfaceUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def PartInterfaceUtil__s_getZeroArray_0() -> int:
+	PartInterfaceUtil__clinit()
+	return PartInterfaceUtil__sget_SINGLETON()
+

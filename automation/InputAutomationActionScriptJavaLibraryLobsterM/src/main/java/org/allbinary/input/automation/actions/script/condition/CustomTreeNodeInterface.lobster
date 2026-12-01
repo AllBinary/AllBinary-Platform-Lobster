@@ -1,0 +1,10 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jinterface CustomTreeNodeInterface extends MutableTreeNode
+// jabstract CustomTreeNodeInterface getJPopupMenu_0
+var CustomTreeNodeInterface__sinit: int = 0
+def CustomTreeNodeInterface__clinit() -> int:
+	if (CustomTreeNodeInterface__sinit != 0):
+		return 0
+	CustomTreeNodeInterface__sinit = 1
+	return 0
+

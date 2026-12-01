@@ -1,0 +1,10 @@
+// jpackage org.allbinary.animation
+// jinterface AnimationListener extends EventListenerInterface
+// jabstract AnimationListener onEnd_0
+var AnimationListener__sinit: int = 0
+def AnimationListener__clinit() -> int:
+	if (AnimationListener__sinit != 0):
+		return 0
+	AnimationListener__sinit = 1
+	return 0
+

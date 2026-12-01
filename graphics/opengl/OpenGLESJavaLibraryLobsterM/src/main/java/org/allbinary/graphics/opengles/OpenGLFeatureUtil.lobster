@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLFeatureUtil extends Object
+// jfield OpenGLFeatureUtil anyThreed
+var OpenGLFeatureUtil__sinit: int = 0
+var OpenGLFeatureUtil__sv_instance: int = 0
+def OpenGLFeatureUtil__sget_instance() -> int:
+	OpenGLFeatureUtil__clinit()
+	return OpenGLFeatureUtil__sv_instance
+def OpenGLFeatureUtil__sset_instance(v: int) -> int:
+	OpenGLFeatureUtil__clinit()
+	OpenGLFeatureUtil__sv_instance = v
+	return v
+def OpenGLFeatureUtil__clinit() -> int:
+	if (OpenGLFeatureUtil__sinit != 0):
+		return 0
+	OpenGLFeatureUtil__sinit = 1
+	Object__clinit()
+	OpenGLFeatureUtil__sv_instance = OpenGLFeatureUtil__new_0()
+	return 0
+def OpenGLFeatureUtil__initFields(this: int) -> int:
+	return 0
+def OpenGLFeatureUtil__s_getInstance_0() -> int:
+	OpenGLFeatureUtil__clinit()
+	return OpenGLFeatureUtil__sget_instance()
+def OpenGLFeatureUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	OpenGLFeatureUtil__initFields(this)
+	var l_openGLConfiguration: int = OpenGLConfiguration__s_getInstance_0()
+	if (jexc != 0):
+		return 0
+	var l_features: int = Features__s_getInstance_0()
+	if (jexc != 0):
+		return 0
+	var l_openGLFeatureFactory: int = OpenGLFeatureFactory__s_getInstance_0()
+	if (jexc != 0):
+		return 0
+	OpenGLFeatureUtil__uset_anyThreed(this, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) and (jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) or jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))))
+	if (jexc != 0):
+		return 0
+	return 0
+def OpenGLFeatureUtil__new_0() -> int:
+	OpenGLFeatureUtil__clinit()
+	var this: int = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil)
+	OpenGLFeatureUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def OpenGLFeatureUtil__m_isAnyThreed_0(this: int) -> int:
+	return OpenGLFeatureUtil__uget_anyThreed(this)
+

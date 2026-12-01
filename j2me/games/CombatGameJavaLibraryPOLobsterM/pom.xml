@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMLobster</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMLobster</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryLobsterM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryLobsterM</module>
+
+        <module>../../../physics/MovementJavaLibraryLobsterM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryLobsterM</module>
+        <module>../../games/PickupGameJavaLibraryLobsterM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryLobsterM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryLobsterM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryLobsterM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryLobsterM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryLobsterM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryLobsterM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryLobsterM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryLobsterM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryLobsterM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryLobsterM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryLobsterM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryLobsterM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryLobsterM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryLobsterM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryLobsterM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryLobsterM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryLobsterM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryLobsterM</module>
+        <module>../../games/CollisionLibraryLobsterM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryLobsterM</module>
+
+        <module>../../games/PickupLayerJavaLibraryLobsterM</module>
+
+        <module>../../games/DamageGameJavaLibraryLobsterM</module>
+        <module>../../games/DropJavaLibraryLobsterM</module>
+        <module>../../games/WeaponLayerJavaLibraryLobsterM</module>
+
+        <module>../../games/CombatGameJavaLibraryLobsterM</module>
+        <module>../../games/LifeJavaLibraryLobsterM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryLobsterM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryLobsterM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryLobsterM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryLobsterM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryLobsterM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryLobsterM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryLobsterM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryLobsterM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackLobsterP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../worklobster/j2me/games/strategy/rts/RTSGameJavaLibraryLobsterP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryLobsterP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryLobsterM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryLobsterM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryLobsterM</module>
+
+        <module>../../input/TrackingEventJavaLibraryLobsterM</module>
+        <module>../../../game/behavior/BehaviorLibraryLobsterP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryLobsterP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryLobsterM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryLobsterM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryLobsterM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryLobsterM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

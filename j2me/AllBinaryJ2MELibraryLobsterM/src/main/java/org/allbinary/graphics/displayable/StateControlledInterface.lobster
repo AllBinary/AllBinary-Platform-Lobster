@@ -1,0 +1,10 @@
+// jpackage org.allbinary.graphics.displayable
+// jinterface StateControlledInterface
+// jabstract StateControlledInterface setState_1
+var StateControlledInterface__sinit: int = 0
+def StateControlledInterface__clinit() -> int:
+	if (StateControlledInterface__sinit != 0):
+		return 0
+	StateControlledInterface__sinit = 1
+	return 0
+

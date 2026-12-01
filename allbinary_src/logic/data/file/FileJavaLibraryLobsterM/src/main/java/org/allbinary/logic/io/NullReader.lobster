@@ -1,0 +1,47 @@
+// jpackage org.allbinary.logic.io
+// jclass NullReader extends Reader
+var NullReader__sinit: int = 0
+var NullReader__sv_NULL_READER: int = 0
+def NullReader__sget_NULL_READER() -> int:
+	NullReader__clinit()
+	return NullReader__sv_NULL_READER
+def NullReader__sset_NULL_READER(v: int) -> int:
+	NullReader__clinit()
+	NullReader__sv_NULL_READER = v
+	return v
+def NullReader__clinit() -> int:
+	if (NullReader__sinit != 0):
+		return 0
+	NullReader__sinit = 1
+	Reader__clinit()
+	NullReader__sv_NULL_READER = NullReader__new_0()
+	return 0
+def NullReader__initFields(this: int) -> int:
+	return 0
+def NullReader__init_0(this: int) -> int:
+	Reader__init_0(this)
+	if (jexc != 0):
+		return 0
+	return NullReader__initFields(this)
+def NullReader__new_0() -> int:
+	NullReader__clinit()
+	var this: int = jnew(jcid_NullReader, jsize_NullReader)
+	NullReader__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def NullReader__m_read_0(this: int) -> int:
+	return (-1)
+def NullReader__m_read_3__pAII(this: int, p_cbuf: int, p_off: int, p_len: int) -> int:
+	var l_cbuf: int = p_cbuf
+	var l_off: int = p_off
+	var l_len: int = p_len
+	return (-1)
+def NullReader__m_ready_0(this: int) -> int:
+	return 0
+def NullReader__m_skip_1__pL(this: int, p_n: int) -> int:
+	var l_n: int = p_n
+	return 0
+def NullReader__m_close_0(this: int) -> int:
+	return 0
+

@@ -1,0 +1,34 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass GenericProfileActionScriptConditionData extends Object
+var GenericProfileActionScriptConditionData__sinit: int = 0
+var GenericProfileActionScriptConditionData__sv_NAME: int = 0
+def GenericProfileActionScriptConditionData__sget_NAME() -> int:
+	GenericProfileActionScriptConditionData__clinit()
+	return GenericProfileActionScriptConditionData__sv_NAME
+def GenericProfileActionScriptConditionData__sset_NAME(v: int) -> int:
+	GenericProfileActionScriptConditionData__clinit()
+	GenericProfileActionScriptConditionData__sv_NAME = v
+	return v
+def GenericProfileActionScriptConditionData__clinit() -> int:
+	if (GenericProfileActionScriptConditionData__sinit != 0):
+		return 0
+	GenericProfileActionScriptConditionData__sinit = 1
+	Object__clinit()
+	GenericProfileActionScriptConditionData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_IF_NAME")
+	return 0
+def GenericProfileActionScriptConditionData__initFields(this: int) -> int:
+	return 0
+def GenericProfileActionScriptConditionData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	GenericProfileActionScriptConditionData__initFields(this)
+	return 0
+def GenericProfileActionScriptConditionData__new_0() -> int:
+	GenericProfileActionScriptConditionData__clinit()
+	var this: int = jnew(jcid_GenericProfileActionScriptConditionData, jsize_GenericProfileActionScriptConditionData)
+	GenericProfileActionScriptConditionData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

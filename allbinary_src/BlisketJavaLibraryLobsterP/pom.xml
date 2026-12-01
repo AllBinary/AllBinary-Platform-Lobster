@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPLobster</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPLobster</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryLobsterP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryLobsterM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryLobsterM</module>        
+
+        <module>../data/DataTableInterfacesLobsterM</module>
+        
+        <module>../QueueJavaLibraryLobsterM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryLobsterM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryLobsterM</module>
+
+        <module>../JavaUtilLibraryLobsterM</module>
+        <module>../NullInitInfoJavaLibraryLobsterM</module>        
+        <module>../InitInfoJavaLibraryLobsterM</module>
+        <module>../PreLoaderHttpJavaLibraryLobsterM</module>
+        
+        <module>../TagsBaseJavaLibraryLobsterM</module>
+        <module>../CustomLoaderJavaLibraryLobsterM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryLobsterM</module>
+        <module>../logic/data/file/FileJavaLibraryLobsterM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryLobsterM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryLobsterM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryLobsterM</module>
+
+        <module>../VisualStyleJavaLibraryLobsterM</module>
+
+        <module>../ConfigurationJavaLibraryLobsterM</module>
+
+        <module>../VisualTransformBaseJavaLibraryLobsterM</module>
+
+        <module>../CategoryBaseJavaLibraryLobsterM</module>
+        <module>../CategoryJavaLibraryLobsterM</module>
+
+        <module>../UserJavaLibraryLobsterM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryLobsterM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryLobsterM</module>
+        <module>../PaymentGatewayJavaLibraryLobsterM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryLobsterM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryLobsterM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryLobsterM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryLobsterM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryLobsterM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryLobsterM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryLobsterM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryLobsterM</module>
+        <module>../data/EntityVisualTransformJavaLibraryLobsterM</module>
+        <module>../data/EntityUserJavaLibraryLobsterM</module>
+        <module>../data/EntityWorkflowJavaLibraryLobsterM</module>
+
+        <module>../SMTPConfigurationJavaLibraryLobsterM</module>
+        <module>../SMTPBaseJavaLibraryLobsterM</module>
+
+        <module>../VisualTransformJavaLibraryLobsterM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryLobsterM</module>
+        <module>../GatewayJavaLibraryLobsterM</module>
+        
+        <module>../WorkflowBaseJavaLibraryLobsterM</module>
+        <module>../WorkflowJavaLibraryLobsterM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryLobsterM</module>
+        <module>../BlisketPreVOJavaLibraryLobsterM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryLobsterM</module>
+
+        <module>../UserCommerceJavaLibraryLobsterM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryLobsterM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryLobsterM</module>
+        <module>../BlisketBaseJavaLibraryLobsterM</module>
+
+        <module>../logging/LoggingGAEAllLobsterM</module>
+        <module>../BlisketJavaLibraryLobsterM</module>
+        
+    </modules>
+
+</project>
+

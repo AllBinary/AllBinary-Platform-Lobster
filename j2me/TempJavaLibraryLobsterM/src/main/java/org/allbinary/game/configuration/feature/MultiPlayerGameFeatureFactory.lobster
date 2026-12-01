@@ -1,0 +1,40 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass MultiPlayerGameFeatureFactory extends Object
+var MultiPlayerGameFeatureFactory__sinit: int = 0
+var MultiPlayerGameFeatureFactory__sv_instance: int = 0
+def MultiPlayerGameFeatureFactory__sget_instance() -> int:
+	MultiPlayerGameFeatureFactory__clinit()
+	return MultiPlayerGameFeatureFactory__sv_instance
+def MultiPlayerGameFeatureFactory__sset_instance(v: int) -> int:
+	MultiPlayerGameFeatureFactory__clinit()
+	MultiPlayerGameFeatureFactory__sv_instance = v
+	return v
+def MultiPlayerGameFeatureFactory__clinit() -> int:
+	if (MultiPlayerGameFeatureFactory__sinit != 0):
+		return 0
+	MultiPlayerGameFeatureFactory__sinit = 1
+	Object__clinit()
+	MultiPlayerGameFeatureFactory__sv_instance = MultiPlayerGameFeatureFactory__new_0()
+	return 0
+def MultiPlayerGameFeatureFactory__initFields(this: int) -> int:
+	return 0
+def MultiPlayerGameFeatureFactory__s_getInstance_0() -> int:
+	MultiPlayerGameFeatureFactory__clinit()
+	return MultiPlayerGameFeatureFactory__sget_instance()
+def MultiPlayerGameFeatureFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	MultiPlayerGameFeatureFactory__initFields(this)
+	return 0
+def MultiPlayerGameFeatureFactory__new_0() -> int:
+	MultiPlayerGameFeatureFactory__clinit()
+	var this: int = jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory)
+	MultiPlayerGameFeatureFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this: int, p_anyType: int) -> int:
+	var l_anyType: int = p_anyType
+	return 0
+

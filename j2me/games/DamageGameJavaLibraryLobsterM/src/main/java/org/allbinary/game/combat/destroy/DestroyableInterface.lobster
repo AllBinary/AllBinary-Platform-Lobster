@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.combat.destroy
+// jinterface DestroyableInterface extends NamedInterface
+// jabstract DestroyableInterface isDestroyed_0
+var DestroyableInterface__sinit: int = 0
+def DestroyableInterface__clinit() -> int:
+	if (DestroyableInterface__sinit != 0):
+		return 0
+	DestroyableInterface__sinit = 1
+	return 0
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.score
+// jclass HighScoreCommands extends Object
+// jfield HighScoreCommands DISPLAY PERSONAL WORLD
+var HighScoreCommands__sinit: int = 0
+var HighScoreCommands__sv_instance: int = 0
+def HighScoreCommands__sget_instance() -> int:
+	HighScoreCommands__clinit()
+	return HighScoreCommands__sv_instance
+def HighScoreCommands__sset_instance(v: int) -> int:
+	HighScoreCommands__clinit()
+	HighScoreCommands__sv_instance = v
+	return v
+def HighScoreCommands__clinit() -> int:
+	if (HighScoreCommands__sinit != 0):
+		return 0
+	HighScoreCommands__sinit = 1
+	Object__clinit()
+	HighScoreCommands__sv_instance = HighScoreCommands__new_0()
+	return 0
+def HighScoreCommands__initFields(this: int) -> int:
+	HighScoreCommands__uset_DISPLAY(this, Command__new_4(jr_str("Scores"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1))
+	if (jexc != 0):
+		return 0
+	HighScoreCommands__uset_PERSONAL(this, Command__new_4(jr_str("Personal"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1))
+	if (jexc != 0):
+		return 0
+	HighScoreCommands__uset_WORLD(this, Command__new_4(jr_str("World"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1))
+	if (jexc != 0):
+		return 0
+	return 0
+def HighScoreCommands__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return HighScoreCommands__initFields(this)
+def HighScoreCommands__new_0() -> int:
+	HighScoreCommands__clinit()
+	var this: int = jnew(jcid_HighScoreCommands, jsize_HighScoreCommands)
+	HighScoreCommands__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def HighScoreCommands__s_getInstance_0() -> int:
+	HighScoreCommands__clinit()
+	return HighScoreCommands__sget_instance()
+

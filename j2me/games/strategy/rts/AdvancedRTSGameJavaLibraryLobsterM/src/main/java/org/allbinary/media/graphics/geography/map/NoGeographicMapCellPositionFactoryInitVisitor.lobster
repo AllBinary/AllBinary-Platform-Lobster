@@ -1,0 +1,28 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass NoGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
+var NoGeographicMapCellPositionFactoryInitVisitor__sinit: int = 0
+def NoGeographicMapCellPositionFactoryInitVisitor__clinit() -> int:
+	if (NoGeographicMapCellPositionFactoryInitVisitor__sinit != 0):
+		return 0
+	NoGeographicMapCellPositionFactoryInitVisitor__sinit = 1
+	Object__clinit()
+	return 0
+def NoGeographicMapCellPositionFactoryInitVisitor__initFields(this: int) -> int:
+	return 0
+def NoGeographicMapCellPositionFactoryInitVisitor__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this)
+def NoGeographicMapCellPositionFactoryInitVisitor__new_0() -> int:
+	NoGeographicMapCellPositionFactoryInitVisitor__clinit()
+	var this: int = jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor)
+	NoGeographicMapCellPositionFactoryInitVisitor__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: int, p_tiledLayer: int, p_cellPosition: int) -> int:
+	var l_tiledLayer: int = p_tiledLayer
+	var l_cellPosition: int = p_cellPosition
+	return 0
+

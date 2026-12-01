@@ -1,0 +1,11 @@
+// jpackage org.allbinary.animation
+// jinterface RotationAnimationInterfaceCompositeInterface extends IndexedAnimationInterfaceCompositeInterface
+// jabstract RotationAnimationInterfaceCompositeInterface getRotationAnimationInterface_0
+// jabstract RotationAnimationInterfaceCompositeInterface setFrame_1
+var RotationAnimationInterfaceCompositeInterface__sinit: int = 0
+def RotationAnimationInterfaceCompositeInterface__clinit() -> int:
+	if (RotationAnimationInterfaceCompositeInterface__sinit != 0):
+		return 0
+	RotationAnimationInterfaceCompositeInterface__sinit = 1
+	return 0
+

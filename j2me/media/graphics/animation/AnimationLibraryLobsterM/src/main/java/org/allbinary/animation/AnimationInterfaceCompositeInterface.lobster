@@ -1,0 +1,10 @@
+// jpackage org.allbinary.animation
+// jinterface AnimationInterfaceCompositeInterface
+// jabstract AnimationInterfaceCompositeInterface getAnimationInterface_0
+var AnimationInterfaceCompositeInterface__sinit: int = 0
+def AnimationInterfaceCompositeInterface__clinit() -> int:
+	if (AnimationInterfaceCompositeInterface__sinit != 0):
+		return 0
+	AnimationInterfaceCompositeInterface__sinit = 1
+	return 0
+

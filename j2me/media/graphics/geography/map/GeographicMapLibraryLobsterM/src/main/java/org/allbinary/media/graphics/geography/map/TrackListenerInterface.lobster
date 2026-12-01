@@ -1,0 +1,10 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jinterface TrackListenerInterface
+// jabstract TrackListenerInterface finished_1
+var TrackListenerInterface__sinit: int = 0
+def TrackListenerInterface__clinit() -> int:
+	if (TrackListenerInterface__sinit != 0):
+		return 0
+	TrackListenerInterface__sinit = 1
+	return 0
+

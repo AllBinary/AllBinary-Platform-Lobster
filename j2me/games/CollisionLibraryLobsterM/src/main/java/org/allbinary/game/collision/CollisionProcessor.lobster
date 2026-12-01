@@ -1,0 +1,28 @@
+// jpackage org.allbinary.game.collision
+// jclass CollisionProcessor extends Object
+var CollisionProcessor__sinit: int = 0
+def CollisionProcessor__clinit() -> int:
+	if (CollisionProcessor__sinit != 0):
+		return 0
+	CollisionProcessor__sinit = 1
+	Object__clinit()
+	return 0
+def CollisionProcessor__initFields(this: int) -> int:
+	return 0
+def CollisionProcessor__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return CollisionProcessor__initFields(this)
+def CollisionProcessor__new_0() -> int:
+	CollisionProcessor__clinit()
+	var this: int = jnew(jcid_CollisionProcessor, jsize_CollisionProcessor)
+	CollisionProcessor__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def CollisionProcessor__m_isCollision_2__pOO(this: int, p_myLayer: int, p_myLayer2: int) -> int:
+	var l_myLayer: int = p_myLayer
+	var l_myLayer2: int = p_myLayer2
+	return 0
+

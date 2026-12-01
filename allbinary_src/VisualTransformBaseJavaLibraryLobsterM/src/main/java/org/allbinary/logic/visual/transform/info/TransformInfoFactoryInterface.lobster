@@ -1,0 +1,10 @@
+// jpackage org.allbinary.logic.visual.transform.info
+// jinterface TransformInfoFactoryInterface
+// jabstract TransformInfoFactoryInterface getInstance_3
+var TransformInfoFactoryInterface__sinit: int = 0
+def TransformInfoFactoryInterface__clinit() -> int:
+	if (TransformInfoFactoryInterface__sinit != 0):
+		return 0
+	TransformInfoFactoryInterface__sinit = 1
+	return 0
+

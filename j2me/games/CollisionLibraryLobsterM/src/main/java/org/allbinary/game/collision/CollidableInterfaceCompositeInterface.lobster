@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.collision
+// jinterface CollidableInterfaceCompositeInterface
+// jabstract CollidableInterfaceCompositeInterface getCollidableInferface_0
+var CollidableInterfaceCompositeInterface__sinit: int = 0
+def CollidableInterfaceCompositeInterface__clinit() -> int:
+	if (CollidableInterfaceCompositeInterface__sinit != 0):
+		return 0
+	CollidableInterfaceCompositeInterface__sinit = 1
+	return 0
+

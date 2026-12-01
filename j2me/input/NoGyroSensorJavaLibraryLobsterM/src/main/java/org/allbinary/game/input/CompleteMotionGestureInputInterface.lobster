@@ -1,0 +1,9 @@
+// jpackage org.allbinary.game.input
+// jinterface CompleteMotionGestureInputInterface extends NamedInterface
+var CompleteMotionGestureInputInterface__sinit: int = 0
+def CompleteMotionGestureInputInterface__clinit() -> int:
+	if (CompleteMotionGestureInputInterface__sinit != 0):
+		return 0
+	CompleteMotionGestureInputInterface__sinit = 1
+	return 0
+

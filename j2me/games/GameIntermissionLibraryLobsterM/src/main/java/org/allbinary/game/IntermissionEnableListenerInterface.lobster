@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game
+// jinterface IntermissionEnableListenerInterface
+// jabstract IntermissionEnableListenerInterface notifyIntermission_1
+var IntermissionEnableListenerInterface__sinit: int = 0
+def IntermissionEnableListenerInterface__clinit() -> int:
+	if (IntermissionEnableListenerInterface__sinit != 0):
+		return 0
+	IntermissionEnableListenerInterface__sinit = 1
+	return 0
+

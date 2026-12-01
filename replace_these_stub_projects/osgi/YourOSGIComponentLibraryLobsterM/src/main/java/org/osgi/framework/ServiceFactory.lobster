@@ -1,0 +1,9 @@
+// jpackage org.osgi.framework
+// jinterface ServiceFactory
+var ServiceFactory__sinit: int = 0
+def ServiceFactory__clinit() -> int:
+	if (ServiceFactory__sinit != 0):
+		return 0
+	ServiceFactory__sinit = 1
+	return 0
+

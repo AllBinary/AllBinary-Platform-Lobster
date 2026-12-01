@@ -1,0 +1,9 @@
+// jpackage org.allbinary.animation
+// jinterface IndexedAnimationInterfaceCompositeInterface
+var IndexedAnimationInterfaceCompositeInterface__sinit: int = 0
+def IndexedAnimationInterfaceCompositeInterface__clinit() -> int:
+	if (IndexedAnimationInterfaceCompositeInterface__sinit != 0):
+		return 0
+	IndexedAnimationInterfaceCompositeInterface__sinit = 1
+	return 0
+

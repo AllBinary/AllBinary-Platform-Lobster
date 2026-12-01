@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.layer.building.event
+// jinterface BuildingEventListenerInterface extends EventListenerInterface
+// jabstract BuildingEventListenerInterface onBuildingEvent_1
+var BuildingEventListenerInterface__sinit: int = 0
+def BuildingEventListenerInterface__clinit() -> int:
+	if (BuildingEventListenerInterface__sinit != 0):
+		return 0
+	BuildingEventListenerInterface__sinit = 1
+	return 0
+

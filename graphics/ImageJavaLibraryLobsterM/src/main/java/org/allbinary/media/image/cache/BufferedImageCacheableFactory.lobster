@@ -1,0 +1,28 @@
+// jpackage org.allbinary.media.image.cache
+// jclass BufferedImageCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
+var BufferedImageCacheableFactory__sinit: int = 0
+def BufferedImageCacheableFactory__clinit() -> int:
+	if (BufferedImageCacheableFactory__sinit != 0):
+		return 0
+	BufferedImageCacheableFactory__sinit = 1
+	Object__clinit()
+	return 0
+def BufferedImageCacheableFactory__initFields(this: int) -> int:
+	return 0
+def BufferedImageCacheableFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	BufferedImageCacheableFactory__initFields(this)
+	return 0
+def BufferedImageCacheableFactory__new_0() -> int:
+	BufferedImageCacheableFactory__clinit()
+	var this: int = jnew(jcid_BufferedImageCacheableFactory, jsize_BufferedImageCacheableFactory)
+	BufferedImageCacheableFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def BufferedImageCacheableFactory__m_getInstance_1__pO(this: int, p_key: int) -> int:
+	var l_key: int = p_key
+	return BufferedImageCacheable__new_1(l_key)
+

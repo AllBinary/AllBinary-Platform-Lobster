@@ -1,0 +1,10 @@
+// jpackage bundle.input.automation.robot
+// jinterface InputAutomationRobotServiceInterface extends OSGIServiceInterface
+// jabstract InputAutomationRobotServiceInterface getInputRobotInterfaceArray_0
+var InputAutomationRobotServiceInterface__sinit: int = 0
+def InputAutomationRobotServiceInterface__clinit() -> int:
+	if (InputAutomationRobotServiceInterface__sinit != 0):
+		return 0
+	InputAutomationRobotServiceInterface__sinit = 1
+	return 0
+

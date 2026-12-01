@@ -1,0 +1,12 @@
+// jpackage org.allbinary.logic.util.queue
+// jinterface QueueInterface
+// jabstract QueueInterface offer_1
+// jabstract QueueInterface remove_1
+// jabstract QueueInterface remove_0
+var QueueInterface__sinit: int = 0
+def QueueInterface__clinit() -> int:
+	if (QueueInterface__sinit != 0):
+		return 0
+	QueueInterface__sinit = 1
+	return 0
+

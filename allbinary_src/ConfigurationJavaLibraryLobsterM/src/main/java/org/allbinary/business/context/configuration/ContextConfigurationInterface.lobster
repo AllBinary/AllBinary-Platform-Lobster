@@ -1,0 +1,11 @@
+// jpackage org.allbinary.business.context.configuration
+// jinterface ContextConfigurationInterface
+// jabstract ContextConfigurationInterface getEmailServerConfigurationInterface_0
+// jabstract ContextConfigurationInterface setEmailServerConfigurationInterface_1
+var ContextConfigurationInterface__sinit: int = 0
+def ContextConfigurationInterface__clinit() -> int:
+	if (ContextConfigurationInterface__sinit != 0):
+		return 0
+	ContextConfigurationInterface__sinit = 1
+	return 0
+

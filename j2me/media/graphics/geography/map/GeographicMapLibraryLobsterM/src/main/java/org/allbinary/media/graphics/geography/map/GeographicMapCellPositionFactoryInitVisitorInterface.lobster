@@ -1,0 +1,10 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jinterface GeographicMapCellPositionFactoryInitVisitorInterface
+// jabstract GeographicMapCellPositionFactoryInitVisitorInterface visit_2
+var GeographicMapCellPositionFactoryInitVisitorInterface__sinit: int = 0
+def GeographicMapCellPositionFactoryInitVisitorInterface__clinit() -> int:
+	if (GeographicMapCellPositionFactoryInitVisitorInterface__sinit != 0):
+		return 0
+	GeographicMapCellPositionFactoryInitVisitorInterface__sinit = 1
+	return 0
+

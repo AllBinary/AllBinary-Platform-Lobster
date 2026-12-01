@@ -1,0 +1,27 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeAnimationListenerFactory extends Object
+var ShakeAnimationListenerFactory__sinit: int = 0
+def ShakeAnimationListenerFactory__clinit() -> int:
+	if (ShakeAnimationListenerFactory__sinit != 0):
+		return 0
+	ShakeAnimationListenerFactory__sinit = 1
+	Object__clinit()
+	return 0
+def ShakeAnimationListenerFactory__initFields(this: int) -> int:
+	return 0
+def ShakeAnimationListenerFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ShakeAnimationListenerFactory__initFields(this)
+def ShakeAnimationListenerFactory__new_0() -> int:
+	ShakeAnimationListenerFactory__clinit()
+	var this: int = jnew(jcid_ShakeAnimationListenerFactory, jsize_ShakeAnimationListenerFactory)
+	ShakeAnimationListenerFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ShakeAnimationListenerFactory__s_getInstance_0() -> int:
+	ShakeAnimationListenerFactory__clinit()
+	return NoShakeAnimationListener__new_0()
+

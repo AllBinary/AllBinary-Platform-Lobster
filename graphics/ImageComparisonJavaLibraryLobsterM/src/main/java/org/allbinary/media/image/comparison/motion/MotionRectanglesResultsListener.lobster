@@ -1,0 +1,10 @@
+// jpackage org.allbinary.media.image.comparison.motion
+// jinterface MotionRectanglesResultsListener extends BasicEventListenerInterface
+// jabstract MotionRectanglesResultsListener onMotionRectanglesImageComparisonResultsEvent_1
+var MotionRectanglesResultsListener__sinit: int = 0
+def MotionRectanglesResultsListener__clinit() -> int:
+	if (MotionRectanglesResultsListener__sinit != 0):
+		return 0
+	MotionRectanglesResultsListener__sinit = 1
+	return 0
+

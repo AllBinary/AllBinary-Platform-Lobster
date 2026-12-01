@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.part
+// jinterface PartFactoryInterface
+// jabstract PartFactoryInterface getInstance_2
+var PartFactoryInterface__sinit: int = 0
+def PartFactoryInterface__clinit() -> int:
+	if (PartFactoryInterface__sinit != 0):
+		return 0
+	PartFactoryInterface__sinit = 1
+	return 0
+

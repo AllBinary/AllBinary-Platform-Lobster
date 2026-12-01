@@ -1,0 +1,28 @@
+// jpackage org.allbinary.animation
+// jclass VectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
+var VectorAnimationFactory__sinit: int = 0
+def VectorAnimationFactory__clinit() -> int:
+	if (VectorAnimationFactory__sinit != 0):
+		return 0
+	VectorAnimationFactory__sinit = 1
+	Object__clinit()
+	return 0
+def VectorAnimationFactory__initFields(this: int) -> int:
+	return 0
+def VectorAnimationFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return VectorAnimationFactory__initFields(this)
+def VectorAnimationFactory__new_0() -> int:
+	VectorAnimationFactory__clinit()
+	var this: int = jnew(jcid_VectorAnimationFactory, jsize_VectorAnimationFactory)
+	VectorAnimationFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def VectorAnimationFactory__m_getInstance_2__pAO(this: int, p_points: int, p_basicColor: int) -> int:
+	var l_points: int = p_points
+	var l_basicColor: int = p_basicColor
+	return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
+

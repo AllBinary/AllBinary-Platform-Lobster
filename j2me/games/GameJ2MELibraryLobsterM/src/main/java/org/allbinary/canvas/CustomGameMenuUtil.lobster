@@ -1,0 +1,39 @@
+// jpackage org.allbinary.canvas
+// jclass CustomGameMenuUtil extends Object
+var CustomGameMenuUtil__sinit: int = 0
+def CustomGameMenuUtil__clinit() -> int:
+	if (CustomGameMenuUtil__sinit != 0):
+		return 0
+	CustomGameMenuUtil__sinit = 1
+	Object__clinit()
+	return 0
+def CustomGameMenuUtil__initFields(this: int) -> int:
+	return 0
+def CustomGameMenuUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return CustomGameMenuUtil__initFields(this)
+def CustomGameMenuUtil__new_0() -> int:
+	CustomGameMenuUtil__clinit()
+	var this: int = jnew(jcid_CustomGameMenuUtil, jsize_CustomGameMenuUtil)
+	CustomGameMenuUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def CustomGameMenuUtil__s_add_1__pO(p_canvas: int) -> int:
+	CustomGameMenuUtil__clinit()
+	var l_canvas: int = p_canvas
+	var l_gameCommandsFactory: int = GameCommandsFactory__s_getInstance_0()
+	if (jexc != 0):
+		return 0
+	if jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas)):
+		pass()
+	elif jt(J2MEUtil__s_isHTML_0()):
+		pass()
+	else:
+		jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))
+		if (jexc != 0):
+			return 0
+	return 0
+

@@ -1,0 +1,25 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlResetInput extends Object
+var HtmlResetInput__sinit: int = 0
+def HtmlResetInput__clinit() -> int:
+	if (HtmlResetInput__sinit != 0):
+		return 0
+	HtmlResetInput__sinit = 1
+	Object__clinit()
+	return 0
+def HtmlResetInput__initFields(this: int) -> int:
+	return 0
+def HtmlResetInput__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	HtmlResetInput__initFields(this)
+	return 0
+def HtmlResetInput__new_0() -> int:
+	HtmlResetInput__clinit()
+	var this: int = jnew(jcid_HtmlResetInput, jsize_HtmlResetInput)
+	HtmlResetInput__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

@@ -1,0 +1,9 @@
+// jpackage admin.taghelpers
+// jinterface TagHelperInterface
+var TagHelperInterface__sinit: int = 0
+def TagHelperInterface__clinit() -> int:
+	if (TagHelperInterface__sinit != 0):
+		return 0
+	TagHelperInterface__sinit = 1
+	return 0
+

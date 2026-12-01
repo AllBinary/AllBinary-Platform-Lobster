@@ -1,0 +1,10 @@
+// jpackage org.allbinary.game.identification
+// jinterface GroupInterfaceCompositeInterface
+// jabstract GroupInterfaceCompositeInterface getGroupInterface_0
+var GroupInterfaceCompositeInterface__sinit: int = 0
+def GroupInterfaceCompositeInterface__clinit() -> int:
+	if (GroupInterfaceCompositeInterface__sinit != 0):
+		return 0
+	GroupInterfaceCompositeInterface__sinit = 1
+	return 0
+

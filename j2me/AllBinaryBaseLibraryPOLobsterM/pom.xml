@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMLobster</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMLobster</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryLobsterM</module>
+        <module>../TempBaseJavaLibraryLobsterM</module>
+        
+        <module>../../allbinary_src/LogLobsterM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcLobsterM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryLobsterM</module>
+
+        <module>../ExceptionHTMLJavaLibraryLobsterM</module>
+        <module>../J2MEExceptionLibraryLobsterM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryLobsterM</module>
+        <module>../J2MEUtilJavaLibraryLobsterM</module>
+        <module>../J2MEColorJavaLibraryLobsterM</module>
+        <module>../EventJ2MELibraryLobsterM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryLobsterM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryLobsterM</module>-->
+        <module>../logging/LoggingNoneLobsterM</module>
+        <module>../logging/LoggingJ2MEAllLobsterM</module>
+        <module>../logging/LoggingJ2MEExceptionLobsterM</module>
+        <!--<module>../logging/LoggingAndroidAllLobsterM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionLobsterM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryLobsterM</module>
+        
+        <module>../lib/BaseMathLibraryLobsterM</module>
+        <module>../lib/BasicMathLibraryLobsterM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryLobsterM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryLobsterM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryLobsterM</module>
+        <module>../time/TimeJavaLibraryLobsterM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryLobsterM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryLobsterM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryLobsterM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryLobsterM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryLobsterM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOLobsterM</module>
+
+        <module>../lib/TrigBaseLibraryLobsterM</module>
+
+    </modules>
+
+</project>
+

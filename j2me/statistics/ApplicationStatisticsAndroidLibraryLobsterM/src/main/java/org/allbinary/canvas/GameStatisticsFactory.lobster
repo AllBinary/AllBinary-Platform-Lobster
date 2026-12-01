@@ -1,0 +1,55 @@
+// jpackage org.allbinary.canvas
+// jclass GameStatisticsFactory extends AndroidGameStatistics
+// jfield GameStatisticsFactory stringBuffer
+var GameStatisticsFactory__sinit: int = 0
+var GameStatisticsFactory__sv_SINGLETON: int = 0
+def GameStatisticsFactory__sget_SINGLETON() -> int:
+	GameStatisticsFactory__clinit()
+	return GameStatisticsFactory__sv_SINGLETON
+def GameStatisticsFactory__sset_SINGLETON(v: int) -> int:
+	GameStatisticsFactory__clinit()
+	GameStatisticsFactory__sv_SINGLETON = v
+	return v
+def GameStatisticsFactory__clinit() -> int:
+	if (GameStatisticsFactory__sinit != 0):
+		return 0
+	GameStatisticsFactory__sinit = 1
+	AndroidGameStatistics__clinit()
+	GameStatisticsFactory__sv_SINGLETON = GameStatisticsFactory__new_0()
+	return 0
+def GameStatisticsFactory__initFields(this: int) -> int:
+	GameStatisticsFactory__uset_stringBuffer(this, StringMaker__new_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def GameStatisticsFactory__init_0(this: int) -> int:
+	AndroidGameStatistics__init_0(this)
+	if (jexc != 0):
+		return 0
+	return GameStatisticsFactory__initFields(this)
+def GameStatisticsFactory__new_0() -> int:
+	GameStatisticsFactory__clinit()
+	var this: int = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory)
+	GameStatisticsFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def GameStatisticsFactory__s_getInstance_0() -> int:
+	GameStatisticsFactory__clinit()
+	return GameStatisticsFactory__sget_SINGLETON()
+def GameStatisticsFactory__m_add_1__pS(this: int, p_string: int) -> int:
+	var l_string: int = p_string
+	if (jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000):
+		jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)))
+		if (jexc != 0):
+			return 0
+		jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str("Old Stats Cleared"))
+		if (jexc != 0):
+			return 0
+	jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string)
+	if (jexc != 0):
+		return 0
+	return 0
+def GameStatisticsFactory__m_toString_0(this: int) -> int:
+	return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AndroidGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))))
+

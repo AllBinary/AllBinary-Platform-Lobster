@@ -1,0 +1,34 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLProcessor extends Object
+// jfield OpenGLProcessor logUtil commonStrings
+var OpenGLProcessor__sinit: int = 0
+def OpenGLProcessor__clinit() -> int:
+	if (OpenGLProcessor__sinit != 0):
+		return 0
+	OpenGLProcessor__sinit = 1
+	Object__clinit()
+	return 0
+def OpenGLProcessor__initFields(this: int) -> int:
+	OpenGLProcessor__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	OpenGLProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc != 0):
+		return 0
+	return 0
+def OpenGLProcessor__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return OpenGLProcessor__initFields(this)
+def OpenGLProcessor__new_0() -> int:
+	OpenGLProcessor__clinit()
+	var this: int = jnew(jcid_OpenGLProcessor, jsize_OpenGLProcessor)
+	OpenGLProcessor__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def OpenGLProcessor__m_process_1__pO(this: int, p_gl: int) -> int:
+	var l_gl: int = p_gl
+	return 0
+

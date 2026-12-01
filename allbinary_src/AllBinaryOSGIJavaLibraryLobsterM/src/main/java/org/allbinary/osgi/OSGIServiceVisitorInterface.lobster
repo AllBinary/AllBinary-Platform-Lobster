@@ -1,0 +1,10 @@
+// jpackage org.allbinary.osgi
+// jinterface OSGIServiceVisitorInterface extends VisitorInterface
+// jabstract OSGIServiceVisitorInterface visit_1
+var OSGIServiceVisitorInterface__sinit: int = 0
+def OSGIServiceVisitorInterface__clinit() -> int:
+	if (OSGIServiceVisitorInterface__sinit != 0):
+		return 0
+	OSGIServiceVisitorInterface__sinit = 1
+	return 0
+

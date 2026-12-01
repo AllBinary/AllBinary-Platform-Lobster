@@ -1,0 +1,9 @@
+// jpackage org.allbinary.logic.system.hardware.components.interfaces
+// jinterface MediaInterface
+var MediaInterface__sinit: int = 0
+def MediaInterface__clinit() -> int:
+	if (MediaInterface__sinit != 0):
+		return 0
+	MediaInterface__sinit = 1
+	return 0
+

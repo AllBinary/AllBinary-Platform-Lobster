@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.ag.ai
+// jclass LastKeyAIVisitorFactory extends Object
+var LastKeyAIVisitorFactory__sinit: int = 0
+var LastKeyAIVisitorFactory__sv_instance: int = 0
+def LastKeyAIVisitorFactory__sget_instance() -> int:
+	LastKeyAIVisitorFactory__clinit()
+	return LastKeyAIVisitorFactory__sv_instance
+def LastKeyAIVisitorFactory__sset_instance(v: int) -> int:
+	LastKeyAIVisitorFactory__clinit()
+	LastKeyAIVisitorFactory__sv_instance = v
+	return v
+def LastKeyAIVisitorFactory__clinit() -> int:
+	if (LastKeyAIVisitorFactory__sinit != 0):
+		return 0
+	LastKeyAIVisitorFactory__sinit = 1
+	Object__clinit()
+	LastKeyAIVisitorFactory__sv_instance = LastKeyAIVisitor__new_0()
+	return 0
+def LastKeyAIVisitorFactory__initFields(this: int) -> int:
+	return 0
+def LastKeyAIVisitorFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return LastKeyAIVisitorFactory__initFields(this)
+def LastKeyAIVisitorFactory__new_0() -> int:
+	LastKeyAIVisitorFactory__clinit()
+	var this: int = jnew(jcid_LastKeyAIVisitorFactory, jsize_LastKeyAIVisitorFactory)
+	LastKeyAIVisitorFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def LastKeyAIVisitorFactory__s_getInstance_0() -> int:
+	LastKeyAIVisitorFactory__clinit()
+	return LastKeyAIVisitorFactory__sget_instance()
+

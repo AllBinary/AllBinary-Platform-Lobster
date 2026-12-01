@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMLobster</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMLobster</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryLobsterM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibraryLobsterM</module>
+        
+        <module>../j2me/FullScreenJavaLibraryLobsterM</module>
+
+        <module>../j2me/SWTToJ2MELibraryLobsterM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibraryLobsterM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibraryLobsterM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibraryLobsterM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibraryLobsterM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibraryLobsterM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibraryLobsterM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryLobsterM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibraryLobsterM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibraryLobsterM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibraryLobsterM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibraryLobsterM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibraryLobsterM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOLobsterM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphLobsterP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibraryLobsterP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOLobsterM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,10 @@
+// jpackage org.allbinary.logic.util.event
+// jinterface EventListenerInterface
+// jabstract EventListenerInterface onEvent_1
+var EventListenerInterface__sinit: int = 0
+def EventListenerInterface__clinit() -> int:
+	if (EventListenerInterface__sinit != 0):
+		return 0
+	EventListenerInterface__sinit = 1
+	return 0
+

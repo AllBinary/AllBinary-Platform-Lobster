@@ -1,0 +1,10 @@
+// jpackage org.allbinary.logic.util.cache
+// jinterface AutomaticCacheInterface extends CacheInterface
+// jabstract AutomaticCacheInterface get_1
+var AutomaticCacheInterface__sinit: int = 0
+def AutomaticCacheInterface__clinit() -> int:
+	if (AutomaticCacheInterface__sinit != 0):
+		return 0
+	AutomaticCacheInterface__sinit = 1
+	return 0
+

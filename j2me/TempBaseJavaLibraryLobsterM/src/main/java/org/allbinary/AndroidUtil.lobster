@@ -1,0 +1,31 @@
+// jpackage org.allbinary
+// jclass AndroidUtil extends Object
+var AndroidUtil__sinit: int = 0
+def AndroidUtil__clinit() -> int:
+	if (AndroidUtil__sinit != 0):
+		return 0
+	AndroidUtil__sinit = 1
+	Object__clinit()
+	return 0
+def AndroidUtil__initFields(this: int) -> int:
+	return 0
+def AndroidUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	AndroidUtil__initFields(this)
+	return 0
+def AndroidUtil__new_0() -> int:
+	AndroidUtil__clinit()
+	var this: int = jnew(jcid_AndroidUtil, jsize_AndroidUtil)
+	AndroidUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def AndroidUtil__s_isMemoryRestrictive_0() -> int:
+	AndroidUtil__clinit()
+	return 0
+def AndroidUtil__s_isAndroid_0() -> int:
+	AndroidUtil__clinit()
+	return 0
+

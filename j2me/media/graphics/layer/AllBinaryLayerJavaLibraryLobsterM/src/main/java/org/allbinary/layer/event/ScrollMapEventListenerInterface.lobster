@@ -1,0 +1,10 @@
+// jpackage org.allbinary.layer.event
+// jinterface ScrollMapEventListenerInterface extends EventListenerInterface
+// jabstract ScrollMapEventListenerInterface onMoveEvent_1
+var ScrollMapEventListenerInterface__sinit: int = 0
+def ScrollMapEventListenerInterface__clinit() -> int:
+	if (ScrollMapEventListenerInterface__sinit != 0):
+		return 0
+	ScrollMapEventListenerInterface__sinit = 1
+	return 0
+

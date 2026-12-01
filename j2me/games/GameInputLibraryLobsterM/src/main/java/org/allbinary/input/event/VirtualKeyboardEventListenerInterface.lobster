@@ -1,0 +1,10 @@
+// jpackage org.allbinary.input.event
+// jinterface VirtualKeyboardEventListenerInterface extends EventListenerInterface
+// jabstract VirtualKeyboardEventListenerInterface onVirtualKeyboardEvent_1
+var VirtualKeyboardEventListenerInterface__sinit: int = 0
+def VirtualKeyboardEventListenerInterface__clinit() -> int:
+	if (VirtualKeyboardEventListenerInterface__sinit != 0):
+		return 0
+	VirtualKeyboardEventListenerInterface__sinit = 1
+	return 0
+

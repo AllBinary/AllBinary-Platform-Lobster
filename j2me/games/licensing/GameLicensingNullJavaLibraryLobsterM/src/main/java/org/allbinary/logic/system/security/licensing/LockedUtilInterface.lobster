@@ -1,0 +1,11 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jinterface LockedUtilInterface
+// jabstract LockedUtilInterface isLocked_0
+// jabstract LockedUtilInterface isLockedFeature_1
+var LockedUtilInterface__sinit: int = 0
+def LockedUtilInterface__clinit() -> int:
+	if (LockedUtilInterface__sinit != 0):
+		return 0
+	LockedUtilInterface__sinit = 1
+	return 0
+

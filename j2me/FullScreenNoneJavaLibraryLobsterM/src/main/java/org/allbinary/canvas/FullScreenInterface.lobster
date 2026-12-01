@@ -1,0 +1,9 @@
+// jpackage org.allbinary.canvas
+// jinterface FullScreenInterface
+var FullScreenInterface__sinit: int = 0
+def FullScreenInterface__clinit() -> int:
+	if (FullScreenInterface__sinit != 0):
+		return 0
+	FullScreenInterface__sinit = 1
+	return 0
+

@@ -1,0 +1,33 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item
+// jclass ItemData extends Object
+var ItemData__sinit: int = 0
+var ItemData__sv_ITEM: int = 0
+def ItemData__sget_ITEM() -> int:
+	ItemData__clinit()
+	return ItemData__sv_ITEM
+def ItemData__sset_ITEM(v: int) -> int:
+	ItemData__clinit()
+	ItemData__sv_ITEM = v
+	return v
+def ItemData__clinit() -> int:
+	if (ItemData__sinit != 0):
+		return 0
+	ItemData__sinit = 1
+	Object__clinit()
+	ItemData__sv_ITEM = jr_str("ITEM")
+	return 0
+def ItemData__initFields(this: int) -> int:
+	return 0
+def ItemData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ItemData__initFields(this)
+def ItemData__new_0() -> int:
+	ItemData__clinit()
+	var this: int = jnew(jcid_ItemData, jsize_ItemData)
+	ItemData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

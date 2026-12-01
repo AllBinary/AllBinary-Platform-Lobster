@@ -1,0 +1,43 @@
+// jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+// jclass GenericProfileActionData extends Object
+var GenericProfileActionData__sinit: int = 0
+var GenericProfileActionData__sv_NAME: int = 0
+def GenericProfileActionData__sget_NAME() -> int:
+	GenericProfileActionData__clinit()
+	return GenericProfileActionData__sv_NAME
+def GenericProfileActionData__sset_NAME(v: int) -> int:
+	GenericProfileActionData__clinit()
+	GenericProfileActionData__sv_NAME = v
+	return v
+var GenericProfileActionData__sv_SCRIPT: int = 0
+def GenericProfileActionData__sget_SCRIPT() -> int:
+	GenericProfileActionData__clinit()
+	return GenericProfileActionData__sv_SCRIPT
+def GenericProfileActionData__sset_SCRIPT(v: int) -> int:
+	GenericProfileActionData__clinit()
+	GenericProfileActionData__sv_SCRIPT = v
+	return v
+def GenericProfileActionData__clinit() -> int:
+	if (GenericProfileActionData__sinit != 0):
+		return 0
+	GenericProfileActionData__sinit = 1
+	Object__clinit()
+	GenericProfileActionData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_NAME")
+	GenericProfileActionData__sv_SCRIPT = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_SCRIPT")
+	return 0
+def GenericProfileActionData__initFields(this: int) -> int:
+	return 0
+def GenericProfileActionData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	GenericProfileActionData__initFields(this)
+	return 0
+def GenericProfileActionData__new_0() -> int:
+	GenericProfileActionData__clinit()
+	var this: int = jnew(jcid_GenericProfileActionData, jsize_GenericProfileActionData)
+	GenericProfileActionData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

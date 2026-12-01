@@ -1,0 +1,44 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property
+// jclass CssPropertyData extends Object
+// jfield CssPropertyData NAME VALUES
+var CssPropertyData__sinit: int = 0
+var CssPropertyData__sv_instance: int = 0
+def CssPropertyData__sget_instance() -> int:
+	CssPropertyData__clinit()
+	return CssPropertyData__sv_instance
+def CssPropertyData__sset_instance(v: int) -> int:
+	CssPropertyData__clinit()
+	CssPropertyData__sv_instance = v
+	return v
+def CssPropertyData__clinit() -> int:
+	if (CssPropertyData__sinit != 0):
+		return 0
+	CssPropertyData__sinit = 1
+	Object__clinit()
+	CssPropertyData__sv_instance = CssPropertyData__new_0()
+	return 0
+def CssPropertyData__initFields(this: int) -> int:
+	CssPropertyData__uset_NAME(this, jr_str("CSS_PROPERTY_NAME"))
+	if (jexc != 0):
+		return 0
+	CssPropertyData__uset_VALUES(this, jr_str("CSS_PROPERTY_VALUES"))
+	if (jexc != 0):
+		return 0
+	return 0
+def CssPropertyData__s_getInstance_0() -> int:
+	CssPropertyData__clinit()
+	return CssPropertyData__sget_instance()
+def CssPropertyData__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	CssPropertyData__initFields(this)
+	return 0
+def CssPropertyData__new_0() -> int:
+	CssPropertyData__clinit()
+	var this: int = jnew(jcid_CssPropertyData, jsize_CssPropertyData)
+	CssPropertyData__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

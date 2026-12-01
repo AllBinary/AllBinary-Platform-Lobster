@@ -1,0 +1,34 @@
+// jpackage org.allbinary.logic.visual.media
+// jclass ImageIOUtil extends Object
+var ImageIOUtil__sinit: int = 0
+def ImageIOUtil__clinit() -> int:
+	if (ImageIOUtil__sinit != 0):
+		return 0
+	ImageIOUtil__sinit = 1
+	Object__clinit()
+	return 0
+def ImageIOUtil__initFields(this: int) -> int:
+	return 0
+def ImageIOUtil__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ImageIOUtil__initFields(this)
+def ImageIOUtil__new_0() -> int:
+	ImageIOUtil__clinit()
+	var this: int = jnew(jcid_ImageIOUtil, jsize_ImageIOUtil)
+	ImageIOUtil__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ImageIOUtil__s_read_1__pO(p_file: int) -> int:
+	ImageIOUtil__clinit()
+	var l_file: int = p_file
+	return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file))
+def ImageIOUtil__s_write_3__pOSO(p_renderedImage: int, p_name: int, p_file: int) -> int:
+	ImageIOUtil__clinit()
+	var l_renderedImage: int = p_renderedImage
+	var l_name: int = p_name
+	var l_file: int = p_file
+	return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file))
+

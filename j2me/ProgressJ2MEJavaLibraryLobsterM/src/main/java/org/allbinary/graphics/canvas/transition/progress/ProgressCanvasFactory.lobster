@@ -1,0 +1,43 @@
+// jpackage org.allbinary.graphics.canvas.transition.progress
+// jclass ProgressCanvasFactory extends Object
+var ProgressCanvasFactory__sinit: int = 0
+var ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN: int = 0
+def ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() -> int:
+	ProgressCanvasFactory__clinit()
+	return ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN
+def ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(v: int) -> int:
+	ProgressCanvasFactory__clinit()
+	ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = v
+	return v
+def ProgressCanvasFactory__clinit() -> int:
+	if (ProgressCanvasFactory__sinit != 0):
+		return 0
+	ProgressCanvasFactory__sinit = 1
+	Object__clinit()
+	ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+	return 0
+def ProgressCanvasFactory__initFields(this: int) -> int:
+	return 0
+def ProgressCanvasFactory__init_0(this: int) -> int:
+	Object__init_0(this)
+	if (jexc != 0):
+		return 0
+	return ProgressCanvasFactory__initFields(this)
+def ProgressCanvasFactory__new_0() -> int:
+	ProgressCanvasFactory__clinit()
+	var this: int = jnew(jcid_ProgressCanvasFactory, jsize_ProgressCanvasFactory)
+	ProgressCanvasFactory__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+def ProgressCanvasFactory__s_getInstance_0() -> int:
+	ProgressCanvasFactory__clinit()
+	if (ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())):
+		ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(ProgressCanvas__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+		if (jexc != 0):
+			return 0
+	return ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN()
+def ProgressCanvasFactory__s_getLazyInstance_0() -> int:
+	ProgressCanvasFactory__clinit()
+	return NullPaintable__s_getInstance_0()
+

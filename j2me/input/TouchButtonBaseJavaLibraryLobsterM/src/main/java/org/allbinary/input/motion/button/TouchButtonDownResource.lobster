@@ -1,0 +1,37 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonDownResource extends TouchButtonResource
+var TouchButtonDownResource__sinit: int = 0
+var TouchButtonDownResource__sv_instance: int = 0
+def TouchButtonDownResource__sget_instance() -> int:
+	TouchButtonDownResource__clinit()
+	return TouchButtonDownResource__sv_instance
+def TouchButtonDownResource__sset_instance(v: int) -> int:
+	TouchButtonDownResource__clinit()
+	TouchButtonDownResource__sv_instance = v
+	return v
+def TouchButtonDownResource__clinit() -> int:
+	if (TouchButtonDownResource__sinit != 0):
+		return 0
+	TouchButtonDownResource__sinit = 1
+	TouchButtonResource__clinit()
+	TouchButtonDownResource__sv_instance = TouchButtonDownResource__new_0()
+	return 0
+def TouchButtonDownResource__initFields(this: int) -> int:
+	return 0
+def TouchButtonDownResource__s_getInstance_0() -> int:
+	TouchButtonDownResource__clinit()
+	return TouchButtonDownResource__sget_instance()
+def TouchButtonDownResource__init_0(this: int) -> int:
+	TouchButtonResource__init_2(this, jr_str("/touch_button_down_arrow_64_by_64.png"), jr_str("/touch_button_down_arrow_hint_64_by_64.png"))
+	if (jexc != 0):
+		return 0
+	TouchButtonDownResource__initFields(this)
+	return 0
+def TouchButtonDownResource__new_0() -> int:
+	TouchButtonDownResource__clinit()
+	var this: int = jnew(jcid_TouchButtonDownResource, jsize_TouchButtonDownResource)
+	TouchButtonDownResource__init_0(this)
+	if (jexc != 0):
+		return 0
+	return this
+

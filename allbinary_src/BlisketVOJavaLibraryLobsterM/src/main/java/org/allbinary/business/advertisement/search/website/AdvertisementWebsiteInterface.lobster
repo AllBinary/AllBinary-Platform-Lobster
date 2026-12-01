@@ -1,0 +1,10 @@
+// jpackage org.allbinary.business.advertisement.search.website
+// jinterface AdvertisementWebsiteInterface
+// jabstract AdvertisementWebsiteInterface toString_0
+var AdvertisementWebsiteInterface__sinit: int = 0
+def AdvertisementWebsiteInterface__clinit() -> int:
+	if (AdvertisementWebsiteInterface__sinit != 0):
+		return 0
+	AdvertisementWebsiteInterface__sinit = 1
+	return 0
+

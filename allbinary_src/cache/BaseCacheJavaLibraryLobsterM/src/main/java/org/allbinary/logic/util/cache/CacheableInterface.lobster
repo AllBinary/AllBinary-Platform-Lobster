@@ -1,0 +1,10 @@
+// jpackage org.allbinary.logic.util.cache
+// jinterface CacheableInterface
+// jabstract CacheableInterface getKey_0
+var CacheableInterface__sinit: int = 0
+def CacheableInterface__clinit() -> int:
+	if (CacheableInterface__sinit != 0):
+		return 0
+	CacheableInterface__sinit = 1
+	return 0
+
