@@ -8,7 +8,8 @@
 # Maven does not add are reported). lobster --pak type checks and compiles it without running it (an unknown name, a
 # type error or a wrong argument count fails the project; every function has typed arguments, so every function is
 # checked, also the ones nothing calls), then lobster runs it (the runtime setup and the static initializer of every
-# class; an uncaught exception or a VM error fails the project).
+# class; an exception a static initializer leaves is reported and reset, as GNU Awk, Nelua and Solod (Tier 3: microemu
+# Alert, List ... throw without a platform); a VM error, a nonzero exit or a missing last line fails the project).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The compiler is lobster.exe (LOBSTER_EXE in the environment overrides it); the flags are the run's timeout in seconds.
