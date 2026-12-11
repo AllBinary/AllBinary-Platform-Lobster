@@ -48,7 +48,7 @@ def GameConfigurationSingleton__m_getOptionsBasicArrayList_0(this: int) -> int:
 	return GameConfigurationSingleton__uget_list(this)
 def GameConfigurationSingleton__m_add_1__pO(this: int, p_gameConfiguration: int) -> int:
 	var l_gameConfiguration: int = p_gameConfiguration
-	jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
+	jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
 	if (jexc != 0):
 		return 0
 	return 0

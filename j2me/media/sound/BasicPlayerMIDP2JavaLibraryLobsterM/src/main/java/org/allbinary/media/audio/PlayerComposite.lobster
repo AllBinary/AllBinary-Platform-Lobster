@@ -41,13 +41,13 @@ def PlayerComposite__new_2(p_player: int, p_repeatTime: int) -> int:
 	return this
 def PlayerComposite__m_addPlayerListener_1__pO(this: int, p_playerListener: int) -> int:
 	var l_playerListener: int = p_playerListener
-	jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+	jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
 	if (jexc != 0):
 		return 0
 	return 0
 def PlayerComposite__m_removePlayerListener_1__pO(this: int, p_playerListener: int) -> int:
 	var l_playerListener: int = p_playerListener
-	jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+	jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -71,7 +71,7 @@ def PlayerComposite__m_getTimeBase_0(this: int) -> int:
 	return jm_getTimeBase_0((PlayerComposite__uget_player(this)))
 def PlayerComposite__m_setTimeBase_1__pO(this: int, p_timeBase: int) -> int:
 	var l_timeBase: int = p_timeBase
-	jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase)
+	jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase)
 	if (jexc != 0):
 		return 0
 	return 0

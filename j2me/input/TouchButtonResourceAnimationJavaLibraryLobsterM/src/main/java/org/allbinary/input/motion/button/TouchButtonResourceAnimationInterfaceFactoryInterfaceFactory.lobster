@@ -130,13 +130,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_2())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_3() -> int:
@@ -146,13 +146,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_3())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_4() -> int:
@@ -162,7 +162,7 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_4())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
@@ -175,13 +175,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_5())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_6() -> int:
@@ -191,13 +191,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_6())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_7() -> int:
@@ -207,13 +207,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_7())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_8() -> int:
@@ -223,13 +223,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_8())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_9() -> int:
@@ -239,13 +239,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_9())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	def jref_10() -> int:
@@ -255,13 +255,13 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 	jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jref_10())
 	if (jexc != 0):
 		return 0
-	jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
+	jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
 	if (jexc != 0):
 		return 0
 	jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
 	if (jexc != 0):
 		return 0
-	jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
+	jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
 	if (jexc != 0):
 		return 0
 	if jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))):
@@ -272,7 +272,7 @@ def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
 		if (jexc != 0):
 			return 0
 	else:
-		jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
+		jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
 		if (jexc != 0):
 			return 0
 	BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__hI(this, l_level)

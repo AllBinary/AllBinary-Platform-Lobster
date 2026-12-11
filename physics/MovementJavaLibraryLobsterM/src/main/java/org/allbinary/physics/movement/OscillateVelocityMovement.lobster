@@ -30,7 +30,7 @@ def OscillateVelocityMovement__new_3(p_speedBasicDecimal: int, p_oscillateMin: i
 	return this
 def OscillateVelocityMovement__m_process_1__pO(this: int, p_layer: int) -> int:
 	var l_layer: int = p_layer
-	BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+	BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
 	if (jexc != 0):
 		return 0
 	if (OscillateVelocityMovement__uget_oscillate(this) < OscillateVelocityMovement__uget_oscillateMin(this)):

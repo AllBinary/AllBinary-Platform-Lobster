@@ -27,7 +27,7 @@ def TerrainPatrolAI__init_3(this: int, p_hashtable: int, p_ownerLayerInterface: 
 	if (jexc != 0):
 		return 0
 	TerrainPatrolAI__initFields(this)
-	jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+	jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
 	if (jexc != 0):
 		return 0
 	jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)))

@@ -40,7 +40,7 @@ def ImageAnimationFactory__m_getInstance_1__pI(this: int, p_instanceId: int) -> 
 	var l_openGLUtil: int = OpenGLUtil__s_getInstance_0()
 	if (jexc != 0):
 		return 0
-	l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+	l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
 	if (jexc != 0):
 		return 0
 	if ((jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0) or (jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)):

@@ -28,10 +28,10 @@ def BufferedIOUtil__s_copy_2__pOO(p_backupFile: int, p_backupFileBak: int) -> in
 	var l_line: int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 	if (jexc != 0):
 		return 0
-	var l_tmpOut: int = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
+	var l_tmpOut: int = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)))
 	if (jexc != 0):
 		return 0
-	var l_tmpIn: int = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
+	var l_tmpIn: int = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)))
 	if (jexc != 0):
 		return 0
 	while jt(jm_ready_0(l_tmpIn)):

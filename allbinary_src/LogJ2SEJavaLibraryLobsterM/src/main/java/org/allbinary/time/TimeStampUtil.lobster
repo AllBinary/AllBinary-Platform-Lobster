@@ -45,5 +45,5 @@ def TimeStampUtil__m_getAsString_0(this: int) -> int:
 	var l_date: int = jm_getTime_0(l_calendar)
 	if (jexc != 0):
 		return 0
-	return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+	return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date)
 

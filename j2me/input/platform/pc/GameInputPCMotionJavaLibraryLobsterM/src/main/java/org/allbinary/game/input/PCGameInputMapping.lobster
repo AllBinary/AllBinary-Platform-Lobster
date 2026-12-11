@@ -39,14 +39,14 @@ def PCGameInputMapping__m_init_1__pO(this: int, p_abeClientInformation: int) -> 
 	BasicTouchInputFactory__s_getInstance_0()
 	if (jexc != 0):
 		return 0
-	PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+	PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
 	if (jexc != 0):
 		return 0
 	if ((jm_getTotalMapped_0(this) == 0) or jt(jm_isDefaultNew_0(this))):
 		jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this))
 		if (jexc != 0):
 			return 0
-		jm_save_1__hO(this, l_abeClientInformation)
+		jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
 		if (jexc != 0):
 			return 0
 	return 0

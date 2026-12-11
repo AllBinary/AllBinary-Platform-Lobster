@@ -89,7 +89,7 @@ def ApplicationConfiguration__m_update_1__pO(this: int, p_gameFeature: int) -> i
 		var l_features: int = Features__s_getInstance_0()
 		if (jexc != 0):
 			return 0
-		if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
+		if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
 			if jt(jnot(jm_isFullscreen_0(this))):
 				jm_setFullscreen_1__hZ(this, 1)
 				if (jexc != 0):

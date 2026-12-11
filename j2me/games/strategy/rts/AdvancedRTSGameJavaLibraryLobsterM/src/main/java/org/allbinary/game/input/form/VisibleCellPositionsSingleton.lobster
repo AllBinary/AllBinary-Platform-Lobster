@@ -78,7 +78,7 @@ def VisibleCellPositionsSingleton__m_init_1__pO(this: int, p_simpleTiledLayer: i
 	VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, jr_newArray2(l_rows, l_columns))
 	if (jexc != 0):
 		return 0
-	jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer)
+	jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer)
 	if (jexc != 0):
 		return 0
 	return 0

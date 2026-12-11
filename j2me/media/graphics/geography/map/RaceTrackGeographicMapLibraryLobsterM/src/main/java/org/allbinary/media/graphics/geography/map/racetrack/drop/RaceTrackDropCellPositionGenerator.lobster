@@ -48,7 +48,7 @@ def RaceTrackDropCellPositionGenerator__m_init_0(this: int) -> int:
 	return 0
 def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: int, p_geographicMapCellPosition: int) -> int:
 	var l_geographicMapCellPosition: int = p_geographicMapCellPosition
-	var l_raceTrackGeographicMapCellType: int = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
+	var l_raceTrackGeographicMapCellType: int = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
 	if (jexc != 0):
 		return 0
 	var l_raceTrackGeographicMapCellTypeFactory: int = RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this)
@@ -92,10 +92,10 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: int, p_allBinaryGa
 				break
 			l_total = 0
 			l_ahead = l_index
-			while jt(jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead))):
+			while jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead))):
 				l_total = ji((l_total + 1))
 				if (l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)):
-					jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+					jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
 					if (jexc != 0):
 						break
 					break
@@ -118,7 +118,7 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: int, p_allBinaryGa
 			jfirst_N73353 = false
 			if (not (l_index_d1 >= 0)):
 				break
-			jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index_d1)
+			jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index_d1)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -130,7 +130,7 @@ def RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this: int, p_allBina
 		var l_index: int = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this), RaceTrackDropCellPositionGenerator__uget_list(this))
 		if (jexc != 0):
 			return 0
-		jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index)
+		jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index)
 		if (jexc != 0):
 			return 0
 	return 0

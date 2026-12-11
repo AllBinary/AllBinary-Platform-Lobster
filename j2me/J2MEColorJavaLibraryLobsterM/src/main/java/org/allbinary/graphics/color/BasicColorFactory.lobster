@@ -140,5 +140,5 @@ def BasicColorFactory__m_createInstanceARGB_5__pIIIIS(this: int, p_alphaValue: i
 	var l_b: int = p_b
 	var l_name: int = p_name
 	var l_ALPHA_MASK: int = ji(4278190080)
-	return BasicColor__new_3(l_alphaValue, ji((ji((ji((((jishl(l_alphaValue, 24)) & l_ALPHA_MASK) + ((jishl(l_r, 16)) & 16711680))) + ((jishl(l_g, 8)) & 65280))) + (l_b & 255))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+	return BasicColor__new_3(l_alphaValue, ji((ji((ji(((((jishl(l_alphaValue, 24)) & l_ALPHA_MASK)) + (((jishl(l_r, 16)) & 16711680)))) + (((jishl(l_g, 8)) & 65280)))) + ((l_b & 255)))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
 

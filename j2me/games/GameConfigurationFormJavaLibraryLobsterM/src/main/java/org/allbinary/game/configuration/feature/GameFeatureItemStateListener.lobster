@@ -67,8 +67,8 @@ def GameFeatureItemStateListener__new_1(p_gameOptionsForm: int) -> int:
 def GameFeatureItemStateListener__s_add_1__pO(p_gameFeature: int) -> int:
 	GameFeatureItemStateListener__clinit()
 	var l_gameFeature: int = p_gameFeature
-	if jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))):
-		jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
+	if jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))):
+		jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
 		if (jexc != 0):
 			return 0
 	return 0
@@ -90,11 +90,11 @@ def GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: int, p_item: in
 			if (jexc != 0):
 				break
 			if jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)):
-				jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+				jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
 				if (jexc != 0):
 					break
 			else:
-				jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+				jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
 				if (jexc != 0):
 					break
 		break

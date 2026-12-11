@@ -80,19 +80,19 @@ def PickupBehavior__m_doPickupLayer_1__pO(this: int, p_pickupLayerInterface: int
 		if (jexc != 0):
 			break
 		if ((((l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory)) or (l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))):
-			jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface)
+			jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
 			if (jexc != 0):
 				break
 		elif (jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory)):
 			var l_collidableDestroyableDamageableLayer: int = PickupBehavior__uget_ownerLayerInterface(this)
-			jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+			jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
 			if (jexc != 0):
 				break
 		elif (l_pickedUpLayerType == jgetf_NONE(l_pickedUpLayerTypeFactory)):
 			pass()
 		else:
 			var l_pickupProcessorInterface: int = l_pickedUpLayerInterfaceFactoryInterface
-			jm_doPickup_1__hO(this, l_pickupProcessorInterface)
+			jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface)
 			if (jexc != 0):
 				break
 		jm_setPickedUp_0(l_pickupLayerInterface)
@@ -116,7 +116,7 @@ def PickupBehavior__m_add_1__pO(this: int, p_countedPickedUpLayerInterfaceFactor
 	var l_partIndex: int = ji((jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this)))
 	if (jexc != 0):
 		return 0
-	jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+	jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
 	if (jexc != 0):
 		return 0
 	return 0

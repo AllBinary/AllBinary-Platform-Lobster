@@ -49,13 +49,13 @@ def PathFindingInfo__m_getPathFinder_0(this: int) -> int:
 	return PathFindingInfo__uget_pathFinder(this)
 def PathFindingInfo__m_addStartPathFindingNode_1__pO(this: int, p_startPathFindingNode: int) -> int:
 	var l_startPathFindingNode: int = p_startPathFindingNode
-	jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
+	jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
 	if (jexc != 0):
 		return 0
 	return 0
 def PathFindingInfo__m_addEndPathFindingNode_1__pO(this: int, p_endPathFindingNode: int) -> int:
 	var l_endPathFindingNode: int = p_endPathFindingNode
-	jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
+	jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
 	if (jexc != 0):
 		return 0
 	return 0

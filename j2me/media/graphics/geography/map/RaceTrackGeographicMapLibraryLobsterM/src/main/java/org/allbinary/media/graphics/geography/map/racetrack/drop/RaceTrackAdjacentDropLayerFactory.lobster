@@ -52,7 +52,7 @@ def RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(this: int) -> int:
 	return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this), RaceTrackAdjacentDropLayerFactory__uget_list(this))
 def RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this: int, p_layerInterfaceFactoryInterface: int) -> int:
 	var l_layerInterfaceFactoryInterface: int = p_layerInterfaceFactoryInterface
-	jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+	jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
 	if (jexc != 0):
 		return 0
 	return 0

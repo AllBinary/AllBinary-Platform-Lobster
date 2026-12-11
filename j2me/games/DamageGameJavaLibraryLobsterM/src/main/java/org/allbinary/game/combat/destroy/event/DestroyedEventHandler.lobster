@@ -40,8 +40,8 @@ def DestroyedEventHandler__new_0() -> int:
 	return this
 def DestroyedEventHandler__m_addListener_1__pO(this: int, p_collidableDestroyableDamageableLayer: int) -> int:
 	var l_collidableDestroyableDamageableLayer: int = p_collidableDestroyableDamageableLayer
-	if jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))):
-		jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+	if jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))):
+		jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
 		if (jexc != 0):
 			return 0
 	return 0
@@ -55,10 +55,10 @@ def DestroyedEventHandler__m_removeAllListeners_0(this: int) -> int:
 	return 0
 def DestroyedEventHandler__m_removeListener_1__pO(this: int, p_eventListenerInterface: int) -> int:
 	var l_eventListenerInterface: int = p_eventListenerInterface
-	jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+	jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -78,7 +78,7 @@ def DestroyedEventHandler__m_fireEvent_1__pO(this: int, p_eventObject: int) -> i
 				var l_collidableDestroyableDamageableLayer: int = jr_aget(jgetf_objectArray(DestroyedEventHandler__uget_list(this)), l_index)
 				if (jexc != 0):
 					break
-				jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
+				jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
 				if (jexc != 0):
 					break
 				break
@@ -92,7 +92,7 @@ def DestroyedEventHandler__m_fireEvent_1__pO(this: int, p_eventObject: int) -> i
 				break
 	if (jexc != 0):
 		return 0
-	BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+	BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -100,7 +100,7 @@ def DestroyedEventHandler__m_process_2__pOO(this: int, p_eventObject: int, p_eve
 	var l_eventObject: int = p_eventObject
 	var l_eventListenerInterface: int = p_eventListenerInterface
 	var l_destroyedEventListenerInterface: int = l_eventListenerInterface
-	jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
+	jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0

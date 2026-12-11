@@ -128,7 +128,7 @@ def MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: int) -> int:
 			jthrow(Exception__new_1(jr_str("Should never be running here")))
 			if (jexc != 0):
 				break
-		MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
+		MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
 		if (jexc != 0):
 			break
 		var l_localPathFindingInfo: int = MultipassWaypointPathRunnable__uget_pathFindingInfo(this)
@@ -222,7 +222,7 @@ def MultipassWaypointPathRunnable__m_processEndRunnable_0(this: int) -> int:
 	if (jexc != 0):
 		return 0
 	return 0
-// jclass FirstRunnable extends WaypointPathRunnableBase
+// jclass FirstRunnable extends ARunnable
 // jfield FirstRunnable jouter multipassWaypointPathRunnable
 // jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: int = 0
@@ -230,31 +230,32 @@ def FirstRunnable__clinit() -> int:
 	if (FirstRunnable__sinit != 0):
 		return 0
 	FirstRunnable__sinit = 1
-	WaypointPathRunnableBase__clinit()
+	ARunnable__clinit()
 	return 0
 def FirstRunnable__initFields(this: int) -> int:
 	return 0
-def MultipassWaypointPathRunnable__init_1(this: int, p_multipassWaypointPathRunnable: int) -> int:
+def FirstRunnable__init_2(this: int, p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	FirstRunnable__uset_jouter(this, p_jouter)
 	var l_multipassWaypointPathRunnable: int = p_multipassWaypointPathRunnable
-	WaypointPathRunnableBase__init_0(this)
+	ARunnable__init_0(this)
 	if (jexc != 0):
 		return 0
-	MultipassWaypointPathRunnable__initFields(this)
-	MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+	FirstRunnable__initFields(this)
+	FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
 	return 0
-def MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: int) -> int:
-	MultipassWaypointPathRunnable__clinit()
-	var this: int = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-	MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+def FirstRunnable__new_2(p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	FirstRunnable__clinit()
+	var this: int = jnew(jcid_FirstRunnable, jsize_FirstRunnable)
+	FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
 	if (jexc != 0):
 		return 0
 	return this
-def MultipassWaypointPathRunnable__m_run_0(this: int) -> int:
-	jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+def FirstRunnable__m_run_0(this: int) -> int:
+	jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this))
 	if (jexc != 0):
 		return 0
 	return 0
-// jclass SecondRunnable extends WaypointPathRunnableBase
+// jclass SecondRunnable extends ARunnable
 // jfield SecondRunnable jouter multipassWaypointPathRunnable
 // jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: int = 0
@@ -262,31 +263,32 @@ def SecondRunnable__clinit() -> int:
 	if (SecondRunnable__sinit != 0):
 		return 0
 	SecondRunnable__sinit = 1
-	WaypointPathRunnableBase__clinit()
+	ARunnable__clinit()
 	return 0
 def SecondRunnable__initFields(this: int) -> int:
 	return 0
-def MultipassWaypointPathRunnable__init_1(this: int, p_multipassWaypointPathRunnable: int) -> int:
+def SecondRunnable__init_2(this: int, p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	SecondRunnable__uset_jouter(this, p_jouter)
 	var l_multipassWaypointPathRunnable: int = p_multipassWaypointPathRunnable
-	WaypointPathRunnableBase__init_0(this)
+	ARunnable__init_0(this)
 	if (jexc != 0):
 		return 0
-	MultipassWaypointPathRunnable__initFields(this)
-	MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+	SecondRunnable__initFields(this)
+	SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
 	return 0
-def MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: int) -> int:
-	MultipassWaypointPathRunnable__clinit()
-	var this: int = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-	MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+def SecondRunnable__new_2(p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	SecondRunnable__clinit()
+	var this: int = jnew(jcid_SecondRunnable, jsize_SecondRunnable)
+	SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
 	if (jexc != 0):
 		return 0
 	return this
-def MultipassWaypointPathRunnable__m_run_0(this: int) -> int:
-	jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+def SecondRunnable__m_run_0(this: int) -> int:
+	jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this))
 	if (jexc != 0):
 		return 0
 	return 0
-// jclass EndRunnable extends WaypointPathRunnableBase
+// jclass EndRunnable extends ARunnable
 // jfield EndRunnable jouter multipassWaypointPathRunnable
 // jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: int = 0
@@ -294,27 +296,28 @@ def EndRunnable__clinit() -> int:
 	if (EndRunnable__sinit != 0):
 		return 0
 	EndRunnable__sinit = 1
-	WaypointPathRunnableBase__clinit()
+	ARunnable__clinit()
 	return 0
 def EndRunnable__initFields(this: int) -> int:
 	return 0
-def MultipassWaypointPathRunnable__init_1(this: int, p_multipassWaypointPathRunnable: int) -> int:
+def EndRunnable__init_2(this: int, p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	EndRunnable__uset_jouter(this, p_jouter)
 	var l_multipassWaypointPathRunnable: int = p_multipassWaypointPathRunnable
-	WaypointPathRunnableBase__init_0(this)
+	ARunnable__init_0(this)
 	if (jexc != 0):
 		return 0
-	MultipassWaypointPathRunnable__initFields(this)
-	MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+	EndRunnable__initFields(this)
+	EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
 	return 0
-def MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: int) -> int:
-	MultipassWaypointPathRunnable__clinit()
-	var this: int = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-	MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+def EndRunnable__new_2(p_jouter: int, p_multipassWaypointPathRunnable: int) -> int:
+	EndRunnable__clinit()
+	var this: int = jnew(jcid_EndRunnable, jsize_EndRunnable)
+	EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
 	if (jexc != 0):
 		return 0
 	return this
-def MultipassWaypointPathRunnable__m_run_0(this: int) -> int:
-	jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+def EndRunnable__m_run_0(this: int) -> int:
+	jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this))
 	if (jexc != 0):
 		return 0
 	return 0

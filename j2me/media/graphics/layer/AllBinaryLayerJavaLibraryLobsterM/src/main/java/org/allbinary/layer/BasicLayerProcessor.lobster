@@ -40,8 +40,8 @@ def BasicLayerProcessor__new_0() -> int:
 	return this
 def BasicLayerProcessor__m_add_1__pO(this: int, p_layerInterface: int) -> int:
 	var l_layerInterface: int = p_layerInterface
-	if jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))):
-		jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)
+	if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))):
+		jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
 		if (jexc != 0):
 			return 0
 	return 0

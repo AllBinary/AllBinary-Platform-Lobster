@@ -85,7 +85,7 @@ def RunnableCanvas__init_3(this: int, p_commandListener: int, p_childNameList: i
 	if (jexc != 0):
 		return 0
 	if (l_commandListener != 0):
-		jm_initCommands_1__hO(this, l_commandListener)
+		jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
 		if (jexc != 0):
 			return 0
 	elif jt(l_hasParam):

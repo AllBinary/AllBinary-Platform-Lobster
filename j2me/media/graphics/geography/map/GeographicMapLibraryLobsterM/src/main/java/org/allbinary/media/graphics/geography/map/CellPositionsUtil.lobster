@@ -81,7 +81,7 @@ def CellPositionsUtil__m_getAll_5__pOOIIO(this: int, p_geographicMapInterface: i
 					var l_geographicMapCellPosition: int = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji((jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex)), ji((jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex)))
 					if (jexc != 0):
 						break
-					jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+					jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
 					if (jexc != 0):
 						break
 			if (jexc != 0):
@@ -123,8 +123,8 @@ def CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: int, p_geographicMapInt
 					var l_geographicMapCellPosition: int = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2)
 					if (jexc != 0):
 						break
-					if (jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) and jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition)))):
-						jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+					if (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) and jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))):
+						jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
 						if (jexc != 0):
 							break
 			if (jexc != 0):
@@ -166,7 +166,7 @@ def CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: int, p_geographicMapI
 				var l_geographicMapCellPosition: int = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)
 				if (jexc != 0):
 					break
-				jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition)
+				jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition)
 				if (jexc != 0):
 					break
 	if (jexc != 0):

@@ -32,7 +32,7 @@ def AllBinaryRendererBase3__m_update_1__pO(this: int, p_gl: int) -> int:
 		if (jexc != 0):
 			break
 		if (l_openGLESImage != 0):
-			jm_set_1__hO(l_openGLESImage, l_gl)
+			jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -40,7 +40,7 @@ def AllBinaryRendererBase3__m_update_1__pO(this: int, p_gl: int) -> int:
 	return 0
 def AllBinaryRendererBase3__m_add_1__pO(this: int, p_image: int) -> int:
 	var l_image: int = p_image
-	jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image)
+	jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
 	if (jexc != 0):
 		return 0
 	return 0

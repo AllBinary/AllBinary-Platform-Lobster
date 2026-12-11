@@ -60,28 +60,28 @@ def AllBinaryLayerManager__m_log_0(this: int) -> int:
 	return 0
 def AllBinaryLayerManager__m_append_1__pO(this: int, p_layerInterface: int) -> int:
 	var l_layerInterface: int = p_layerInterface
-	if jt(jnot(jm_contains_1__hO(this, l_layerInterface))):
-		jm_appendProcessors_1__hO(this, l_layerInterface)
+	if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))):
+		jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
 		if (jexc != 0):
 			return 0
-		LayerManager__m_append_1__hO(this, l_layerInterface)
+		LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
 		if (jexc != 0):
 			return 0
 	return 0
 def AllBinaryLayerManager__m_appendAt_2__pOI(this: int, p_layerInterface: int, p_index: int) -> int:
 	var l_layerInterface: int = p_layerInterface
 	var l_index: int = p_index
-	if jt(jnot(jm_contains_1__hO(this, l_layerInterface))):
-		jm_appendProcessors_1__hO(this, l_layerInterface)
+	if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))):
+		jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
 		if (jexc != 0):
 			return 0
-		LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index)
+		LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
 		if (jexc != 0):
 			return 0
 	return 0
 def AllBinaryLayerManager__m_appendProcessors_1__pO(this: int, p_layerInterface: int) -> int:
 	var l_layerInterface: int = p_layerInterface
-	jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
+	jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
 	if (jexc != 0):
 		return 0
 	jm_fireEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_createLayerManagerEvent(this))
@@ -101,8 +101,8 @@ def AllBinaryLayerManager__m_appendProcessors_1__pO(this: int, p_layerInterface:
 			l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
 			if (jexc != 0):
 				break
-			if jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface)):
-				jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+			if jt(jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface)):
+				jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
 				if (jexc != 0):
 					break
 	if (jexc != 0):
@@ -110,7 +110,7 @@ def AllBinaryLayerManager__m_appendProcessors_1__pO(this: int, p_layerInterface:
 	return 0
 def AllBinaryLayerManager__m_remove_1__pO(this: int, p_layerInterface: int) -> int:
 	var l_layerInterface: int = p_layerInterface
-	jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
+	jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
 	if (jexc != 0):
 		return 0
 	jm_fireDeleteEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_deleteLayerManagerEvent(this))
@@ -130,12 +130,12 @@ def AllBinaryLayerManager__m_remove_1__pO(this: int, p_layerInterface: int) -> i
 			l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
 			if (jexc != 0):
 				break
-			jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+			jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
 		return 0
-	LayerManager__m_remove_1__hO(this, l_layerInterface)
+	LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface)
 	if (jexc != 0):
 		return 0
 	return 0

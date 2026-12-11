@@ -40,7 +40,7 @@ def Waypoint__new_2(p_ownerLayer: int, p_sound: int) -> int:
 	return this
 def Waypoint__m_setAllBinaryGameLayerManager_1__pO(this: int, p_allBinaryGameLayerManager: int) -> int:
 	var l_allBinaryGameLayerManager: int = p_allBinaryGameLayerManager
-	WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+	WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
 	if (jexc != 0):
 		return 0
 	var l_geographicMapCompositeInterface: int = l_allBinaryGameLayerManager
@@ -89,7 +89,7 @@ def Waypoint__m_releaseCachedPaths_0(this: int) -> int:
 					if (jexc != 0):
 						break
 					if (l_pathsList != jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))):
-						jm_release_1__hO(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
+						jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
 						if (jexc != 0):
 							break
 			if (jexc != 0):
@@ -106,7 +106,7 @@ def Waypoint__m_getPathsListRunnable_1__pO(this: int, p_geographicMapCellPositio
 	if (jexc != 0):
 		return 0
 	if (l_pathsList == jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))):
-		l_pathsList = jm_createPaths_1__hO(this, l_geographicMapCellPosition)
+		l_pathsList = jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
 		if (jexc != 0):
 			return 0
 		jr_aset(jr_aget(Waypoint__uget_paths(this), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition), l_pathsList)
@@ -140,7 +140,7 @@ def Waypoint__m_createPaths_1__pO(this: int, p_startGeographicMapCellPosition: i
 	var l_startGeographicMapCellPosition: int = p_startGeographicMapCellPosition
 	if (jm_size_0(Waypoint__uget_endList(this)) == 0):
 		return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))
-	var l_endGeographicMapCellPosition: int = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+	var l_endGeographicMapCellPosition: int = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
 	if (jexc != 0):
 		return 0
 	if (l_endGeographicMapCellPosition == 0):
@@ -178,7 +178,7 @@ def Waypoint__m_createPaths_1__pO(this: int, p_startGeographicMapCellPosition: i
 	var l_pathFindingInfo: int = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
 	if (jexc != 0):
 		return 0
-	var l_list: int = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
+	var l_list: int = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
 	if (jexc != 0):
 		return 0
 	if (jm_size_0(l_list) < 1):
@@ -251,14 +251,14 @@ def Waypoint__m_visit_1__pO(this: int, p_unitLayer: int) -> int:
 			if (jexc != 0):
 				break
 			if jt(jm_isDestroyed_0(l_rtsLayer)):
-				jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+				jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
 				if (jexc != 0):
 					break
 			else:
 				jm_handleCost_1__hO(l_unitLayer, Waypoint__uget_ownerLayer(this))
 				if (jexc != 0):
 					break
-				jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+				jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
 				if (jexc != 0):
 					break
 				break

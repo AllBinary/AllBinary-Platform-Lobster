@@ -40,7 +40,7 @@ def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this: int, p_bmp: int, p_flip: int) 
 	if (jexc != 0):
 		return 0
 	return 0
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: int, p_gl: int, p_glVersion: int, p_target: int, p_level: int, p_generateMipMap: int, p_openGLESImage: int, p_border: int, p_flip: int) -> int:
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this: int, p_gl: int, p_glVersion: int, p_target: int, p_level: int, p_generateMipMap: int, p_openGLESImage: int, p_border: int, p_flip: int) -> int:
 	var l_gl: int = p_gl
 	var l_glVersion: int = p_glVersion
 	var l_target: int = p_target
@@ -53,7 +53,7 @@ def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: int, p_gl: int, p_glVersion:
 	if (jexc != 0):
 		return 0
 	return 0
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: int, p_gl: int, p_glVersion: int, p_target: int, p_level: int, p_generateMipMap: int, p_bitmap: int, p_border: int, p_flip: int) -> int:
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this: int, p_gl: int, p_glVersion: int, p_target: int, p_level: int, p_generateMipMap: int, p_bitmap: int, p_border: int, p_flip: int) -> int:
 	var l_gl: int = p_gl
 	var l_glVersion: int = p_glVersion
 	var l_target: int = p_target

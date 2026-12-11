@@ -51,7 +51,7 @@ def UnitItemArrayFactory__m_createFlagItem_2__pOO(this: int, p_flagResources: in
 		l_name = jm_substring_1__hI(l_name, l_index)
 		if (jexc != 0):
 			return 0
-	return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+	return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
 def UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: int, p_flagResources: int, p_name: int, p_layerInterfaceFactoryInterface: int) -> int:
 	var l_flagResources: int = p_flagResources
 	var l_name: int = p_name
@@ -74,11 +74,11 @@ def UnitItemArrayFactory__m_indexOf_1__pO(this: int, p_basicGameResources: int) 
 	var l_basicGameResources: int = p_basicGameResources
 	if true:
 		var l_index: int = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1))
-		var jfirst_N78789: bool = true
+		var jfirst_N78920: bool = true
 		while true:
-			if (not jfirst_N78789):
+			if (not jfirst_N78920):
 				l_index = ji((l_index - 1))
-			jfirst_N78789 = false
+			jfirst_N78920 = false
 			if (not (l_index >= 0)):
 				break
 			if (jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources):

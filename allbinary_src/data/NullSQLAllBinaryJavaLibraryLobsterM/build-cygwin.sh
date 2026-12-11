@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks and runs the Lobster files the Lobster converter generated. The Lobster files are the Goose converter's output
+# Own converter and runtime (2026-12): the Lobster files now come from the Lobster converter's own XSL (converter/lobster),
+# not from the Goose output translated as said below, and the runtime class files in worklobster J2SEForLobsterLibraryLobsterM are
+# Lobster source (the Goose route that first made them is retired: planned_language_build/lobster/retired_goose_route).
+# Checks and runs the Lobster files the Lobster converter generated. The Lobster files were once the Goose converter's output
 # translated to Lobster (typed functions on int), so a project is one program like Goose: the hand written runtime, the
 # Lobster sources of the dependencies (META-INF/lobster/src of their jars) and this project are copied to one tree and
 # LobsterProgramGenerator writes jprogram.lobster (class ids, hoisted globals, the runtime, every file, method
@@ -11,6 +14,11 @@
 # class; an exception a static initializer leaves is reported and reset, as GNU Awk, Nelua and Solod (Tier 3: microemu
 # Alert, List ... throw without a platform); a VM error, a nonzero exit or a missing last line fails the project).
 # This project's sources are written to <output>/src.
+# Lobster integration s1 (2026-12-11, C3/Teal/V check standard): only a Java throwable a static initializer leaves is
+# reported and counted; the generator prints "Lobster static initializers to run: N" and the LAST non-empty line of the run
+# must be exactly "Lobster static initializers run: N (K left an exception)" with that N (a line an initializer prints
+# itself, an exit before the end or a System.exit (jr_exitCalled, a VM error) fails); a VM error, a crash, a nonzero exit
+# or the timeout fails. java's and lobster's CR LF is removed before any comparison (the poms' Cygwin bash keeps it).
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The compiler is lobster.exe (LOBSTER_EXE in the environment overrides it); the flags are the run's timeout in seconds.
 
@@ -106,10 +114,17 @@ short_tree="$(mktemp -d "${TMPDIR:-/tmp}/lobsterXXXXXX")"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.lobster -clinits)" || { echo "$generated"; exit 1; }
+generated="$(java "$generator" . jprogram.lobster -clinits | tr -d '\r')" || { echo "$generated"; echo "Lobster build failed: $artifact (generator)" >&2; exit 1; }
 echo "$generated" | grep -v 'same name interface'
+to_run_line="$(echo "$generated" | grep -E '^Lobster static initializers to run: [0-9]+$' | tail -1)"
+to_run="${to_run_line##* }"
+if [ -z "$to_run_line" ]; then
+    echo "Lobster errors: the generator printed no \"Lobster static initializers to run: N\" line"
+    echo "Lobster build failed: $artifact" >&2
+    exit 1
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.lobster' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.lobster' . | while read -r _ _ name; do echo "$name"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.lobster "$object_dir/"
 
 # lobster --pak: parse, type check and compile of the whole program without running it (it writes default.lpak in this
@@ -134,10 +149,15 @@ run_status=0
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     # lobster: the runtime setup and the static initializer of every class (the last line says how many ran); a VM
     # error (an assertion of jr_exit, an index out of range ...) exits 1
-    run="$(timeout "$run_timeout" "$compiler" jprogram.lobster 2>&1)"
+    run="$(timeout "$run_timeout" "$compiler" jprogram.lobster 2>&1 | tr -d '\r')"
     run_status=$?
-    echo "$run" | grep -v -E '^jprogram\.lobster\([0-9]+\): warning: ' | tail -5
-    if [ "$run_status" = "0" ] && ! echo "$run" | grep -q '^Lobster static initializers run: '; then
+    shown="$(echo "$run" | grep -v -E '^jprogram\.lobster\([0-9]+\): warning: ')"
+    # every Java throwable report, then the last lines (VM error, count line)
+    echo "$shown" | grep -E '^Lobster static initializer .* left exception ' | head -2000
+    echo "$shown" | grep -v -E '^Lobster static initializer .* left exception ' | tail -8
+    last="$(echo "$shown" | grep -v -E '^[[:space:]]*$' | tail -1)"
+    if [ "$run_status" = "0" ] && ! [[ "$last" =~ ^Lobster\ static\ initializers\ run:\ ${to_run}\ \([0-9]+\ left\ an\ exception\)$ ]]; then
+        echo "Lobster errors: the last run line is not \"Lobster static initializers run: $to_run (K left an exception)\": $last"
         run_status=1
     fi
     [ "$run_status" != "0" ] && echo "Lobster run failed: exit $run_status"

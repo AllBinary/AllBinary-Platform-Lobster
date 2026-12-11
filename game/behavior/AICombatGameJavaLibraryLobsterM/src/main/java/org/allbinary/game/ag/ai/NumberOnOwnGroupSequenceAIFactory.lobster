@@ -45,12 +45,12 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: int, p_hasht
 			jfirst_N71220 = false
 			if (not (l_index < jr_alen(l_integerArray))):
 				break
-			var l_integerCanBeNull: int = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+			var l_integerCanBeNull: int = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
 			if (jexc != 0):
 				break
 			if (l_integerCanBeNull == 0):
 				break
-			jm_add_1__hO(l_list, l_integerCanBeNull)
+			jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

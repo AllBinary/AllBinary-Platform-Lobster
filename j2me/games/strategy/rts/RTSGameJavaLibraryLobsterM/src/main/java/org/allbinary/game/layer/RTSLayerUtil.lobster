@@ -158,7 +158,7 @@ def RTSLayerUtil__m_getCost_1__pO(this: int, p_rtsLayer: int) -> int:
 			l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
 			if (jexc != 0):
 				break
-			l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)))
+			l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)))
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -190,10 +190,10 @@ def RTSLayerUtil__m_getDowngradeCost_1__pO(this: int, p_rtsLayer: int) -> int:
 			l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
 			if (jexc != 0):
 				break
-			l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
+			l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
 			if (jexc != 0):
 				break
-			l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+			l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
 			if (jexc != 0):
 				break
 			l_downgradeCost = ji((l_downgradeCost + (ji((l_currentWeaponCost - l_downgradeWeaponCost)))))
@@ -230,10 +230,10 @@ def RTSLayerUtil__m_getUpgradeCost_1__pO(this: int, p_rtsLayer: int) -> int:
 			l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
 			if (jexc != 0):
 				break
-			l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
+			l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
 			if (jexc != 0):
 				break
-			l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+			l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
 			if (jexc != 0):
 				break
 			l_upgradeCost = ji((l_upgradeCost + (ji((l_upgradedWeaponCost - l_currentWeaponCost)))))

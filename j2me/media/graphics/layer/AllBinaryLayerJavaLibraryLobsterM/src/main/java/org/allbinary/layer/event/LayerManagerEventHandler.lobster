@@ -46,8 +46,8 @@ def LayerManagerEventHandler__new_0() -> int:
 	return this
 def LayerManagerEventHandler__m_addListener_1__pO(this: int, p_layerManagerEventListener: int) -> int:
 	var l_layerManagerEventListener: int = p_layerManagerEventListener
-	if jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))):
-		jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+	if jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))):
+		jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
 		if (jexc != 0):
 			return 0
 	return 0
@@ -61,10 +61,10 @@ def LayerManagerEventHandler__m_removeAllListeners_0(this: int) -> int:
 	return 0
 def LayerManagerEventHandler__m_removeListener_1__pO(this: int, p_eventListenerInterface: int) -> int:
 	var l_eventListenerInterface: int = p_eventListenerInterface
-	jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+	jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -84,7 +84,7 @@ def LayerManagerEventHandler__m_fireEvent_1__pO(this: int, p_eventObject: int) -
 				var l_layerManagerEventListener: int = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
 				if (jexc != 0):
 					break
-				jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+				jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
 				if (jexc != 0):
 					break
 				break
@@ -98,7 +98,7 @@ def LayerManagerEventHandler__m_fireEvent_1__pO(this: int, p_eventObject: int) -
 				break
 	if (jexc != 0):
 		return 0
-	BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+	BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -118,7 +118,7 @@ def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: int, p_eventObject: 
 				var l_layerManagerEventListener: int = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
 				if (jexc != 0):
 					break
-				jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+				jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
 				if (jexc != 0):
 					break
 				break
@@ -142,7 +142,7 @@ def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: int, p_eventObject: 
 			if (jexc != 0):
 				break
 			l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-			jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+			jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
 			if (jexc != 0):
 				break
 			break
@@ -162,7 +162,7 @@ def LayerManagerEventHandler__m_process_2__pOO(this: int, p_eventObject: int, p_
 	var l_eventObject: int = p_eventObject
 	var l_eventListenerInterface: int = p_eventListenerInterface
 	var l_layerManagerEventListenerInterface: int = (l_eventListenerInterface)
-	jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+	jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0

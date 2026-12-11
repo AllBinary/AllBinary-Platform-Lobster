@@ -103,7 +103,7 @@ def SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this: int, p_graphics:
 				return l_index
 			if (not (jref_0() >= 0)):
 				break
-			jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+			jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -124,7 +124,7 @@ def SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this: int, p_g
 				return l_index
 			if (not (jref_0() >= 0)):
 				break
-			jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+			jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -142,7 +142,7 @@ def SimultaneousCompoundIndexAnimation__m_set_1__pO(this: int, p_gl: int) -> int
 				return l_index
 			if (not (jref_0() >= 0)):
 				break
-			jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+			jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

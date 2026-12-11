@@ -27,7 +27,7 @@ def FormPaintable__new_1(p_form: int) -> int:
 	return this
 def FormPaintable__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics)
+	jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics)
 	if (jexc != 0):
 		return 0
 	return 0

@@ -98,13 +98,13 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this: int, p_unusedOriginalImage: int
 						if (not (l_index2 < l_height)):
 							break
 						l_index3 = ji(((ji((l_index2 * jgetf_bytesPerLine(l_imageData)))) + (ji((l_index * 4)))))
-						l_rx = jishl((jr_aget(jgetf_data(l_imageData), l_index3) & 255), 16)
+						l_rx = jishl(((jr_aget(jgetf_data(l_imageData), l_index3) & 255)), 16)
 						if (jexc != 0):
 							break
-						l_gx = jishl((jr_aget(jgetf_data(l_imageData), ji((l_index3 + 1))) & 255), 8)
+						l_gx = jishl(((jr_aget(jgetf_data(l_imageData), ji((l_index3 + 1))) & 255)), 8)
 						if (jexc != 0):
 							break
-						l_bx = (jr_aget(jgetf_data(l_imageData), ji((l_index3 + 2))) & 255)
+						l_bx = ((jr_aget(jgetf_data(l_imageData), ji((l_index3 + 2))) & 255))
 						if (jexc != 0):
 							break
 						if (((l_rx != 0) or (l_gx != 0)) or (l_bx != 0)):
@@ -129,7 +129,7 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this: int, p_unusedOriginalImage: 
 	var l_basicColor: int = p_basicColor
 	if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))):
 		if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()):
-			var l_openGLESImage: int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+			var l_openGLESImage: int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
 			if (jexc != 0):
 				return 0
 			jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0())
@@ -177,13 +177,13 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this: int, p_unusedOriginalImage: 
 				jfirst_N76794 = false
 				if (not (l_index < l_size)):
 					break
-				l_rx = jishl((jr_aget(jgetf_data(l_imageData), l_index) & 255), 16)
+				l_rx = jishl(((jr_aget(jgetf_data(l_imageData), l_index) & 255)), 16)
 				if (jexc != 0):
 					break
-				l_gx = jishl((jr_aget(jgetf_data(l_imageData), ji((l_index + 1))) & 255), 8)
+				l_gx = jishl(((jr_aget(jgetf_data(l_imageData), ji((l_index + 1))) & 255)), 8)
 				if (jexc != 0):
 					break
-				l_bx = (jr_aget(jgetf_data(l_imageData), ji((l_index + 2))) & 255)
+				l_bx = ((jr_aget(jgetf_data(l_imageData), ji((l_index + 2))) & 255))
 				if (jexc != 0):
 					break
 				l_rx = jr_d2i(jd2f(jd((jf(l_rx) * jf(l_r)))))
@@ -208,7 +208,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this: int, p_unusedOriginalImage: int
 	var l_alphaInt: int = p_alphaInt
 	if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))):
 		if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()):
-			var l_openGLESImage: int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+			var l_openGLESImage: int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
 			if (jexc != 0):
 				return 0
 			jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0())
@@ -216,7 +216,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this: int, p_unusedOriginalImage: int
 				return 0
 			jsetf_alphaf(jgetf_openGLESImageProperties(l_openGLESImage), jd2f(jd((jf((jd2f(jl2d(l_alphaInt)))) / jf(jd(255.0))))))
 			return 0
-	jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt)
+	jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -259,7 +259,7 @@ def ImageModifierUtil__m_getImageArray_1__pA(this: int, p_originalImageArray: in
 				l_originalImage = jr_aget(l_originalImageArray, l_index)
 				if (jexc != 0):
 					break
-				var l_image: int = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
+				var l_image: int = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
 				if (jexc != 0):
 					break
 				jr_aset(l_newImageArray, l_index, l_image)

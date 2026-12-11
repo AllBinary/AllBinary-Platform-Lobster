@@ -38,7 +38,7 @@ def TechEventHandler__m_process_2__pOO(this: int, p_eventObject: int, p_eventLis
 	var l_eventObject: int = p_eventObject
 	var l_eventListenerInterface: int = p_eventListenerInterface
 	var l_techEventListenerInterface: int = (l_eventListenerInterface)
-	jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject)
+	jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0

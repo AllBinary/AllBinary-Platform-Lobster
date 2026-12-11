@@ -25,7 +25,7 @@ def VectorBaseRotationAnimation__init_4(this: int, p_angleInfo: int, p_currentPo
 	jm_setPoints_1__hA(this, l_currentPoints)
 	if (jexc != 0):
 		return 0
-	jm_setBasicColorP_1__hO(this, l_basicColor)
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -128,7 +128,7 @@ def VectorBaseRotationAnimation__m_getBasicColorP_0(this: int) -> int:
 	return RotationAnimation__m_getBasicColorP_0(this)
 def VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: int, p_basicColor: int) -> int:
 	var l_basicColor: int = p_basicColor
-	RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+	RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	return 0

@@ -26,7 +26,7 @@ def RTSPlayerFireGameInputProcessor__new_1(p_rtsPlayerGameInput: int) -> int:
 def RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(this: int, p_allbinaryLayerManager: int, p_gameKeyEvent: int) -> int:
 	var l_allbinaryLayerManager: int = p_allbinaryLayerManager
 	var l_gameKeyEvent: int = p_gameKeyEvent
-	jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
+	jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
 	if (jexc != 0):
 		return 0
 	return 0

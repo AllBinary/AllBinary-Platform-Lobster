@@ -80,7 +80,7 @@ def HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: int) -> int:
 			var l_anyType: int = jr_aget(jgetf_objectArray(l_list), l_index)
 			if (jexc != 0):
 				break
-			var l_key: int = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+			var l_key: int = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
 			if (jexc != 0):
 				break
 			if (l_key == Canvas__sget_RIGHT()):
@@ -102,7 +102,7 @@ def HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: int) -> int:
 	return 0
 def HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+	jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
 	if (jexc != 0):
 		return 0
 	var l_width: int = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this))

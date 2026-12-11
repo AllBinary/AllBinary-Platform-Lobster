@@ -38,7 +38,7 @@ def GameMidletEventHandler__m_process_2__pOO(this: int, p_eventObject: int, p_ev
 	var l_eventObject: int = p_eventObject
 	var l_eventListenerInterface: int = p_eventListenerInterface
 	var l_gameMidletEventListener: int = l_eventListenerInterface
-	jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject)
+	jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0

@@ -51,13 +51,13 @@ def PreGameScrollSelectionTouchButtonsBuilder__m_getList_0(this: int) -> int:
 		var l_START: int = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_FIVE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStartResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
 		if (jexc != 0):
 			break
-		jm_add_1__hO(l_list, l_LEFT)
+		jm_add_1__hO__xTouchButton(l_list, l_LEFT)
 		if (jexc != 0):
 			break
-		jm_add_1__hO(l_list, l_RIGHT)
+		jm_add_1__hO__xTouchButton(l_list, l_RIGHT)
 		if (jexc != 0):
 			break
-		jm_add_1__hO(l_list, l_START)
+		jm_add_1__hO__xTouchButton(l_list, l_START)
 		if (jexc != 0):
 			break
 		return l_list

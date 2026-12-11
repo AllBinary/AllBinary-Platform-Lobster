@@ -70,7 +70,7 @@ def OpenGLESGL10Image__m_initVertices_0(this: int) -> int:
 def OpenGLESGL10Image__m_set_1__pO(this: int, p_gl: int) -> int:
 	var l_gl: int = p_gl
 	var l_gl10: int = l_gl
-	if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)):
+	if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)):
 		jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
 		if (jexc != 0):
 			return 0
@@ -92,7 +92,7 @@ def OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this: int, p_gl: int, p_viewHe
 	var l_x: int = p_x
 	var l_y: int = p_y
 	var l_z: int = p_z
-	jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+	jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -101,7 +101,7 @@ def OpenGLESGL10Image__m_draw_4__pOIII(this: int, p_gl: int, p_x: int, p_y: int,
 	var l_x: int = p_x
 	var l_y: int = p_y
 	var l_z: int = p_z
-	jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
+	jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
 	if (jexc != 0):
 		return 0
 	return 0

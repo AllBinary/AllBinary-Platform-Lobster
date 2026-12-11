@@ -40,8 +40,8 @@ def GeographicMapEventHandler__new_0() -> int:
 	return this
 def GeographicMapEventHandler__m_addListener_1__pO(this: int, p_gameLayer: int) -> int:
 	var l_gameLayer: int = p_gameLayer
-	if jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer))):
-		jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+	if jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))):
+		jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
 		if (jexc != 0):
 			return 0
 	return 0
@@ -55,10 +55,10 @@ def GeographicMapEventHandler__m_removeAllListeners_0(this: int) -> int:
 	return 0
 def GeographicMapEventHandler__m_removeListener_1__pO(this: int, p_eventListenerInterface: int) -> int:
 	var l_eventListenerInterface: int = p_eventListenerInterface
-	jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+	jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
 	if (jexc != 0):
 		return 0
 	return 0

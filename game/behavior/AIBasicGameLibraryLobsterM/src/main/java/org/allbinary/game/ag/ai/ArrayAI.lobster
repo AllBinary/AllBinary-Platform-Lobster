@@ -39,7 +39,7 @@ def ArrayAI__m_processAI_1__pO(this: int, p_allBinaryLayerManager: int) -> int:
 			jfirst_N70194 = false
 			if (not (l_index < l_size)):
 				break
-			jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
+			jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

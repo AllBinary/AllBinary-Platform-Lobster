@@ -33,7 +33,7 @@ def BasicPaintablesCanvas__new_4(p_cmdListener: int, p_name: int, p_allBinaryGam
 	return this
 def BasicPaintablesCanvas__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
+	jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
 	if (jexc != 0):
 		return 0
 	jm_setColor_1__hU(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this))
@@ -48,12 +48,12 @@ def BasicPaintablesCanvas__m_paint_1__pO(this: int, p_graphics: int) -> int:
 			jfirst_N78999 = false
 			if (not (l_index >= 0)):
 				break
-			jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
+			jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
 		return 0
-	GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+	GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
 	if (jexc != 0):
 		return 0
 	return 0

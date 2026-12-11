@@ -46,7 +46,7 @@ def CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this: int, p_graphics
 	jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
 	if (jexc != 0):
 		return 0
-	ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+	ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -152,7 +152,7 @@ def CommandCurrentSelectionForm__m_updateAll_2__pOA(this: int, p_graphics: int, 
 				return l_index
 			if (not (jref_0() >= 0)):
 				break
-			jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+			jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
 			if (jexc != 0):
 				break
 			jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
@@ -195,7 +195,7 @@ def CommandCurrentSelectionForm__m_updateAt_2__pIO(this: int, p_index: int, p_it
 		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
 		if (jexc != 0):
 			return 0
-		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+		jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
 		if (jexc != 0):
 			return 0
 	else:
@@ -214,7 +214,7 @@ def CommandCurrentSelectionForm__m_updateAt_2__pIO(this: int, p_index: int, p_it
 		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d1, l_offset)
 		if (jexc != 0):
 			return 0
-		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor)
+		jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor)
 		if (jexc != 0):
 			return 0
 	l_adjustedBorder = 4
@@ -234,7 +234,7 @@ def CommandCurrentSelectionForm__m_updateAt_2__pIO(this: int, p_index: int, p_it
 		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d2, l_offset)
 		if (jexc != 0):
 			return 0
-		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d2, l_buttonColor)
+		jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d2, l_buttonColor)
 		if (jexc != 0):
 			return 0
 	else:
@@ -253,7 +253,7 @@ def CommandCurrentSelectionForm__m_updateAt_2__pIO(this: int, p_index: int, p_it
 		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d3, l_offset)
 		if (jexc != 0):
 			return 0
-		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d3, l_buttonColor)
+		jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d3, l_buttonColor)
 		if (jexc != 0):
 			return 0
 	return 0
@@ -267,10 +267,10 @@ def CommandCurrentSelectionForm__m_getSelectedCommand_0(this: int) -> int:
 	return jm_getCommand_0(l_commandTextItem)
 def CommandCurrentSelectionForm__m_append_1__pO(this: int, p_item: int) -> int:
 	var l_item: int = p_item
-	var l_result: int = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item)
+	var l_result: int = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
 	if (jexc != 0):
 		return 0
-	jm_addAt_2__hIO(this, l_result, l_item)
+	jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
 	if (jexc != 0):
 		return 0
 	return l_result
@@ -291,23 +291,23 @@ def CommandCurrentSelectionForm__m_deleteAll_0(this: int) -> int:
 def CommandCurrentSelectionForm__m_insert_2__pIO(this: int, p_itemNum: int, p_item: int) -> int:
 	var l_itemNum: int = p_itemNum
 	var l_item: int = p_item
-	ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+	ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
 	if (jexc != 0):
 		return 0
 	return 0
 def CommandCurrentSelectionForm__m_set_2__pIO(this: int, p_itemNum: int, p_item: int) -> int:
 	var l_itemNum: int = p_itemNum
 	var l_item: int = p_item
-	ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+	ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
 	if (jexc != 0):
 		return 0
 	return 0
 def CommandCurrentSelectionForm__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+	jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
 	if (jexc != 0):
 		return 0
-	ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+	ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -317,18 +317,18 @@ def CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: int, p_graphics: in
 	var l_item: int = p_item
 	var l_x: int = p_x
 	var l_y: int = p_y
-	jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+	jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
 	if (jexc != 0):
 		return 0
-	return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+	return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 def CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: int, p_graphics: int, p_index: int, p_item: int, p_x: int, p_y: int) -> int:
 	var l_graphics: int = p_graphics
 	var l_index: int = p_index
 	var l_item: int = p_item
 	var l_x: int = p_x
 	var l_y: int = p_y
-	jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+	jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
 	if (jexc != 0):
 		return 0
-	return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+	return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 

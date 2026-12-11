@@ -18,7 +18,7 @@ def GameScrollMenuPaintable__init_4(this: int, p_mainDemoStatePaintable: int, p_
 	if (jexc != 0):
 		return 0
 	GameScrollMenuPaintable__initFields(this)
-	jm_setColor_1__hO(this, l_basicColor)
+	jm_setColor_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	jm_addListenerInterface_1__hO(ColorChangeEventHandler__s_getInstance_0(), this)
@@ -52,10 +52,10 @@ def GameScrollMenuPaintable__m_setColor_1__pO(this: int, p_basicColor: int) -> i
 	var l_scrollSelectionForm: int = jm_getForm_0(l_formPaintable)
 	if (jexc != 0):
 		return 0
-	jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
+	jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
 	if (jexc != 0):
 		return 0
-	jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor)
+	jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor)
 	if (jexc != 0):
 		return 0
 	var l_item: int = 0
@@ -76,7 +76,7 @@ def GameScrollMenuPaintable__m_setColor_1__pO(this: int, p_basicColor: int) -> i
 			if (jexc != 0):
 				break
 			if (l_stringComponent != 0):
-				jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor)
+				jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor)
 				if (jexc != 0):
 					break
 	if (jexc != 0):

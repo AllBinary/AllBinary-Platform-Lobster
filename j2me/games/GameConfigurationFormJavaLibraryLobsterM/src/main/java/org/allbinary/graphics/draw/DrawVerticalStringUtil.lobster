@@ -191,7 +191,7 @@ def DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: int, p_graphics:
 						let jr_o: int = l_extraLines
 						l_extraLines = ji(jr_o + 1)
 						return jr_o
-					jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jref_0()))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
+					jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jref_0()))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
 					if (jexc != 0):
 						break
 					l_offset = ji((l_offset + l_currentLength))

@@ -90,7 +90,7 @@ def CommandFormInputProcessor__m_processCommand_0(this: int) -> int:
 		if (jexc != 0):
 			return 0
 	else:
-		jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+		jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
 		if (jexc != 0):
 			return 0
 	if (l_command == jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())):
@@ -157,7 +157,7 @@ def CommandFormInputProcessor__m_processMotionInputs_0(this: int) -> int:
 		var l_motionGestureEvent: int = jr_aget(jgetf_objectArray(CommandFormInputProcessor__uget_motionGestureEventList(this)), l_lastIndex)
 		if (jexc != 0):
 			return 0
-		jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+		jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
 		if (jexc != 0):
 			return 0
 	jm_clear_0(CommandFormInputProcessor__uget_motionGestureEventList(this))
@@ -176,8 +176,8 @@ def CommandFormInputProcessor__m_processMotionInput_1__pO(this: int, p_motionGes
 		var l_point: int = jm_getCurrentPoint_0(l_motionGestureEvent)
 		if (jexc != 0):
 			return 0
-		if jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)):
-			var l_index: int = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point)
+		if jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)):
+			var l_index: int = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
 			if (jexc != 0):
 				return 0
 			if (l_index != (-1)):

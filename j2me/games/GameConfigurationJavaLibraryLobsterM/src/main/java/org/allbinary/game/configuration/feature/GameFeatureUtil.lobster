@@ -111,15 +111,15 @@ def GameFeatureUtil__m_setDefault_1__pO(this: int, p_choiceGroup: int) -> int:
 			var l_gameFeature: int = Feature__s_getInstance_1__hS(l_selectedChoiceLabel)
 			if (jexc != 0):
 				break
-			if jt(jm_isDefault_1__hO(l_features, l_gameFeature)):
-				jm_add_1__hO(l_features, l_gameFeature)
+			if jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature)):
+				jm_add_1__hO__xFeature(l_features, l_gameFeature)
 				if (jexc != 0):
 					break
 				jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1)
 				if (jexc != 0):
 					break
 			else:
-				jm_remove_1__hO(l_features, l_gameFeature)
+				jm_remove_1__hO__xFeature(l_features, l_gameFeature)
 				if (jexc != 0):
 					break
 				jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 0)
@@ -190,12 +190,12 @@ def GameFeatureUtil__m_updateMultiple_1__pO(this: int, p_choiceGroup: int) -> in
 			var l_gameFeature: int = Feature__s_getInstance_1__hS(l_selectedChoiceLabel)
 			if (jexc != 0):
 				break
-			if (jt(jnot(l_isSelected)) and jt(jm_isFeature_1__hO(l_features, l_gameFeature))):
-				jm_remove_1__hO(l_features, l_gameFeature)
+			if (jt(jnot(l_isSelected)) and jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))):
+				jm_remove_1__hO__xFeature(l_features, l_gameFeature)
 				if (jexc != 0):
 					break
-			elif (jt(l_isSelected) and jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature)))):
-				jm_add_1__hO(l_features, l_gameFeature)
+			elif (jt(l_isSelected) and jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))):
+				jm_add_1__hO__xFeature(l_features, l_gameFeature)
 				if (jexc != 0):
 					break
 	if (jexc != 0):
@@ -270,8 +270,8 @@ def GameFeatureUtil__m_isExclusive_1__pS(this: int, p_itemLabel: int) -> int:
 	if (jexc != 0):
 		return 0
 	var l_name: int = 0
-	while jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)):
-		l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
+	while jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)):
+		l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
 		if (jexc != 0):
 			break
 		if (jm_compareTo_2__hSS(GameFeatureUtil__uget_tsUtil(this), l_itemLabel, l_name) == 0):
@@ -290,7 +290,7 @@ def GameFeatureUtil__m_updateExclusive_1__pS(this: int, p_selectedChoiceLabel: i
 	var l_hashtable: int = jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0())
 	if (jexc != 0):
 		return 0
-	var l_objectArray: int = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+	var l_objectArray: int = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
 	if (jexc != 0):
 		return 0
 	var l_basicArrayList: int = 0
@@ -308,10 +308,10 @@ def GameFeatureUtil__m_updateExclusive_1__pS(this: int, p_selectedChoiceLabel: i
 			l_anyType = jr_aget(l_objectArray, l_index)
 			if (jexc != 0):
 				break
-			l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+			l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
 			if (jexc != 0):
 				break
-			jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList)
+			jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -320,11 +320,11 @@ def GameFeatureUtil__m_updateExclusive_1__pS(this: int, p_selectedChoiceLabel: i
 def GameFeatureUtil__m_updateExclusiveList_2__pOO(this: int, p_gameFeature: int, p_list: int) -> int:
 	var l_gameFeature: int = p_gameFeature
 	var l_list: int = p_list
-	if jt(jm_contains_1__hO(l_list, l_gameFeature)):
+	if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)):
 		var l_features: int = Features__s_getInstance_0()
 		if (jexc != 0):
 			return 0
-		var l_addIndex: int = jm_indexOf_1__hO(l_list, l_gameFeature)
+		var l_addIndex: int = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature)
 		if (jexc != 0):
 			return 0
 		var l_size: int = jm_size_0(l_list)
@@ -340,11 +340,11 @@ def GameFeatureUtil__m_updateExclusiveList_2__pOO(this: int, p_gameFeature: int,
 				if (not (l_index < l_size)):
 					break
 				if (l_addIndex != l_index):
-					jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+					jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
 					if (jexc != 0):
 						break
 				else:
-					jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+					jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
 					if (jexc != 0):
 						break
 		if (jexc != 0):

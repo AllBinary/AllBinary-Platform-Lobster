@@ -52,10 +52,10 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: int, p_anyType: int) -> i
 					break
 				if (jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()):
 					l_unitLayer = l_currentRTSLayer
-					jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+					jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
 					if (jexc != 0):
 						break
-					jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+					jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
 					if (jexc != 0):
 						break
 		if (jexc != 0):

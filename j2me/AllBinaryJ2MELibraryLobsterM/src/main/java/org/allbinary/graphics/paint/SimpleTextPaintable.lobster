@@ -62,7 +62,7 @@ def SimpleTextPaintable__m_updateMeasurement_1__pO(this: int, p_graphics: int) -
 	return 0
 def SimpleTextPaintable__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+	jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
 	if (jexc != 0):
 		return 0
 	var l_width: int = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this)))

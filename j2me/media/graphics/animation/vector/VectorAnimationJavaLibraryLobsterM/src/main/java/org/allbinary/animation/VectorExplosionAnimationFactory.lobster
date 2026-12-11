@@ -24,7 +24,7 @@ def VectorExplosionAnimationFactory__init_2(this: int, p_basicColor: int, p_anim
 		return 0
 	VectorExplosionAnimationFactory__initFields(this)
 	VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-	jm_setBasicColorP_1__hO(this, l_basicColor)
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	return 0

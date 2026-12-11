@@ -63,7 +63,7 @@
         <module>../../../../worklobster/j2me/media/graphics/FormJSEJavaLibraryLobsterM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryLobsterM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryLobsterM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryLobsterM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryLobsterM</module>-->
 

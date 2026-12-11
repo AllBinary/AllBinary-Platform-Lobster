@@ -57,7 +57,7 @@ def InGameOptionsForm__init_4(this: int, p_commandListener: int, p_title: int, p
 	jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
 	if (jexc != 0):
 		return 0
-	jm_initCommands_1__hO(this, l_commandListener)
+	jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -79,7 +79,7 @@ def InGameOptionsForm__m_initCommands_1__pO(this: int, p_cmdListener: int) -> in
 	jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT())
 	if (jexc != 0):
 		return 0
-	jm_setCommandListener_1__hO(this, l_cmdListener)
+	jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
 	if (jexc != 0):
 		return 0
 	return 0

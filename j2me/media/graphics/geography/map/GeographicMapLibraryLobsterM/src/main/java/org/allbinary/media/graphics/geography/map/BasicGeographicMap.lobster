@@ -115,7 +115,7 @@ def BasicGeographicMap__m_isOfFourDirections_2__pOO(this: int, p_oldGeographicMa
 			jfirst_N70866 = false
 			if (not (l_index < 4)):
 				break
-			if (l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)):
+			if (l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)):
 				return 1
 	if (jexc != 0):
 		return 0
@@ -275,7 +275,7 @@ def BasicGeographicMap__m_getCellTypeAtXY_2__pII(this: int, p_x: int, p_y: int) 
 	var l_cellPosition: int = jm_getCellPositionAtXY_2__hII(this, l_x, l_y)
 	if (jexc != 0):
 		return 0
-	return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+	return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 def BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(this: int) -> int:
 	return BasicGeographicMap__uget_geographicMapCellPositionFactory(this)
 def BasicGeographicMap__m_getGeographicMapCellPositionFactoryInterface_0(this: int) -> int:
@@ -298,7 +298,7 @@ def BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: int, p_cellT
 	return SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId)
 def BasicGeographicMap__m_getCellTypeAt_1__pO(this: int, p_cellPosition: int) -> int:
 	var l_cellPosition: int = p_cellPosition
-	return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+	return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 def BasicGeographicMap__m_getForegroundBasicColor_0(this: int) -> int:
 	return SimpleGeographicMap__m_getForegroundBasicColor_0(this)
 def BasicGeographicMap__m_getBackgroundBasicColor_0(this: int) -> int:

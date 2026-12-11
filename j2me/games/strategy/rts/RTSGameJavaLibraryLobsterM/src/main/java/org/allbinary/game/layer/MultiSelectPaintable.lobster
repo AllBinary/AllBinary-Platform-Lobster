@@ -40,7 +40,7 @@ def MultiSelectPaintable__new_0() -> int:
 	return this
 def MultiSelectPaintable__m_updateMeasurement_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+	SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
 	if (jexc != 0):
 		return 0
 	var l_font: int = jm_getFont_0(l_graphics)

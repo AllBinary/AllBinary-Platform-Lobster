@@ -24,7 +24,7 @@ def DemoCanvasProgressUtil__new_0() -> int:
 def DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas: int) -> int:
 	DemoCanvasProgressUtil__clinit()
 	var l_demoCanvas: int = p_demoCanvas
-	DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0)
+	DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -47,7 +47,7 @@ def DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_dem
 	jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas))
 	if (jexc != 0):
 		return 0
-	jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
+	jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
 	if (jexc != 0):
 		return 0
 	jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas))

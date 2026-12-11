@@ -92,7 +92,7 @@ def GroupFactory__m_init_2__pIA(this: int, p_groups: int, p_nameArray: int) -> i
 			l_name = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, l_TEAM), l_size))
 			if (jexc != 0):
 				break
-		jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+		jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
 		if (jexc != 0):
 			break
 		l_size = ji((l_size + 1))

@@ -70,7 +70,7 @@ def CompoundIndexedAnimation__m_paintXY_3__pOII(this: int, p_graphics: int, p_x:
 	var l_graphics: int = p_graphics
 	var l_x: int = p_x
 	var l_y: int = p_y
-	jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
+	jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -79,7 +79,7 @@ def CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: int, p_graphics: i
 	var l_x: int = p_x
 	var l_y: int = p_y
 	var l_z: int = p_z
-	jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
+	jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -137,7 +137,7 @@ def CompoundIndexedAnimation__m_set_1__pO(this: int, p_gl: int) -> int:
 				return l_index
 			if (not (jref_0() >= 0)):
 				break
-			jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+			jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

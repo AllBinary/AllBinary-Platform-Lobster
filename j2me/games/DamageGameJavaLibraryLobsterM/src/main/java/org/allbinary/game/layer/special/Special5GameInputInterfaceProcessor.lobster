@@ -26,7 +26,7 @@ def Special5GameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageable
 def Special5GameInputInterfaceProcessor__m_processEvent_2__pOO(this: int, p_allbinaryLayerManager: int, p_gameKeyEvent: int) -> int:
 	var l_allbinaryLayerManager: int = p_allbinaryLayerManager
 	var l_gameKeyEvent: int = p_gameKeyEvent
-	jm_special5_2__hOO(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
+	jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
 	if (jexc != 0):
 		return 0
 	return 0

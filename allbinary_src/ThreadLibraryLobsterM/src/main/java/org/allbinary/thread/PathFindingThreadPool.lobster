@@ -39,13 +39,13 @@ def PathFindingThreadPool__new_3(p_poolName: int, p_numThreads: int, p_priority:
 	return this
 def PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: int, p_task: int) -> int:
 	var l_task: int = p_task
-	ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+	ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
 	if (jexc != 0):
 		return 0
 	return 0
 def PathFindingThreadPool__m_runTask_1__pO(this: int, p_task: int) -> int:
 	var l_task: int = p_task
-	ThreadPool__m_runTask_1__hO(this, l_task)
+	ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
 	if (jexc != 0):
 		return 0
 	return 0

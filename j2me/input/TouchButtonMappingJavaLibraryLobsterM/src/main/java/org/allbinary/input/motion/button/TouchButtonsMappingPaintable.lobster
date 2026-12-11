@@ -125,7 +125,7 @@ def TouchButtonsMappingPaintable__m_paint_1__pO(this: int, p_graphics: int) -> i
 					jfirst_N70890 = false
 					if (not (l_rowIndex >= 0)):
 						break
-					jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+					jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
 					if (jexc != 0):
 						break
 			if (jexc != 0):

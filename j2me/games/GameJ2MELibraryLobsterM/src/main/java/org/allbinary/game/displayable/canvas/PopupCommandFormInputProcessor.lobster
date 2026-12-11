@@ -32,7 +32,7 @@ def PopupCommandFormInputProcessor__m_processInput_1__pI(this: int, p_key: int) 
 	return CommandFormInputProcessor__m_processInput_1__hI(this, l_key)
 def PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: int, p_motionGestureEvent: int) -> int:
 	var l_motionGestureEvent: int = p_motionGestureEvent
-	CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent)
+	CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
 	if (jexc != 0):
 		return 0
 	return 0

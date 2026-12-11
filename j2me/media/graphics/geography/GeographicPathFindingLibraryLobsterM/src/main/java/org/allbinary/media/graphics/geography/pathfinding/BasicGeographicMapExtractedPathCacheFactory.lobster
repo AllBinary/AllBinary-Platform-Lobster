@@ -48,7 +48,7 @@ def BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII(this: int, p_maxC
 				jfirst_N66590 = false
 				if (not (l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this))):
 					break
-				jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
+				jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
 				if (jexc != 0):
 					break
 		if (jexc != 0):
@@ -67,7 +67,7 @@ def BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(this: int, p_li
 	jm_clear_0(l_list)
 	if (jexc != 0):
 		return 0
-	jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list)
+	jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list)
 	if (jexc != 0):
 		return 0
 	return 0

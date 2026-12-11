@@ -48,10 +48,10 @@ def GameNotification__m_add_3__pSOO(this: int, p_string: int, p_seconds: int, p_
 		jm_add_1__hS(GameNotification__uget_stringList(this), l_string)
 		if (jexc != 0):
 			return 0
-		jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+		jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
 		if (jexc != 0):
 			return 0
-		jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+		jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
 		if (jexc != 0):
 			return 0
 	return 0

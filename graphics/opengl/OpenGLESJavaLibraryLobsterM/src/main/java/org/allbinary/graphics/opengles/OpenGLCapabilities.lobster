@@ -221,7 +221,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(this: int, p_gl: int) -> int:
 			break
 		if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))):
 			if jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this)):
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+				jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
 				if (jexc != 0):
 					break
 			else:
@@ -237,7 +237,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(this: int, p_gl: int) -> int:
 				PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
 				if (jexc != 0):
 					break
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+				jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
 				if (jexc != 0):
 					break
 		else:
@@ -250,7 +250,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(this: int, p_gl: int) -> int:
 			PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
 			if (jexc != 0):
 				break
-			jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+			jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
 			if (jexc != 0):
 				break
 		var l_maxTextureSizeArray: int = jr_newArray(1)
@@ -404,7 +404,7 @@ def OpenGLCapabilities__m_toString_0(this: int) -> int:
 		var l_tokenizer: int = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
 		if (jexc != 0):
 			break
-		var l_list: int = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+		var l_list: int = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
 		if (jexc != 0):
 			break
 		var l_size: int = jm_size_0(l_list)

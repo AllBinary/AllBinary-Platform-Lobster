@@ -20,7 +20,7 @@ def CircleFilledAnimation__init_3(this: int, p_width: int, p_height: int, p_basi
 	CircleFilledAnimation__initFields(this)
 	CircleFilledAnimation__uset_width(this, l_width)
 	CircleFilledAnimation__uset_height(this, l_height)
-	jm_setBasicColorP_1__hO(this, l_basicColor)
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -48,7 +48,7 @@ def CircleFilledAnimation__m_getBasicColorP_0(this: int) -> int:
 	return Animation__m_getBasicColorP_0(this)
 def CircleFilledAnimation__m_setBasicColorP_1__pO(this: int, p_basicColor: int) -> int:
 	var l_basicColor: int = p_basicColor
-	Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+	Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
 	if (jexc != 0):
 		return 0
 	return 0

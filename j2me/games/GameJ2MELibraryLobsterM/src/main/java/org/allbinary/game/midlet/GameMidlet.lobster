@@ -335,7 +335,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 		var l_gameCanvasRunnableInterface: int = l_allbinaryGameCanvasRunnableInterface
 		if (l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)):
 			if ((jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface) and (jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))):
-				jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+				jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
 				if (jexc != 0):
 					break
 			jm_unPauseAppBackground_1__hZ(this, 0)
@@ -346,7 +346,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			jm_close_0(l_menuListener)
 			if (jexc != 0):
 				break
-			jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+			jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
 			if (jexc != 0):
 				break
 			jm_unPauseAppBackground_1__hZ(this, 0)
@@ -357,7 +357,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 				jm_exitProgress_1__hZ(this, 1)
 				if (jexc != 0):
 					break
-			jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+			jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
 			if (jexc != 0):
 				break
 		elif (l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory)):
@@ -397,8 +397,8 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			var l_lockableFeature: int = jm_get_1__hI(l_list, 0)
 			if (jexc != 0):
 				break
-			if ((jm_size_0(l_list) > 0) and jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)))):
-				jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+			if ((jm_size_0(l_list) > 0) and jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)))):
+				jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
 				if (jexc != 0):
 					break
 			else:
@@ -433,7 +433,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			jm_pauseAppBackground_1__hZ(this, 0)
 			if (jexc != 0):
 				break
-			jm_setDisplay_1__hO(this, l_displayable)
+			jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
 			if (jexc != 0):
 				break
 		elif (l_command == jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory)):
@@ -444,7 +444,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			jm_open_0(l_menuListener_d2)
 			if (jexc != 0):
 				break
-			jm_setDisplay_1__hO(this, l_displayable)
+			jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
 			if (jexc != 0):
 				break
 		elif (l_command == jgetf_START_TRACE(l_gameCommandsFactory)):
@@ -478,7 +478,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 		elif (l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)):
 			var l_tempDisplayable: int = l_displayable
 			if jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm):
-				jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+				jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
 				if (jexc != 0):
 					break
 		elif (l_command == GameInputMappingInstructionsCanvas__sget_DISPLAY()):
@@ -491,11 +491,11 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			jm_commandAction_2__hUO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(this))
 			if (jexc != 0):
 				break
-		elif jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)):
+		elif jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command)):
 			var l_tempDisplayable_d2: int = l_displayable
 			if jisa(jclass(l_tempDisplayable_d2), jcid_HighScoresCanvas):
 				var l_highScoresCanvas: int = l_tempDisplayable_d2
-				jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+				jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
 				if (jexc != 0):
 					break
 		elif (l_command == jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())):
@@ -547,7 +547,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			var l_inGameOptionsForm: int = jm_get_0(l_inGameOptionsFormFactory)
 			if (jexc != 0):
 				break
-			jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+			jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
 			if (jexc != 0):
 				break
 			jm_commandAction_2__hUO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm)
@@ -557,7 +557,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 			var l_inGameOptionsForm_d1: int = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
 			if (jexc != 0):
 				break
-			jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm_d1)
+			jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm_d1)
 			if (jexc != 0):
 				break
 		elif (l_command == jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory)):
@@ -634,7 +634,7 @@ def GameMidlet__m_commandAction_2__pOO(this: int, p_command: int, p_displayable:
 				var l_layerManager_d1: int = jm_createGameLayerManager_0(this)
 				if (jexc != 0):
 					break
-				jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager_d1), jm_getForegroundBasicColor_0(l_layerManager_d1)))
+				jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager_d1), jm_getForegroundBasicColor_0(l_layerManager_d1)))
 				if (jexc != 0):
 					break
 			else:
@@ -909,11 +909,11 @@ def GameMidlet__m_getCurrentStateHashtable_0(this: int) -> int:
 		if (jexc != 0):
 			return 0
 		var l_key: int = 0
-		while jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)):
-			l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)
+		while jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)):
+			l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)
 			if (jexc != 0):
 				break
-			jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+			jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
 			if (jexc != 0):
 				break
 		if (jexc != 0):

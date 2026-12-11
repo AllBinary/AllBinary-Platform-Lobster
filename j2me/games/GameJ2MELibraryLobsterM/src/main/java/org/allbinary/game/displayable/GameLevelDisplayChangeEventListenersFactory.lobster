@@ -39,10 +39,10 @@ def GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() -> int:
 	return GameLevelDisplayChangeEventListenersFactory__sget_instance()
 def GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this: int, p_displayChangeEventListener: int) -> int:
 	var l_displayChangeEventListener: int = p_displayChangeEventListener
-	jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
+	jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
 	if (jexc != 0):
 		return 0
-	jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+	jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -64,7 +64,7 @@ def GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: int) -> int:
 			l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index)
 			if (jexc != 0):
 				break
-			jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+			jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

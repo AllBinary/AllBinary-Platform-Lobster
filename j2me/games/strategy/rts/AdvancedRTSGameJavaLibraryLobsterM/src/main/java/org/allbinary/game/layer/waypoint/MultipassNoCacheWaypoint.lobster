@@ -31,7 +31,7 @@ def MultipassNoCacheWaypoint__new_2(p_ownerLayer: int, p_sound: int) -> int:
 	return this
 def MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this: int, p_allBinaryGameLayerManager: int) -> int:
 	var l_allBinaryGameLayerManager: int = p_allBinaryGameLayerManager
-	WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+	WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
 	if (jexc != 0):
 		return 0
 	return 0
@@ -40,7 +40,7 @@ def MultipassNoCacheWaypoint__m_releaseCachedPaths_0(this: int) -> int:
 def MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO(this: int, p_geographicMapCellPosition: int) -> int:
 	var l_geographicMapCellPosition: int = p_geographicMapCellPosition
 	var l_startGeographicMapCellPosition: int = l_geographicMapCellPosition
-	var l_endGeographicMapCellPosition: int = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+	var l_endGeographicMapCellPosition: int = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
 	if (jexc != 0):
 		return 0
 	if (l_endGeographicMapCellPosition == 0):
@@ -93,7 +93,7 @@ def MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this: int, p_geographicMapC
 		var l_geographicMapInterface: int = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
 		if (jexc != 0):
 			break
-		var l_list: int = jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
+		var l_list: int = jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
 		if (jexc != 0):
 			break
 		if ((l_list != 0) and (l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))):
@@ -121,7 +121,7 @@ def MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: int,
 	var l_endList: int = jm_getEndGeographicMapCellPositionList_0(MultipassNoCacheWaypoint__uget_ownerLayer(this))
 	if (jexc != 0):
 		return 0
-	var l_endGeographicMapCellPosition: int = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+	var l_endGeographicMapCellPosition: int = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList)
 	if (jexc != 0):
 		return 0
 	if (l_startGeographicMapCellPosition == l_endGeographicMapCellPosition):
@@ -172,14 +172,14 @@ def MultipassNoCacheWaypoint__m_visit_1__pO(this: int, p_unitLayer: int) -> int:
 			if (jexc != 0):
 				break
 			if jt(jm_isDestroyed_0(l_rtsLayer)):
-				jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+				jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
 				if (jexc != 0):
 					break
 			else:
 				jm_handleCost_1__hO(l_unitLayer, MultipassNoCacheWaypoint__uget_ownerLayer(this))
 				if (jexc != 0):
 					break
-				jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+				jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
 				if (jexc != 0):
 					break
 				break

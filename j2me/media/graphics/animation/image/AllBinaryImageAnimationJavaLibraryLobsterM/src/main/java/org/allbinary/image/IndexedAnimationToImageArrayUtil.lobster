@@ -44,7 +44,7 @@ def IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: int, p_heig
 			jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
 			if (jexc != 0):
 				break
-			jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+			jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
 			if (jexc != 0):
 				break
 	if (jexc != 0):

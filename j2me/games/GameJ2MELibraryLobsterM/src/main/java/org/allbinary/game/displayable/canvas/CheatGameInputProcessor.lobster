@@ -63,7 +63,7 @@ def CheatGameInputProcessor__m_update_0(this: int) -> int:
 				var l_anyType: int = jr_aget(jgetf_objectArray(l_list), l_index)
 				if (jexc != 0):
 					break
-				var l_key: int = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+				var l_key: int = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
 				if (jexc != 0):
 					break
 				if (l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))):

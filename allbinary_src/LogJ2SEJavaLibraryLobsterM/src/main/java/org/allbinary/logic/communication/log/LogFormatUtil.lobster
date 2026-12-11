@@ -82,7 +82,7 @@ def LogFormatUtil__m_get_4__pSSSO(this: int, p_className: int, p_functionName: i
 	var l_stringBuffer: int = jm_getF_2__hSS(this, l_className, l_functionName)
 	if (jexc != 0):
 		return 0
-	jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)))
+	jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
 	if (jexc != 0):
 		return 0
 	jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
@@ -156,7 +156,7 @@ def LogFormatUtil__m_getO_1__pO(this: int, p_exception: int) -> int:
 		if (jexc != 0):
 			return 0
 		if (l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))):
-			jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+			jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
 			if (jexc != 0):
 				return 0
 		else:

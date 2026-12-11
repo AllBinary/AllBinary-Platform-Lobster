@@ -111,7 +111,7 @@ def PopupMenuInputProcessor__m_processMotionInputs_0(this: int) -> int:
 		var l_motionGestureEvent: int = jr_aget(jgetf_objectArray(PopupMenuInputProcessor__uget_motionGestureEventList(this)), l_lastIndex)
 		if (jexc != 0):
 			return 0
-		jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+		jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
 		if (jexc != 0):
 			return 0
 	jm_clear_0(PopupMenuInputProcessor__uget_motionGestureEventList(this))

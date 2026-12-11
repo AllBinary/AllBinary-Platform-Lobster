@@ -63,11 +63,11 @@ def BasicColorUtil__m_getARGB_4__pIIII(this: int, p_alphaValue: int, p_r: int, p
 	var l_r: int = p_r
 	var l_g: int = p_g
 	var l_b: int = p_b
-	return ji((ji((ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this)) + ((jishl(l_r, 16)) & 16711680))) + ((jishl(l_g, 8)) & 65280))) + (l_b & 255)))
+	return ji((ji((ji(((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + (((jishl(l_r, 16)) & 16711680)))) + (((jishl(l_g, 8)) & 65280)))) + ((l_b & 255))))
 def BasicColorUtil__m_get_2__pII(this: int, p_alphaValue: int, p_color: int) -> int:
 	var l_alphaValue: int = p_alphaValue
 	var l_color: int = p_color
-	return ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this)) + l_color))
+	return ji(((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + l_color))
 def BasicColorUtil__m_invert_1__pI(this: int, p_color: int) -> int:
 	var l_color: int = p_color
 	return ((ji((16777215 - l_color))) | BasicColorUtil__uget_ALPHA(this))

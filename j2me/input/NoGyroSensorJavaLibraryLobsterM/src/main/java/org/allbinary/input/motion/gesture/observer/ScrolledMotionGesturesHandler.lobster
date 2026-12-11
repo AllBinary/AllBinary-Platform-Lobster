@@ -38,7 +38,7 @@ def ScrolledMotionGesturesHandler__m_process_2__pOO(this: int, p_eventObject: in
 	var l_eventObject: int = p_eventObject
 	var l_eventListenerInterface: int = p_eventListenerInterface
 	var l_baseMotionGestureEventListener: int = l_eventListenerInterface
-	jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+	jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
 	if (jexc != 0):
 		return 0
 	return 0

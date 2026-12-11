@@ -71,7 +71,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: int, p_gl: int, p_filenam
 				jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
 				if (jexc != 0):
 					break
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
 				if (jexc != 0):
 					break
 			elif jt(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512)):
@@ -82,7 +82,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: int, p_gl: int, p_filenam
 				jm_setName_1__hS(l_image_d1, jgetf_FONT_ATLAS(l_canvasStrings))
 				if (jexc != 0):
 					break
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1))
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1))
 				if (jexc != 0):
 					break
 			else:
@@ -93,7 +93,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: int, p_gl: int, p_filenam
 				jm_setName_1__hS(l_image_d2, jgetf_FONT_ATLAS(l_canvasStrings))
 				if (jexc != 0):
 					break
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2))
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2))
 				if (jexc != 0):
 					break
 			return TrueTypeFontUtil__uget_fontImage(this)

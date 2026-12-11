@@ -47,7 +47,7 @@ def ByteUtil__m_xor_2__pAI(this: int, p_array: int, p_mask: int) -> int:
 		l_currentByte = jr_aget(l_array, l_index)
 		if (jexc != 0):
 			break
-		jr_aset(l_bytes, l_index, jr_i8((l_currentByte ^ l_mask)))
+		jr_aset(l_bytes, l_index, jr_i8(((l_currentByte ^ l_mask))))
 		if (jexc != 0):
 			break
 		l_index = ji((l_index + 1))

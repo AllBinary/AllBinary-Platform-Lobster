@@ -83,7 +83,7 @@ def ImageCacheBase__new_0() -> int:
 	return this
 def ImageCacheBase__m_getImage_1__pO(this: int, p_resourceId: int) -> int:
 	var l_resourceId: int = p_resourceId
-	var l_imageCanBeNull: int = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+	var l_imageCanBeNull: int = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
 	if (jexc != 0):
 		return 0
 	if (l_imageCanBeNull == 0):
@@ -164,7 +164,7 @@ def ImageCacheBase__m_createImage_3__pSII(this: int, p_caller: int, p_width: int
 def ImageCacheBase__m_createImageFromInputStream_2__pOO(this: int, p_key: int, p_inputStream: int) -> int:
 	var l_key: int = p_key
 	var l_inputStream: int = p_inputStream
-	return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+	return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
 def ImageCacheBase__m_toString_0(this: int) -> int:
 	var l_stringBuffer: int = StringMaker__new_0()
 	if (jexc != 0):

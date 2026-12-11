@@ -36,7 +36,7 @@ def PaintableComposite__m_paint_1__pO(this: int, p_graphics: int) -> int:
 			jfirst_N66519 = false
 			if (not (l_index >= 0)):
 				break
-			jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+			jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
 			if (jexc != 0):
 				break
 	if (jexc != 0):
@@ -53,7 +53,7 @@ def PaintableComposite__m_paintThreed_1__pO(this: int, p_graphics: int) -> int:
 			jfirst_N66722 = false
 			if (not (l_index >= 0)):
 				break
-			jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+			jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
 			if (jexc != 0):
 				break
 	if (jexc != 0):

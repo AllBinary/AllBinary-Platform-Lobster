@@ -40,7 +40,7 @@ def AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this: int, p_graphics: 
 	var l_graphics: int = p_graphics
 	var l_x: int = p_x
 	var l_y: int = p_y
-	RightToLeftImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedRightToLeftImageAnimation__uget_dx(this))), ji((l_y + AdjustedRightToLeftImageAnimation__uget_dy(this))))
+	RightToLeftImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedRightToLeftImageAnimation__uget_dx(this))), ji((l_y + AdjustedRightToLeftImageAnimation__uget_dy(this))))
 	if (jexc != 0):
 		return 0
 	return 0

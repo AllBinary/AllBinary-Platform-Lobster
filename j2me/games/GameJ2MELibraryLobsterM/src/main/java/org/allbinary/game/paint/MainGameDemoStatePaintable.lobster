@@ -29,10 +29,10 @@ def MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface: int, p_menu
 	return this
 def MainGameDemoStatePaintable__m_paint_1__pO(this: int, p_graphics: int) -> int:
 	var l_graphics: int = p_graphics
-	jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
+	jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
 	if (jexc != 0):
 		return 0
-	jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
+	jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
 	if (jexc != 0):
 		return 0
 	return 0
