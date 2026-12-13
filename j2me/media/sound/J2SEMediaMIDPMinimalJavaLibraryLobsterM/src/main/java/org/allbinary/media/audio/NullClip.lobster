@@ -83,7 +83,7 @@ def NullClip__m_getMicrosecondPosition_0(this: int) -> int:
 def NullClip__m_getLevel_0(this: int) -> int:
 	return jd(0.0)
 def NullClip__m_getLineInfo_0(this: int) -> int:
-	return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+	return Info__new_2(Object__m_getClass_0(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
 def NullClip__m_open_0(this: int) -> int:
 	return 0
 def NullClip__m_close_0(this: int) -> int:

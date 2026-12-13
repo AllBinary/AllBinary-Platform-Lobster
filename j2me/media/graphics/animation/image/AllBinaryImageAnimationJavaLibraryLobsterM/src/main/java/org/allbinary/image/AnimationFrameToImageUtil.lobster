@@ -37,7 +37,7 @@ def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: int, p_width
 	var l_width: int = p_width
 	var l_height: int = p_height
 	var l_animationInterface: int = p_animationInterface
-	var l_image: int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)))
+	var l_image: int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)))
 	if (jexc != 0):
 		return 0
 	var l_graphics: int = jm_getGraphics_0(l_image)
@@ -59,7 +59,7 @@ def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: int, p_width: int, 
 	var l_width: int = p_width
 	var l_height: int = p_height
 	var l_animationInterface: int = p_animationInterface
-	var l_image: int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height)
+	var l_image: int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), l_width, l_height)
 	if (jexc != 0):
 		return 0
 	var l_graphics: int = jm_getGraphics_0(l_image)

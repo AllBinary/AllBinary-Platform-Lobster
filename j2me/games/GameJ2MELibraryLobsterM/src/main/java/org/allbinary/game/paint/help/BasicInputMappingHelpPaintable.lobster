@@ -51,11 +51,11 @@ def BasicInputMappingHelpPaintable__m_update_2__pOO(this: int, p_selectedGameKey
 	var l_list: int = 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N69665: bool = true
+		var jfirst_N69264: bool = true
 		while true:
-			if (not jfirst_N69665):
+			if (not jfirst_N69264):
 				l_index = ji((l_index + 1))
-			jfirst_N69665 = false
+			jfirst_N69264 = false
 			if (not (l_index < l_size)):
 				break
 			l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -94,11 +94,11 @@ def BasicInputMappingHelpPaintable__m_get_1__pO(this: int, p_keyList: int) -> in
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N70340: bool = true
+		var jfirst_N69939: bool = true
 		while true:
-			if (not jfirst_N70340):
+			if (not jfirst_N69939):
 				l_index = ji((l_index + 1))
-			jfirst_N70340 = false
+			jfirst_N69939 = false
 			if (not (l_index < l_size)):
 				break
 			l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)

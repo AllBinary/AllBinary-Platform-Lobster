@@ -53,7 +53,7 @@ def BasicArrayList__m_addAt_2__pIO(this: int, p_index: int, p_element: int) -> i
 		jm_appendint_1__hI(l_stringBuffer, l_index)
 		if (jexc != 0):
 			return 0
-		jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+		jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
 		if (jexc != 0):
 			return 0
 		jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
@@ -94,7 +94,7 @@ def BasicArrayList__m_removeAt_1__pI(this: int, p_index: int) -> int:
 		jm_appendint_1__hI(l_stringBuffer, l_index)
 		if (jexc != 0):
 			return 0
-		jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+		jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
 		if (jexc != 0):
 			return 0
 		jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
@@ -120,11 +120,11 @@ def BasicArrayList__m_remove_1__pO(this: int, p_anyType: int) -> int:
 	if (l_anyType == 0):
 		if true:
 			var l_index: int = 0
-			var jfirst_N69308: bool = true
+			var jfirst_N68532: bool = true
 			while true:
-				if (not jfirst_N69308):
+				if (not jfirst_N68532):
 					l_index = ji((l_index + 1))
-				jfirst_N69308 = false
+				jfirst_N68532 = false
 				if (not (l_index < BasicArrayList__uget_currentIndex(this))):
 					break
 				if (jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0):
@@ -142,11 +142,11 @@ def BasicArrayList__m_remove_1__pO(this: int, p_anyType: int) -> int:
 	else:
 		if true:
 			var l_index_d1: int = 0
-			var jfirst_N68906: bool = true
+			var jfirst_N68130: bool = true
 			while true:
-				if (not jfirst_N68906):
+				if (not jfirst_N68130):
 					l_index_d1 = ji((l_index_d1 + 1))
-				jfirst_N68906 = false
+				jfirst_N68130 = false
 				if (not (l_index_d1 < BasicArrayList__uget_currentIndex(this))):
 					break
 				if ((l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index_d1)) or jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index_d1)))):
@@ -170,11 +170,11 @@ def BasicArrayList__m_removeAll2_1__pO(this: int, p_list: int) -> int:
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N69795: bool = true
+		var jfirst_N69019: bool = true
 		while true:
-			if (not jfirst_N69795):
+			if (not jfirst_N69019):
 				l_index = ji((l_index + 1))
-			jfirst_N69795 = false
+			jfirst_N69019 = false
 			if (not (l_index < l_size)):
 				break
 			if jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))):
@@ -192,11 +192,11 @@ def BasicArrayList__m_addAll2_1__pO(this: int, p_list: int) -> int:
 	var l_listSize: int = jgetf_currentIndex(l_list)
 	if true:
 		var l_index: int = 0
-		var jfirst_N70110: bool = true
+		var jfirst_N69334: bool = true
 		while true:
-			if (not jfirst_N70110):
+			if (not jfirst_N69334):
 				l_index = ji((l_index + 1))
-			jfirst_N70110 = false
+			jfirst_N69334 = false
 			if (not (l_index < l_listSize)):
 				break
 			jr_aset(BasicArrayList__uget_objectArray(this), ji((BasicArrayList__uset_currentIndex(this, ji((BasicArrayList__uget_currentIndex(this) + 1))) - 1)), jr_aget(jgetf_objectArray(l_list), l_index))
@@ -245,11 +245,11 @@ def BasicArrayList__m_indexOf_1__pO(this: int, p_anyType: int) -> int:
 	if (l_anyType == 0):
 		if true:
 			var l_i: int = 0
-			var jfirst_N71421: bool = true
+			var jfirst_N70645: bool = true
 			while true:
-				if (not jfirst_N71421):
+				if (not jfirst_N70645):
 					l_i = ji((l_i + 1))
-				jfirst_N71421 = false
+				jfirst_N70645 = false
 				if (not (l_i < BasicArrayList__uget_currentIndex(this))):
 					break
 				if (jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0):
@@ -259,11 +259,11 @@ def BasicArrayList__m_indexOf_1__pO(this: int, p_anyType: int) -> int:
 	else:
 		if true:
 			var l_i_d1: int = 0
-			var jfirst_N71272: bool = true
+			var jfirst_N70496: bool = true
 			while true:
-				if (not jfirst_N71272):
+				if (not jfirst_N70496):
 					l_i_d1 = ji((l_i_d1 + 1))
-				jfirst_N71272 = false
+				jfirst_N70496 = false
 				if (not (l_i_d1 < BasicArrayList__uget_currentIndex(this))):
 					break
 				if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i_d1))):
@@ -276,11 +276,11 @@ def BasicArrayList__m_lastIndexOf_1__pO(this: int, p_anyType: int) -> int:
 	if (l_anyType == 0):
 		if true:
 			var l_i: int = ji((BasicArrayList__uget_currentIndex(this) - 1))
-			var jfirst_N71814: bool = true
+			var jfirst_N71038: bool = true
 			while true:
-				if (not jfirst_N71814):
+				if (not jfirst_N71038):
 					l_i = ji((l_i - 1))
-				jfirst_N71814 = false
+				jfirst_N71038 = false
 				if (not (l_i >= 0)):
 					break
 				if (jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0):
@@ -290,11 +290,11 @@ def BasicArrayList__m_lastIndexOf_1__pO(this: int, p_anyType: int) -> int:
 	else:
 		if true:
 			var l_i_d1: int = ji((BasicArrayList__uget_currentIndex(this) - 1))
-			var jfirst_N71656: bool = true
+			var jfirst_N70880: bool = true
 			while true:
-				if (not jfirst_N71656):
+				if (not jfirst_N70880):
 					l_i_d1 = ji((l_i_d1 - 1))
-				jfirst_N71656 = false
+				jfirst_N70880 = false
 				if (not (l_i_d1 >= 0)):
 					break
 				if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i_d1))):
@@ -314,7 +314,7 @@ def BasicArrayList__m_get_1__pI(this: int, p_index: int) -> int:
 		jm_appendint_1__hI(l_stringBuffer, l_index)
 		if (jexc != 0):
 			return 0
-		jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+		jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
 		if (jexc != 0):
 			return 0
 		jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
@@ -337,7 +337,7 @@ def BasicArrayList__m_set_2__pIO(this: int, p_index: int, p_element: int) -> int
 		jm_appendint_1__hI(l_stringBuffer, l_index)
 		if (jexc != 0):
 			return 0
-		jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+		jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
 		if (jexc != 0):
 			return 0
 		jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
@@ -356,11 +356,11 @@ def BasicArrayList__m_set_2__pIO(this: int, p_index: int, p_element: int) -> int
 def BasicArrayList__m_clear_0(this: int) -> int:
 	if true:
 		var l_i: int = 0
-		var jfirst_N72856: bool = true
+		var jfirst_N72080: bool = true
 		while true:
-			if (not jfirst_N72856):
+			if (not jfirst_N72080):
 				l_i = ji((l_i + 1))
-			jfirst_N72856 = false
+			jfirst_N72080 = false
 			if (not (l_i < BasicArrayList__uget_currentIndex(this))):
 				break
 			jr_aset(BasicArrayList__uget_objectArray(this), l_i, 0)
@@ -382,7 +382,7 @@ def BasicArrayList__m_toArray_0(this: int) -> int:
 def BasicArrayList__m_toArrayType_1__pA(this: int, p_objectArray: int) -> int:
 	var l_objectArray: int = p_objectArray
 	if (jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)):
-		return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray))
+		return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), Object__m_getClass_0(l_objectArray))
 	jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this))
 	if (jexc != 0):
 		return 0
@@ -401,11 +401,11 @@ def BasicArrayList__m_clone_0(this: int) -> int:
 	var l_anyType: int = 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N73795: bool = true
+		var jfirst_N73019: bool = true
 		while true:
-			if (not jfirst_N73795):
+			if (not jfirst_N73019):
 				l_index = ji((l_index + 1))
-			jfirst_N73795 = false
+			jfirst_N73019 = false
 			if (not (l_index < l_size)):
 				break
 			l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index)
@@ -426,11 +426,11 @@ def BasicArrayList__m_toString_0(this: int) -> int:
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N74097: bool = true
+		var jfirst_N73321: bool = true
 		while true:
-			if (not jfirst_N74097):
+			if (not jfirst_N73321):
 				l_index = ji((l_index + 1))
-			jfirst_N74097 = false
+			jfirst_N73321 = false
 			if (not (l_index < BasicArrayList__uget_currentIndex(this))):
 				break
 			jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(BasicArrayList__uget_objectArray(this), l_index)))

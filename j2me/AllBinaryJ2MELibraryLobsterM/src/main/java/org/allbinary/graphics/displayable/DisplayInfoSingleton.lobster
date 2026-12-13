@@ -126,11 +126,11 @@ def DisplayInfoSingleton__init_0(this: int) -> int:
 	var l_size: int = jr_alen(DisplayInfoSingleton__uget_last(this))
 	if true:
 		var l_index: int = 0
-		var jfirst_N78942: bool = true
+		var jfirst_N73227: bool = true
 		while true:
-			if (not jfirst_N78942):
+			if (not jfirst_N73227):
 				l_index = ji((l_index + 1))
-			jfirst_N78942 = false
+			jfirst_N73227 = false
 			if (not (l_index < l_size)):
 				break
 			jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)

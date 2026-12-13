@@ -34,7 +34,7 @@ def DestroyableBaseBehavior__s_getInstance_0() -> int:
 	DestroyableBaseBehavior__clinit()
 	return DestroyableBaseBehavior__sget_instance()
 def DestroyableBaseBehavior__m_getName_0(this: int) -> int:
-	return jr_classNameOf(this)
+	return jm_getName_0(Object__m_getClass_0(this))
 def DestroyableBaseBehavior__m_isDestroyed_0(this: int) -> int:
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
 	if (jexc != 0):

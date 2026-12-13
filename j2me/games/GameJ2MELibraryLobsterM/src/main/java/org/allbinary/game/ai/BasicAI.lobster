@@ -81,7 +81,7 @@ def BasicAI__m_getOwnerLayerInterface_0(this: int) -> int:
 def BasicAI__m_getGameInput_0(this: int) -> int:
 	return BasicAI__uget_gameInput(this)
 def BasicAI__m_getName_0(this: int) -> int:
-	return jr_classNameOf(this)
+	return jm_getName_0(Object__m_getClass_0(this))
 def BasicAI__m_toString_0(this: int) -> int:
 	var l_stringBuffer: int = StringMaker__new_0()
 	if (jexc != 0):

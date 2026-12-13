@@ -66,8 +66,8 @@ def LogUtil__m_putF_3__pSOS(this: int, p_specialMessage: int, p_anyType: int, p_
 	var l_className: int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
 	if (jexc != 0):
 		return 0
-	if (jr_classNameOf(l_anyType) != 0):
-		l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+	if (jm_getName_0(Object__m_getClass_0(l_anyType)) != 0):
+		l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
 		if (jexc != 0):
 			return 0
 	var l_message: int = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
@@ -102,14 +102,14 @@ def LogUtil__m_put_4__pSOSO(this: int, p_specialMessage: int, p_anyType: int, p_
 	var l_className: int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
 	if (jexc != 0):
 		return 0
-	if (jr_classNameOf(l_anyType) != 0):
+	if (jm_getName_0(Object__m_getClass_0(l_anyType)) != 0):
 		var l_hashCodeValue: int = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
 		if (jexc != 0):
 			return 0
 		var l_hexString: int = Integer__s_toHexString_1__hI(l_hashCodeValue)
 		if (jexc != 0):
 			return 0
-		l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+		l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
 		if (jexc != 0):
 			return 0
 	var l_message: int = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)

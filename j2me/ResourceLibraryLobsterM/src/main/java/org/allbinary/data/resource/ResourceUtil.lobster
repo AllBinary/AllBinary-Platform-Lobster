@@ -56,7 +56,7 @@ def ResourceUtil__m_setLoadingPaths_2__pSS(this: int, p_path: int, p_ext: int) -
 	return 0
 def ResourceUtil__m_setClassLoader_1__pO(this: int, p_classLoader: int) -> int:
 	var l_classLoader: int = p_classLoader
-	jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_str("setClassLoader"))
+	jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jm_getName_0(Object__m_getClass_0(l_classLoader)))), this, jr_str("setClassLoader"))
 	if (jexc != 0):
 		return 0
 	ResourceUtil__sset_classLoader(l_classLoader)
@@ -87,7 +87,7 @@ def ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: int, p_resource: int
 	var l_resourcePath: int = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)))
 	if (jexc != 0):
 		return 0
-	var l_inputStream: int = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+	var l_inputStream: int = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
 	if (jexc != 0):
 		return 0
 	if (l_inputStream != 0):

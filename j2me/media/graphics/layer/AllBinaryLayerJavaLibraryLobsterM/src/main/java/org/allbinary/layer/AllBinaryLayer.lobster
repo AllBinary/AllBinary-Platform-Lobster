@@ -43,7 +43,7 @@ def AllBinaryLayer__init_3(this: int, p_name: int, p_rectangle: int, p_viewPosit
 		return 0
 	AllBinaryLayer__initFields(this)
 	var l_localName: int = 0
-	l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+	l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
 	if (jexc != 0):
 		return 0
 	AllBinaryLayer__uset_name(this, l_localName)

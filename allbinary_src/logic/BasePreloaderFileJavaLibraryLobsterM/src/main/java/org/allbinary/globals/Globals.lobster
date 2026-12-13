@@ -68,7 +68,7 @@ def Globals__m_init_2__pOS(this: int, p_classLoader: int, p_pathString: int) -> 
 	jm_append_1__hS(l_stringBuffer, jr_str(" ClassLoader: "))
 	if (jexc != 0):
 		return 0
-	jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+	jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_classLoader)))
 	if (jexc != 0):
 		return 0
 	jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))

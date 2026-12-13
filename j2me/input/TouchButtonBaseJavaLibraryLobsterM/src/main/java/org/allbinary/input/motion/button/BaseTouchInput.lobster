@@ -32,5 +32,5 @@ def BaseTouchInput__new_0() -> int:
 def BaseTouchInput__m_getList_0(this: int) -> int:
 	return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this))
 def BaseTouchInput__m_toString_0(this: int) -> int:
-	return jr_classNameOf(this)
+	return jm_getName_0(Object__m_getClass_0(this))
 

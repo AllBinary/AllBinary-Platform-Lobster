@@ -511,11 +511,11 @@ def AllBinaryGameCanvas__m_updateMenu2_0(this: int) -> int:
 	var l_size: int = jr_alen(l_items)
 	if true:
 		var l_index: int = 0
-		var jfirst_N112445: bool = true
+		var jfirst_N113055: bool = true
 		while true:
-			if (not jfirst_N112445):
+			if (not jfirst_N113055):
 				l_index = ji((l_index + 1))
-			jfirst_N112445 = false
+			jfirst_N113055 = false
 			if (not (l_index < l_size)):
 				break
 			jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
@@ -1111,11 +1111,11 @@ def AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: int) -> int:
 		return 0
 	if true:
 		var l_index: int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-		var jfirst_N121286: bool = true
+		var jfirst_N121896: bool = true
 		while true:
-			if (not jfirst_N121286):
+			if (not jfirst_N121896):
 				l_index = ji((l_index - 1))
-			jfirst_N121286 = false
+			jfirst_N121896 = false
 			if (not (l_index >= 0)):
 				break
 			var l_playerGameInput: int = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1296,11 +1296,11 @@ def AllBinaryGameCanvas__m_buildGame2_0(this: int) -> int:
 	var l_playerGameInput: int = 0
 	if true:
 		var l_index: int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-		var jfirst_N123882: bool = true
+		var jfirst_N124492: bool = true
 		while true:
-			if (not jfirst_N123882):
+			if (not jfirst_N124492):
 				l_index = ji((l_index - 1))
-			jfirst_N123882 = false
+			jfirst_N124492 = false
 			if (not (l_index >= 0)):
 				break
 			l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1855,11 +1855,11 @@ def AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: int) -> int:
 	var l_playerGameInput: int = 0
 	if true:
 		var l_index: int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-		var jfirst_N133281: bool = true
+		var jfirst_N133891: bool = true
 		while true:
-			if (not jfirst_N133281):
+			if (not jfirst_N133891):
 				l_index = ji((l_index - 1))
-			jfirst_N133281 = false
+			jfirst_N133891 = false
 			if (not (l_index >= 0)):
 				break
 			l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)

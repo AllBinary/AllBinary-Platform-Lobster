@@ -46,7 +46,7 @@ def Log__m_toString_0(this: int) -> int:
 	var l_className: int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
 	if (jexc != 0):
 		return 0
-	var l_clazz: int = jr_classNameOf(Log__uget_anyType(this))
+	var l_clazz: int = Object__m_getClass_0(Log__uget_anyType(this))
 	if (jexc != 0):
 		return 0
 	if (jm_getName_0(l_clazz) != 0):

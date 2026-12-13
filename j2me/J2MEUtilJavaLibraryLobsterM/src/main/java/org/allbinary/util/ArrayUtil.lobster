@@ -40,7 +40,7 @@ def ArrayUtil__s_getInstance_0() -> int:
 def ArrayUtil__m_copyOf_2__pAI(this: int, p_original: int, p_newLength: int) -> int:
 	var l_original: int = p_original
 	var l_newLength: int = p_newLength
-	return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+	return jm_copyOfType_3__hAIU(this, l_original, l_newLength, Object__m_getClass_0(l_original))
 def ArrayUtil__m_copyOfType_3__pAIO(this: int, p_original: int, p_newLength: int, p_newType: int) -> int:
 	var l_original: int = p_original
 	var l_newLength: int = p_newLength
@@ -139,11 +139,11 @@ def ArrayUtil__m_reverse_1__pA(this: int, p_intArray: int) -> int:
 	var l_size: int = jidiv(l_length, 2)
 	if true:
 		var l_index: int = 0
-		var jfirst_N70021: bool = true
+		var jfirst_N69027: bool = true
 		while true:
-			if (not jfirst_N70021):
+			if (not jfirst_N69027):
 				l_index = ji((l_index + 1))
-			jfirst_N70021 = false
+			jfirst_N69027 = false
 			if (not (l_index <= l_size)):
 				break
 			l_temp = jr_aget(l_intArray, l_index)
@@ -168,20 +168,20 @@ def ArrayUtil__m_flip_3__pAII(this: int, p_intArray: int, p_width: int, p_height
 	var l_rowIndex: int = 0
 	if true:
 		var l_y: int = 0
-		var jfirst_N70424: bool = true
+		var jfirst_N69430: bool = true
 		while true:
-			if (not jfirst_N70424):
+			if (not jfirst_N69430):
 				l_y = ji((l_y + 1))
-			jfirst_N70424 = false
+			jfirst_N69430 = false
 			if (not (l_y <= jidiv(l_length, 2))):
 				break
 			if true:
 				var l_x: int = 0
-				var jfirst_N70432: bool = true
+				var jfirst_N69438: bool = true
 				while true:
-					if (not jfirst_N70432):
+					if (not jfirst_N69438):
 						l_x = ji((l_x + 1))
-					jfirst_N70432 = false
+					jfirst_N69438 = false
 					if (not (l_x < l_width)):
 						break
 					l_rowIndex = (ji(((ji((l_length - l_y))) * l_width)))
@@ -214,11 +214,11 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: int, p_twoDimensiona
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N71144: bool = true
+		var jfirst_N70150: bool = true
 		while true:
-			if (not jfirst_N71144):
+			if (not jfirst_N70150):
 				l_index = ji((l_index + 1))
-			jfirst_N71144 = false
+			jfirst_N70150 = false
 			if (not (l_index < l_endIndex)):
 				break
 			jm_append_1__hS(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps))
@@ -226,11 +226,11 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: int, p_twoDimensiona
 				break
 			if true:
 				var l_index2: int = 0
-				var jfirst_N71191: bool = true
+				var jfirst_N70197: bool = true
 				while true:
-					if (not jfirst_N71191):
+					if (not jfirst_N70197):
 						l_index2 = ji((l_index2 + 1))
-					jfirst_N71191 = false
+					jfirst_N70197 = false
 					if (not (l_index2 < l_endIndex2)):
 						break
 					jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)))
@@ -260,11 +260,11 @@ def ArrayUtil__m_toStringFromObjectArray_1__pA(this: int, p_objectArray: int) ->
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N71693: bool = true
+		var jfirst_N70699: bool = true
 		while true:
-			if (not jfirst_N71693):
+			if (not jfirst_N70699):
 				l_index = ji((l_index + 1))
-			jfirst_N71693 = false
+			jfirst_N70699 = false
 			if (not (l_index < jr_alen(l_objectArray))):
 				break
 			jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)))
@@ -286,11 +286,11 @@ def ArrayUtil__m_toStringFromByteArray_1__pA(this: int, p_byteArray: int) -> int
 		return 0
 	if true:
 		var l_index: int = 0
-		var jfirst_N72073: bool = true
+		var jfirst_N71079: bool = true
 		while true:
-			if (not jfirst_N72073):
+			if (not jfirst_N71079):
 				l_index = ji((l_index + 1))
-			jfirst_N72073 = false
+			jfirst_N71079 = false
 			if (not (l_index < jr_alen(l_byteArray))):
 				break
 			jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index))

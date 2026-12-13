@@ -77,7 +77,7 @@ def TsUtil__m_equalsNotstring_2__pOO(this: int, p_anyType: int, p_object2: int) 
 	return jm_equals_1__hO__xAny(l_anyType, l_object2)
 def TsUtil__m_getClassClassLoader_1__pO(this: int, p_anyType: int) -> int:
 	var l_anyType: int = p_anyType
-	return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+	return jm_getClassLoader_0(Object__m_getClass_0(l_anyType))
 def TsUtil__m_toNumberFromChar_1__pC(this: int, p_value: int) -> int:
 	var l_value: int = p_value
 	return l_value

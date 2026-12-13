@@ -40,7 +40,7 @@ def CollidableBaseBehavior__new_1(p_collidable: int) -> int:
 def CollidableBaseBehavior__m_update_0(this: int) -> int:
 	return 0
 def CollidableBaseBehavior__m_getName_0(this: int) -> int:
-	return jr_classNameOf(this)
+	return jm_getName_0(Object__m_getClass_0(this))
 def CollidableBaseBehavior__m_setCollidable_1__pZ(this: int, p_collidable: int) -> int:
 	var l_collidable: int = p_collidable
 	CollidableBaseBehavior__uset_collidable(this, l_collidable)
@@ -51,7 +51,7 @@ def CollidableBaseBehavior__m_isCollidable_1__pO(this: int, p_ownerLayer: int) -
 def CollidableBaseBehavior__m_collide_2__pOO(this: int, p_ownerLayer: int, p_allbinaryCollidableLayer: int) -> int:
 	var l_ownerLayer: int = p_ownerLayer
 	var l_allbinaryCollidableLayer: int = p_allbinaryCollidableLayer
-	jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))))
+	jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(Object__m_getClass_0(this))))))
 	if (jexc != 0):
 		return 0
 	return 0
