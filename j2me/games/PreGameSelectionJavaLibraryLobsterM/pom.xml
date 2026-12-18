@@ -243,6 +243,14 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- MSW Sprite Lobster 12-17: the desktop PathUtil uses the J2SE AbPathData extension and filename methods
+        (getExtension, getExtensionIndex, getNameFromPath), unresolved without it since the 12-17 unresolved filter fix -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryLobster</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
         <!-- C3: AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryLobster is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>

@@ -215,6 +215,14 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- MSW Sprite Lobster 12-17: the desktop PathUtil uses the J2SE AbPathData extension and filename methods
+        (getExtension, getExtensionIndex, getNameFromPath), unresolved without it since the 12-17 unresolved filter fix -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryLobster</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
